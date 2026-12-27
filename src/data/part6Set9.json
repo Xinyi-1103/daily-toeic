@@ -1,0 +1,422 @@
+[
+  {
+    "id": "p6-s9-p1",
+    "passageNumber": 1,
+    "docType": "內部政策通知",
+    "title": "MEMO: Revisions to Hybrid and Remote Work Guidelines",
+    "paragraphs": [
+      "To All Corporate Staff,\n\nFollowing an extensive six-month review of productivity metrics and employee survey feedback, Senior Leadership has approved several updates to our hybrid work framework. Beginning October 1, full-time employees who have completed their 90-day onboarding period may work remotely up to three days per week, provided they obtain written [1] from their department manager before adjusting their weekly schedule.",
+      "In addition, our mandatory core collaboration hours will shift slightly to accommodate colleagues across different time zones. Under the revised schedule, all remote staff must remain reachable on company messaging platforms between 10:00 A.M. and 3:00 P.M. [2] Department heads may still designate specific in-office days for quarterly planning workshops or client presentations.",
+      "To support home-office ergonomics, the company [3] an annual stipend of $400 per eligible employee since last January, and that benefit will continue without modification.",
+      "Employees who prefer working at headquarters full-time may continue to do so; [4], dedicated desks will only be reserved for staff working on-site at least four days per week. Questions regarding eligibility should be directed to Human Resources.\n\nSincerely,\nElena Vance, VP of People Operations"
+    ],
+    "translation": "致全體企業員工：\n\n經過對生產力指標與員工問卷回饋為期六個月的深入檢討後，高階管理層已核准對我們的混合辦公制度進行數項更新。自 10 月 1 日起，已完成 90 天新人培訓期的全職員工，每週最多可遠距辦公三天，但須先取得部門主管的書面核准，方可調整每週出勤排程。\n\n此外，為了配合不同時區同仁的工作時間，公司規定的核心協作時段將略作調整。依據修訂後的時程，所有遠距辦公人員於上午 10:00 至下午 3:00 之間必須在公司通訊平台上保持可聯繫狀態。在這些核心時段之外，員工可自由安排剩餘的工作時間以配合個人事務。部門主管仍可為季度規劃研討會或客戶簡報指定特定的進辦公室日期。\n\n為支援居家辦公的人體工學設備需求，公司自去年一月起便持續為每位符合資格的員工提供每年 400 美元的設備津貼，該項福利將維持不變。\n\n偏好全時在總部辦公的員工仍可照常辦理；然而，專屬固定座位僅會保留給每週至少到辦公室工作四天的同仁。若對申請資格有任何疑問，請洽人力資源部。\n\n謹致問候\n人資營運副總裁 Elena Vance",
+    "questions": [
+      {
+        "slot": 1,
+        "id": "p6-s9-p1-q1",
+        "category": "pos",
+        "categoryLabel": "詞性判斷",
+        "options": [
+          "approve",
+          "approved",
+          "approval",
+          "approving"
+        ],
+        "answerIndex": 2,
+        "explanation": "空格位於及物動詞 obtain 與形容詞 written 之後，須填入名詞作為受詞，表示「書面核准」，故選 (C) approval。",
+        "optionBreakdown": [
+          { "pos": "v.", "meaning": "核准、批准" },
+          { "pos": "adj.", "meaning": "經核准的" },
+          { "pos": "n.", "meaning": "核准、許可" },
+          { "pos": "adj./v-ing", "meaning": "贊許的；正在核准" }
+        ]
+      },
+      {
+        "slot": 2,
+        "id": "p6-s9-p1-q2",
+        "category": "sentence",
+        "categoryLabel": "整句插入",
+        "options": [
+          "Outside of these core hours, employees are free to structure their remaining workday to suit personal commitments.",
+          "The annual company picnic has been postponed until the weather improves next spring.",
+          "New desktop monitors will be installed on the third floor over the upcoming weekend.",
+          "Please remember to turn off all conference room lights before leaving the building."
+        ],
+        "optionTranslations": [
+          "在這些核心時段之外，員工可自由安排剩餘的工作時間以配合個人事務。",
+          "年度公司野餐已延後至明年春天氣候好轉時舉行。",
+          "本週末將在三樓安裝新的桌上型螢幕。",
+          "離開大樓前請記得關閉所有會議室的電燈。"
+        ],
+        "answerIndex": 0,
+        "explanation": "前句說明遠距員工於上午 10 點至下午 3 點的核心時段必須保持可聯繫狀態，(A) 緊接著補充核心時段以外的時間安排彈性，語意連貫且緊扣主題。"
+      },
+      {
+        "slot": 3,
+        "id": "p6-s9-p1-q3",
+        "category": "tense",
+        "categoryLabel": "時態語態",
+        "options": [
+          "provides",
+          "is providing",
+          "will provide",
+          "has provided"
+        ],
+        "answerIndex": 3,
+        "explanation": "句尾時間副詞片語 since last January（自去年一月以來）表示從過去持續至今的動作，應搭配現在完成式 (D) has provided。"
+      },
+      {
+        "slot": 4,
+        "id": "p6-s9-p1-q4",
+        "category": "prep",
+        "categoryLabel": "上下文轉折",
+        "options": [
+          "therefore",
+          "however",
+          "moreover",
+          "similarly"
+        ],
+        "answerIndex": 1,
+        "explanation": "前句表示員工仍可選擇全時進總部辦公，後句則說明專屬座位僅保留給每週進辦公室至少四天的人員，前後為轉折對比關係，故選 (B) however（然而）。"
+      }
+    ],
+    "vocabItems": [
+      { "word": "framework", "partOfSpeech": "n.", "meaning": "制度架構、準則" },
+      { "word": "mandatory", "partOfSpeech": "adj.", "meaning": "強制的、規定的" },
+      { "word": "designate", "partOfSpeech": "v.", "meaning": "指定、指派" },
+      { "word": "stipend", "partOfSpeech": "n.", "meaning": "津貼、補助費" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-p6-s9-onboarding-period",
+        "phrase": "onboarding period",
+        "meaning": "新人培訓期、到職適應期",
+        "example": "Full-time employees who have completed their 90-day onboarding period may apply for the hybrid schedule.",
+        "exampleZh": "已完成 90 天新人培訓期的全職員工可申請混合辦公排程。"
+      },
+      {
+        "id": "phr-p6-s9-on-site",
+        "phrase": "on-site",
+        "meaning": "現場的、在辦公場所內的",
+        "example": "Dedicated desks will only be reserved for staff working on-site at least four days per week.",
+        "exampleZh": "專屬固定座位僅會保留給每週至少在現場辦公四天的同仁。"
+      }
+    ]
+  },
+  {
+    "id": "p6-s9-p2",
+    "passageNumber": 2,
+    "docType": "客服回覆郵件",
+    "title": "Subject: Update on Your Warranty Claim #WC-48219",
+    "paragraphs": [
+      "Dear Mr. Takahashi,\n\nThank you for contacting Crestline Appliances regarding the malfunction of your Model CX-700 espresso machine. We have thoroughly reviewed the photographs and proof of purchase you [1] through our customer support portal on Tuesday.",
+      "Because your unit is still covered under our two-year manufacturer's warranty, we are pleased to approve a full replacement at no cost to you. [2] Please retain the original power cord and portafilter, as the replacement unit will ship without duplicate accessories.",
+      "Once you drop off the packaged appliance at any authorized courier location, our warehouse team will automatically [3] your replacement order for express delivery.",
+      "We sincerely apologize for any [4] this issue has caused to your daily routine. Should you require further assistance, please reply directly to this message.\n\nWarm regards,\nMarcus Reid, Senior Claims Specialist"
+    ],
+    "translation": "敬愛的 Takahashi 先生：\n\n感謝您就 CX-700 型義式濃縮咖啡機故障一事聯繫 Crestline Appliances。我們已詳細審閱您於週二透過客服入口網站提交的照片與購買證明。\n\n由於您的機器仍在兩年原廠保固期內，我們很樂意核准免費為您更換全新機台。本郵件隨附一張預付運費標籤，方便您將故障機器寄回。請保留原本的電源線與把手濾杯，因為更換的新機出貨時不會重複附帶這些配件。\n\n一旦您將包裝妥當的電器送交至任何授權快遞據點，我們的倉儲團隊便會自動處理您的換貨訂單並以快速配送寄出。\n\n對於此問題給您的日常生活造成的任何不便與干擾，我們深表歉意。若您需要進一步協助，請直接回覆此郵件。\n\n誠摯問候\n資深理賠專員 Marcus Reid",
+    "questions": [
+      {
+        "slot": 1,
+        "id": "p6-s9-p2-q1",
+        "category": "tense",
+        "categoryLabel": "時態語態",
+        "options": [
+          "submit",
+          "submitted",
+          "will submit",
+          "are submitting"
+        ],
+        "answerIndex": 1,
+        "explanation": "關係子句句尾有明確的過去時間點 on Tuesday（週二），且動作已完成，故應使用過去簡單式 (B) submitted。"
+      },
+      {
+        "slot": 2,
+        "id": "p6-s9-p2-q2",
+        "category": "sentence",
+        "categoryLabel": "整句插入",
+        "options": [
+          "Our retail showroom on Oak Street will be closed for inventory next Monday.",
+          "You may upgrade to a commercial-grade grinder by paying the price difference.",
+          "All extended warranty plans must be purchased within thirty days of delivery.",
+          "A prepaid shipping label is attached to this email so that you can return the defective machine."
+        ],
+        "optionTranslations": [
+          "我們位於橡樹街的零售展示中心下週一因盤點將暫停營業。",
+          "您可透過補繳差額的方式升級為商用等級磨豆機。",
+          "所有延長保固方案皆須於交貨後三十天內購買。",
+          "本郵件隨附一張預付運費標籤，方便您將故障機器寄回。"
+        ],
+        "answerIndex": 3,
+        "explanation": "前句通知核准免費換貨，後句提醒保留原有配件並等待新機寄送；(D) 說明隨信附上退回故障機器的預付運費標籤，與前後文退換貨流程完全吻合。"
+      },
+      {
+        "slot": 3,
+        "id": "p6-s9-p2-q3",
+        "category": "vocab",
+        "categoryLabel": "商務字彙",
+        "options": [
+          "process",
+          "postpone",
+          "overlook",
+          "prohibit"
+        ],
+        "answerIndex": 0,
+        "explanation": "句意為顧客寄出故障電器後，倉儲團隊將自動「處理」換貨訂單以安排快速配送，故選 (A) process（處理）。postpone 為延後，overlook 為忽略，prohibit 為禁止。"
+      },
+      {
+        "slot": 4,
+        "id": "p6-s9-p2-q4",
+        "category": "pos",
+        "categoryLabel": "詞性判斷",
+        "options": [
+          "disrupt",
+          "disruptive",
+          "disruption",
+          "disruptively"
+        ],
+        "answerIndex": 2,
+        "explanation": "空格位於限定詞 any 之後，且作為關係子句中動詞 has caused 的受詞，須填入名詞形式，故選 (C) disruption（中斷、干擾）。",
+        "optionBreakdown": [
+          { "pos": "v.", "meaning": "擾亂、使中斷" },
+          { "pos": "adj.", "meaning": "造成混亂的、中斷性的" },
+          { "pos": "n.", "meaning": "中斷、干擾" },
+          { "pos": "adv.", "meaning": "擾亂地、干擾性地" }
+        ]
+      }
+    ],
+    "vocabItems": [
+      { "word": "malfunction", "partOfSpeech": "n.", "meaning": "故障、失靈" },
+      { "word": "warranty", "partOfSpeech": "n.", "meaning": "保固、保修單" },
+      { "word": "defective", "partOfSpeech": "adj.", "meaning": "有瑕疵的、故障的" },
+      { "word": "retain", "partOfSpeech": "v.", "meaning": "保留、保有" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-p6-s9-proof-of-purchase",
+        "phrase": "proof of purchase",
+        "meaning": "購買證明（如發票或收據）",
+        "example": "Please include your proof of purchase when submitting a warranty claim online.",
+        "exampleZh": "在線上提出保固申請時，請附上您的購買證明。"
+      },
+      {
+        "id": "phr-p6-s9-at-no-cost",
+        "phrase": "at no cost to",
+        "meaning": "免費為某人提供、無須由某人負擔費用",
+        "example": "We are pleased to approve a full replacement at no cost to you.",
+        "exampleZh": "我們很樂意核准免費為您更換全新機台。"
+      }
+    ]
+  },
+  {
+    "id": "p6-s9-p3",
+    "passageNumber": 3,
+    "docType": "商業不動產招租廣告",
+    "title": "FOR LEASE: Prime Corner Retail & Office Space at Harbor Plaza",
+    "paragraphs": [
+      "Harbor Plaza Management is pleased to announce the immediate availability of Suite 104, an [1] 2,800-square-foot commercial space located at the bustling intersection of Fifth Avenue and Mercer Street.",
+      "Featuring floor-to-ceiling display windows, high ceilings, and direct street-level entry, the property is ideally suited for a boutique showroom, medical clinic, or client-facing financial consultancy. The interior was completely modernized last year with energy-efficient LED lighting and a [2] climate-control system.",
+      "Tenants also benefit from underground visitor parking and twenty-four-hour on-site security patrols. [3] Moreover, the building sits just two blocks from Central Transit Station, ensuring effortless commutes for both staff and customers.",
+      "[4] its prime downtown location, Harbor Plaza maintains a 96 percent occupancy rate year-round. Competitive multi-year lease terms are offered, with flexible tenant-improvement allowances available to qualified applicants. To arrange a private viewing or request a floor plan, please contact Senior Leasing Agent Daniel Cho at (555) 239-8410."
+    ],
+    "translation": "招租啟事：海港廣場黃金三角窗零售及辦公空間\n\n海港廣場物業管理處欣然宣布，104 號單位即日起開放承租。該處位於第五大道與莫瑟街繁華交會口，為一間氣派寬敞的 2,800 平方英尺商業空間。\n\n本物件擁有落地展示窗、挑高天花板及臨街獨立出入口，極為適合精品展示中心、醫療診所或面向客戶的財務顧問公司進駐。室內空間已於去年全面翻新，配備節能 LED 照明與先進精密的溫控系統。\n\n承租戶亦可享有地下訪客停車場及二十四小時現場保全巡邏服務。大樓後方設有專用卸貨碼頭通道，方便貨物進貨配送。此外，該建築距離中央轉運站僅兩個街區，確保員工與顧客皆能輕鬆通勤。\n\n由於位於市中心黃金地段，海港廣場全年維持高達 96% 的出租率。我們提供具競爭力的多年期租約方案，並為符合資格的申請者提供彈性的租戶裝修補助。如欲預約私人看屋或索取平面圖，請致電 (555) 239-8410 聯繫資深租賃專員 Daniel Cho。",
+    "questions": [
+      {
+        "slot": 1,
+        "id": "p6-s9-p3-q1",
+        "category": "pos",
+        "categoryLabel": "詞性判斷",
+        "options": [
+          "impressive",
+          "impressively",
+          "impression",
+          "impress"
+        ],
+        "answerIndex": 0,
+        "explanation": "空格位於不定冠詞 an 與名詞片語 2,800-square-foot commercial space 之間，須填入形容詞修飾該商業空間，故選 (A) impressive（氣派的、令人印象深刻的）。",
+        "optionBreakdown": [
+          { "pos": "adj.", "meaning": "氣派的、令人印象深刻的" },
+          { "pos": "adv.", "meaning": "令人印象深刻地" },
+          { "pos": "n.", "meaning": "印象" },
+          { "pos": "v.", "meaning": "使印象深刻" }
+        ]
+      },
+      {
+        "slot": 2,
+        "id": "p6-s9-p3-q2",
+        "category": "vocab",
+        "categoryLabel": "商務字彙",
+        "options": [
+          "fragile",
+          "obsolete",
+          "sophisticated",
+          "negligent"
+        ],
+        "answerIndex": 2,
+        "explanation": "前文提及室內去年剛全面現代化翻新，搭配節能照明設備，空格應填入正面形容溫控系統的字詞，故選 (C) sophisticated（精密的、先進的）。fragile 為脆弱的，obsolete 為過時的，negligent 為疏忽的。"
+      },
+      {
+        "slot": 3,
+        "id": "p6-s9-p3-q3",
+        "category": "sentence",
+        "categoryLabel": "整句插入",
+        "options": [
+          "Several residential apartments on the upper floors are currently undergoing exterior painting.",
+          "Dedicated loading-dock access is available at the rear of the building for convenient inventory deliveries.",
+          "Prospective homebuyers must submit mortgage pre-approval letters prior to scheduling a tour.",
+          "The neighborhood farmers' market is open every Saturday morning from May through October."
+        ],
+        "optionTranslations": [
+          "高樓層數間住宅公寓目前正在進行外牆粉刷工程。",
+          "大樓後方設有專用卸貨碼頭通道，方便貨物進貨配送。",
+          "有意購屋者於預約看房前須提交房貸預先核准函。",
+          "社區農夫市集於五月至十月期間每週六上午開放。"
+        ],
+        "answerIndex": 1,
+        "explanation": "本段列舉商業大樓的配套設施（地下停車場、24 小時保全與鄰近轉運站），(B) 補充「專用卸貨碼頭方便進貨配送」，完全符合商業空間招租訴求。"
+      },
+      {
+        "slot": 4,
+        "id": "p6-s9-p3-q4",
+        "category": "prep",
+        "categoryLabel": "上下文轉折",
+        "options": [
+          "Although",
+          "Whereas",
+          "Even if",
+          "Owing to"
+        ],
+        "answerIndex": 3,
+        "explanation": "空格後方為名詞片語 its prime downtown location，不可接僅能引導子句的從屬連接詞 Although、Whereas 或 Even if；只有介系詞片語 (D) Owing to（由於）可接名詞片語並表達因果關係。"
+      }
+    ],
+    "vocabItems": [
+      { "word": "availability", "partOfSpeech": "n.", "meaning": "可用性、空置可租狀態" },
+      { "word": "modernize", "partOfSpeech": "v.", "meaning": "使現代化、翻新升級" },
+      { "word": "occupancy", "partOfSpeech": "n.", "meaning": "租用率、入住率" },
+      { "word": "allowance", "partOfSpeech": "n.", "meaning": "補助額度、津貼" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-p6-s9-floor-to-ceiling",
+        "phrase": "floor-to-ceiling",
+        "meaning": "落地式的（從地板延伸至天花板的）",
+        "example": "The corner suite features floor-to-ceiling display windows that attract heavy foot traffic.",
+        "exampleZh": "這間三角窗單位配備落地式展示窗，能吸引大量人流。"
+      },
+      {
+        "id": "phr-p6-s9-owing-to",
+        "phrase": "owing to",
+        "meaning": "由於、歸因於",
+        "example": "Owing to its prime downtown location, Harbor Plaza maintains a 96 percent occupancy rate.",
+        "exampleZh": "由於位於市中心黃金地段，海港廣場維持高達 96% 的出租率。"
+      }
+    ]
+  },
+  {
+    "id": "p6-s9-p4",
+    "passageNumber": 4,
+    "docType": "年度股東報告節錄",
+    "title": "2025 Annual Shareholder Report: Operational & Financial Highlights",
+    "paragraphs": [
+      "Dear Shareholders,\n\nDespite persistent supply-chain pressures across the global manufacturing sector, Meridian Precision Industries delivered record-breaking financial results in fiscal year 2025. Total annual revenue rose 14.2 percent to $486 million, [1] our previous record set in 2022.",
+      "This strong performance was primarily driven by surging demand for our automated industrial sensors in European and Southeast Asian markets. By streamlining assembly-line operations at our two largest plants, we also achieved a [2] reduction in unit production costs.",
+      "Looking ahead, the Board of Directors [3] an additional $35 million in capital expenditures next quarter to expand our clean-energy research laboratory.",
+      "These strategic investments will position the company to capture emerging opportunities in sustainable manufacturing while generating long-term value for investors. [4] Thank you for your continued confidence in our leadership and vision.\n\nBoard of Directors, Meridian Precision Industries"
+    ],
+    "translation": "敬愛的各位股東：\n\n儘管全球製造業持續面臨供應鏈壓力，Meridian Precision Industries 在 2025 會計年度仍繳出破紀錄的財務表現。全年總營收成長 14.2%，達到 4.86 億美元，超越了我們在 2022 年創下的歷史新高。\n\n此一強勁表現主要受惠於歐洲與東南亞市場對本公司自動化工業感測器需求的急遽攀升。透過簡化旗下兩座最大工廠的組裝線作業流程，我們亦成功大幅降低了單位生產成本。\n\n展望未來，董事會將於下一季撥出額外 3,500 萬美元的資本支出，用於擴建我們的潔淨能源研究實驗室。\n\n這些策略性投資將使公司處於有利位置，得以掌握永續製造領域的新興商機，同時為投資人創造長期價值。完整的經審計財務報表及股利發放細節已收錄於隨附的附錄中。感謝各位對我們領導團隊與願景的持續信任。\n\nMeridian Precision Industries 董事會 敬上",
+    "questions": [
+      {
+        "slot": 1,
+        "id": "p6-s9-p4-q1",
+        "category": "vocab",
+        "categoryLabel": "商務字彙",
+        "options": [
+          "postponing",
+          "withdrawing",
+          "imitating",
+          "surpassing"
+        ],
+        "answerIndex": 3,
+        "explanation": "前文指出全年總營收創新高（record-breaking），達到 4.86 億美元，因此逗號後分詞構句應表達「超越」2022 年的舊紀錄，故選 (D) surpassing。postpone 為延後，withdraw 為撤回，imitate 為模仿。"
+      },
+      {
+        "slot": 2,
+        "id": "p6-s9-p4-q2",
+        "category": "pos",
+        "categoryLabel": "詞性判斷",
+        "options": [
+          "substance",
+          "substantial",
+          "substantially",
+          "substantiate"
+        ],
+        "answerIndex": 1,
+        "explanation": "空格位於不定冠詞 a 與名詞 reduction 之間，須填入形容詞修飾「成本的降低」，故選 (B) substantial（大幅度的、實質的）。",
+        "optionBreakdown": [
+          { "pos": "n.", "meaning": "物質、實質內容" },
+          { "pos": "adj.", "meaning": "大幅度的、實質的" },
+          { "pos": "adv.", "meaning": "大幅地、實質上" },
+          { "pos": "v.", "meaning": "證實、提供依據" }
+        ]
+      },
+      {
+        "slot": 3,
+        "id": "p6-s9-p4-q3",
+        "category": "tense",
+        "categoryLabel": "時態語態",
+        "options": [
+          "allocated",
+          "was allocating",
+          "will allocate",
+          "has been allocated"
+        ],
+        "answerIndex": 2,
+        "explanation": "句首 Looking ahead（展望未來）與時間副詞 next quarter（下一季）皆明確指向未來時間，且主詞董事會為主動提撥資金者，故選未來主動式 (C) will allocate。"
+      },
+      {
+        "slot": 4,
+        "id": "p6-s9-p4-q4",
+        "category": "sentence",
+        "categoryLabel": "整句插入",
+        "options": [
+          "Full audited financial statements and dividend distribution details are provided in the accompanying appendix.",
+          "Employees are reminded to renew their parking permits before the end of the month.",
+          "Due to severe winter storms, all regional freight deliveries have been suspended indefinitely.",
+          "The software update can be downloaded free of charge from our customer support page."
+        ],
+        "optionTranslations": [
+          "完整的經審計財務報表及股利發放細節已收錄於隨附的附錄中。",
+          "提醒員工務必於月底前更新停車證。",
+          "受嚴重冬季暴風雪影響，所有區域貨運配送已無限期暫停。",
+          "您可從我們的客服支援頁面免費下載此軟體更新。"
+        ],
+        "answerIndex": 0,
+        "explanation": "本篇為年度股東報告節錄的結尾段落，(A) 指引股東查閱隨附的經審計財務報表與股利資訊，最符合股東報告的語境與結尾功能。"
+      }
+    ],
+    "vocabItems": [
+      { "word": "persistent", "partOfSpeech": "adj.", "meaning": "持續不斷的、長期的" },
+      { "word": "streamline", "partOfSpeech": "v.", "meaning": "簡化、提高（流程）效率" },
+      { "word": "expenditure", "partOfSpeech": "n.", "meaning": "支出、開銷" },
+      { "word": "sustainable", "partOfSpeech": "adj.", "meaning": "永續的、可持續發展的" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-p6-s9-fiscal-year",
+        "phrase": "fiscal year",
+        "meaning": "會計年度、財政年度",
+        "example": "The company delivered record-breaking financial results in fiscal year 2025.",
+        "exampleZh": "該公司在 2025 會計年度繳出了破紀錄的財務表現。"
+      },
+      {
+        "id": "phr-p6-s9-capital-expenditure",
+        "phrase": "capital expenditure",
+        "meaning": "資本支出",
+        "example": "The Board of Directors will allocate $35 million in capital expenditures next quarter.",
+        "exampleZh": "董事會將於下一季撥出 3,500 萬美元作為資本支出。"
+      }
+    ]
+  }
+]

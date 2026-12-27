@@ -1,0 +1,362 @@
+[
+  {
+    "id": "p6-s7-p1",
+    "passageNumber": 1,
+    "docType": "供應商合約續約電子郵件",
+    "title": "Subject: Renewal Proposal for Annual Office Supply & Maintenance Agreement",
+    "paragraphs": [
+      "Dear Mr. Henderson, I am writing regarding the annual office supply and printer maintenance contract between Crestline Logistics and Summit Office Solutions, which is scheduled to [1] on October 31. Over the past twelve months, your team's prompt deliveries and responsive technical support have helped our regional branches operate without interruption.",
+      "Because our headquarters recently expanded to a third floor, our monthly demand for paper products and toner cartridges has risen considerably. Before finalizing the renewal paperwork, we would like to discuss adjusting our monthly volume tiers so that the updated agreement [2] our increased usage.",
+      "In addition, we are hoping to lock in the current unit pricing for another two-year term. [3] Please let us know if Summit Office Solutions can offer a bulk discount on color laser cartridges under the revised schedule.",
+      "I have attached a draft summary of our projected supply needs for your review. If your schedule permits, I would appreciate your [4] by Friday afternoon so we can present the terms to our finance director next week. Sincerely, Naomi Sato, Procurement Manager."
+    ],
+    "translation": "親愛的 Henderson 先生：我寫這封信是關於 Crestline 物流公司與 Summit 辦公解決方案公司之間的年度辦公用品與印表機維護合約，該合約預定於 10 月 31 日到期。在過去十二個月裡，貴團隊即時的配送服務與迅速的技術支援，使我們的各區分公司得以順暢運作而不中斷。\n\n由於我們總部近期擴編至三樓，每月對紙製品與碳粉匣的需求量已大幅增加。在敲定續約文件之前，我們希望能討論調整每月的採購量級距，使更新後的合約能反映我們增加的使用量。\n\n此外，我們希望能將目前的單價鎖定為另一個兩年期合約。作為回報，我們承諾將貴公司列為所有新設辦公空間的獨家供應商。若在修訂後的方案下，Summit 辦公解決方案公司能針對彩色雷射碳粉匣提供大量採購折扣，請告訴我們。\n\n隨信附上我們預估採購需求的摘要草稿供您審閱。若您的行程允許，煩請於週五下午前給予回覆，以便我們下週將合約條款呈報給財務總監。採購經理 佐藤直美 敬上。",
+    "questions": [
+      {
+        "id": "p6-s7-p1-q1",
+        "slot": 1,
+        "category": "vocab",
+        "categoryLabel": "商務字彙",
+        "options": ["expire", "recruit", "postpone", "assemble"],
+        "answerIndex": 0,
+        "explanation": "前文指出是關於合約的續約提案（Renewal Proposal），且後接日期 on October 31，表示合約將於該日「到期」，故選 (A) expire。(B) recruit（招募）、(C) postpone（延後）、(D) assemble（組裝、集合）皆不符合約語境。"
+      },
+      {
+        "id": "p6-s7-p1-q2",
+        "slot": 2,
+        "category": "tense",
+        "categoryLabel": "時態語態",
+        "options": ["reflecting", "was reflected", "had reflected", "reflects"],
+        "answerIndex": 3,
+        "explanation": "空格位於 so that 引導的目的子句中，主詞為單數名詞 the updated agreement，後接直接受詞 our increased usage，需為主動語態且敘述合約條款的現在或未來一般狀態，故選現在簡單式第三人稱單數 (D) reflects。"
+      },
+      {
+        "id": "p6-s7-p1-q3",
+        "slot": 3,
+        "category": "sentence",
+        "categoryLabel": "整句插入",
+        "options": [
+          "Our accounting department will issue a separate check for last month's repairs.",
+          "In exchange, we are prepared to commit to your firm as our exclusive supplier for all new workspace areas.",
+          "Several employees reported that the lobby elevator was out of service yesterday.",
+          "All used ink cartridges must be dropped off at the reception desk for recycling."
+        ],
+        "optionTranslations": [
+          "我們的會計部門將會為上個月的維修費用另行開立支票。",
+          "作為回報，我們願意承諾將貴公司列為所有新設辦公空間的獨家供應商。",
+          "數名員工回報大廳電梯昨天故障停用。",
+          "所有使用過的墨水匣都必須送至櫃檯進行回收。"
+        ],
+        "answerIndex": 1,
+        "explanation": "前句提出希望「將目前單價鎖定為另一個兩年期合約」的要求，後句接著詢問是否能再提供彩色碳粉匣折扣，因此中間需要一個與之交換的條件來支撐談判籌碼，故選 (B)「作為回報，我們願意承諾將貴公司列為所有新設辦公空間的獨家供應商」最符合上下文邏輯。"
+      },
+      {
+        "id": "p6-s7-p1-q4",
+        "slot": 4,
+        "category": "pos",
+        "categoryLabel": "詞性判斷",
+        "options": ["respond", "responsive", "response", "responsively"],
+        "answerIndex": 2,
+        "explanation": "空格位於所有格 your 之後、時間副詞片語 by Friday afternoon 之前，需填入名詞作為動詞 appreciate 的受詞，故選 (C) response（回覆）。",
+        "optionBreakdown": [
+          { "pos": "v.", "meaning": "回應、回覆" },
+          { "pos": "adj.", "meaning": "反應迅速的、熱心回應的" },
+          { "pos": "n.", "meaning": "回覆、回應" },
+          { "pos": "adv.", "meaning": "反應靈敏地" }
+        ]
+      }
+    ],
+    "vocabItems": [
+      { "word": "prompt", "partOfSpeech": "adj.", "meaning": "即時的、迅速的" },
+      { "word": "expire", "partOfSpeech": "v.", "meaning": "到期、期滿" },
+      { "word": "exclusive", "partOfSpeech": "adj.", "meaning": "獨家的、專屬的" },
+      { "word": "projected", "partOfSpeech": "adj.", "meaning": "預計的、預估的" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-p6-s7-1",
+        "phrase": "lock in",
+        "meaning": "鎖定（價格、利率或條件）",
+        "example": "Signing a three-year lease allowed the studio to lock in lower monthly rent.",
+        "exampleZh": "簽訂三年租約讓該工作室得以鎖定較低的月租金。"
+      },
+      {
+        "id": "phr-p6-s7-2",
+        "phrase": "without interruption",
+        "meaning": "不間斷地、持續地",
+        "example": "Backup generators ensure that hospital equipment operates without interruption.",
+        "exampleZh": "備用發電機確保醫院設備能不間斷地運作。"
+      }
+    ]
+  },
+  {
+    "id": "p6-s7-p2",
+    "passageNumber": 2,
+    "docType": "年度績效評估備忘錄",
+    "title": "MEMORANDUM: 2026 Annual Performance Review Schedule and Guidelines",
+    "paragraphs": [
+      "To: All Department Managers and Full-Time Staff / From: Human Resources Department / Date: November 4 / Subject: Annual Performance Evaluations. As the fourth quarter progresses, Human Resources is initiating the 2026 annual performance review cycle for all permanent employees. This process is designed to recognize individual accomplishments and [1] align career goals with departmental priorities.",
+      "[2] previous years when paper forms were circulated via interoffice mail, all self-assessments and supervisor evaluations must be submitted through the WorkSphere portal this year. Each employee should log in to the system and complete Section A of the review form no later than November 18.",
+      "Once self-assessments are filed, department managers will hold one-on-one feedback meetings between November 24 and December 5. [3] During these sessions, managers and staff members should also establish measurable professional development targets for the coming year.",
+      "Completed evaluations will play a direct role in determining annual merit increases and training stipends for 2027. Any staff member who requires technical assistance with the WorkSphere platform or has questions about the evaluation [4] is encouraged to contact HR Coordinator Elena Morales at extension 412."
+    ],
+    "translation": "收件人：全體部門經理與全職員工 ／ 寄件人：人力資源部 ／ 日期：11 月 4 日 ／ 主旨：年度績效評估。隨著第四季推進，人力資源部正為所有正式員工啟動 2026 年度績效評估週期。此流程旨在表揚個人成就，並有效地將職涯目標與部門優先事項對齊。\n\n不同於以往透過跨部門郵件傳遞紙本表格的做法，今年所有的自我評估與主管評核皆須透過 WorkSphere 入口網站提交。每位員工應於 11 月 18 日前登入系統並完成評估表的 A 部分。\n\n待自我評估提交後，部門經理將於 11 月 24 日至 12 月 5 日期間安排一對一的回饋面談。這些對話不僅將回顧過去一年的專案表現，也將找出需要額外指導的領域。在這些面談中，主管與員工也應為來年訂定可量化的專業發展目標。\n\n完成的評估結果將直接作為核定 2027 年年度績效調薪與培訓津貼的依據。任何在 WorkSphere 平台操作上需要技術協助，或對評估標準有任何疑問的員工，歡迎致電分機 412 聯繫人資協調專員 Elena Morales。",
+    "questions": [
+      {
+        "id": "p6-s7-p2-q1",
+        "slot": 1,
+        "category": "pos",
+        "categoryLabel": "詞性判斷",
+        "options": ["effect", "effectively", "effective", "effectiveness"],
+        "answerIndex": 1,
+        "explanation": "空格位於對等連接詞 and 與不定詞動詞原形 align 之間，需填入副詞來修飾動詞 align（使對齊），故選 (B) effectively（有效地）。",
+        "optionBreakdown": [
+          { "pos": "n. / v.", "meaning": "效果、影響；促使發生" },
+          { "pos": "adv.", "meaning": "有效地" },
+          { "pos": "adj.", "meaning": "有效的" },
+          { "pos": "n.", "meaning": "有效性、成效" }
+        ]
+      },
+      {
+        "id": "p6-s7-p2-q2",
+        "slot": 2,
+        "category": "prep",
+        "categoryLabel": "上下文轉折",
+        "options": ["Unlike", "Regarding", "Besides", "Throughout"],
+        "answerIndex": 0,
+        "explanation": "前半句描述「過去使用跨部門郵件傳送紙本表格」，後半句說明「今年全數改由 WorkSphere 線上系統提交」，前後形成對比，故選介系詞 (A) Unlike（不同於、不像）。(B) Regarding（關於）、(C) Besides（除……之外）、(D) Throughout（貫穿）皆無法表達今昔差異。"
+      },
+      {
+        "id": "p6-s7-p2-q3",
+        "slot": 3,
+        "category": "sentence",
+        "categoryLabel": "整句插入",
+        "options": [
+          "The main cafeteria will remain closed for kitchen renovations during that week.",
+          "Newly hired interns will receive their company identification badges on Monday morning.",
+          "Travel expense reimbursements should be approved by the accounting supervisor first.",
+          "These conversations will address project outcomes from the past year as well as areas where additional coaching may help."
+        ],
+        "optionTranslations": [
+          "主餐廳在那一週將因廚房整修而暫停開放。",
+          "新進實習生將於週一早上領取公司識別證。",
+          "差旅費用報銷應先經由會計主管核准。",
+          "這些對話將探討過去一年的專案成果，以及額外指導能提供幫助的領域。"
+        ],
+        "answerIndex": 3,
+        "explanation": "前句提到部門經理將舉行一對一回饋面談（one-on-one feedback meetings），後句接著用 During these sessions 說明會議中還應設定明年目標，故空格需進一步說明面談的核心內容，選 (D)「這些對話將探討過去一年的專案成果，以及額外指導能提供幫助的領域」最連貫。"
+      },
+      {
+        "id": "p6-s7-p2-q4",
+        "slot": 4,
+        "category": "vocab",
+        "categoryLabel": "商務字彙",
+        "options": ["vacancies", "shipments", "criteria", "facilities"],
+        "answerIndex": 2,
+        "explanation": "整段主題為績效評估與計分標準，員工可能會對「評估標準（evaluation criteria）」有疑問，故選 (C) criteria。(A) vacancies（職缺）、(B) shipments（貨運）、(D) facilities（設施）皆不合績效評核語境。"
+      }
+    ],
+    "vocabItems": [
+      { "word": "initiate", "partOfSpeech": "v.", "meaning": "啟動、開始" },
+      { "word": "accomplishment", "partOfSpeech": "n.", "meaning": "成就、成績" },
+      { "word": "stipend", "partOfSpeech": "n.", "meaning": "津貼、補助金" },
+      { "word": "criteria", "partOfSpeech": "n.", "meaning": "標準、準則（criterion 之複數）" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-p6-s7-3",
+        "phrase": "no later than",
+        "meaning": "最遲於……、不晚於……",
+        "example": "Scholarship applications must be uploaded no later than March 15.",
+        "exampleZh": "獎學金申請資料最遲須於 3 月 15 日前上傳。"
+      },
+      {
+        "id": "phr-p6-s7-4",
+        "phrase": "play a role in",
+        "meaning": "在……中扮演角色、對……產生影響",
+        "example": "Customer surveys play a key role in shaping our seasonal product lineup.",
+        "exampleZh": "顧客意見調查在規劃本公司的季節性產品陣容上扮演關鍵角色。"
+      }
+    ]
+  },
+  {
+    "id": "p6-s7-p3",
+    "passageNumber": 3,
+    "docType": "博物館展覽新聞稿",
+    "title": "PRESS RELEASE: Westbridge Museum Unveils Maritime Trade Exhibition",
+    "paragraphs": [
+      "FOR IMMEDIATE RELEASE — The Westbridge Museum of History is pleased to announce the opening of *Sails Across Continents: Four Centuries of Maritime Trade*, a major special exhibition debuting on May 15. Curated in partnership with three international maritime archives, the showcase [1] more than 180 historical maps, navigational instruments, and ceramic trade goods.",
+      "Visitors will follow the evolution of transoceanic shipping routes from early wooden merchant vessels to nineteenth-century steamships. [2] Interactive touchscreens along the main gallery will also allow guests to trace cargo manifests and listen to translated excerpts from captains' logbooks.",
+      "To celebrate the opening weekend, the museum will host a series of gallery talks by maritime historians and a hands-on cartography workshop for families. Museum Director Dr. Arthur Lin noted that the exhibition offers a [3] look at how port cities shaped global commerce and cultural exchange.",
+      "*Sails Across Continents* will remain on view in the East Wing through September 28. Admission to the special exhibition is included with general museum entry, and timed tickets can be reserved online for greater [4] prior to your visit."
+    ],
+    "translation": "即時新聞稿 — Westbridge 歷史博物館欣然宣布大型特展《跨洲之帆：四世紀的海上貿易》將於 5 月 15 日盛大開幕。本展覽與三間國際海事檔案館合作策劃，展出了超過 180 件歷史地圖、航海儀器與貿易瓷器。\n\n參觀者將能沿著跨洋航運路線的演變，從早期的木造商船一路探索至十九世紀的蒸汽船。此外，其中一個展間更設有從 1780 年沉船遺跡中打撈上來的全尺寸船舵複製品。主展廳沿途的互動式觸控螢幕，也將讓訪客能夠追蹤貨物清單並聆聽船長航海日誌的翻譯節錄。\n\n為慶祝開幕週末，博物館將舉辦一系列由海事歷史學家主講的展廳導覽講座，以及適合親子同樂的手作製圖工作坊。館長 Arthur Lin 博士指出，這檔展覽以引人入勝的視角，展現港口城市如何形塑全球商業與文化交流。\n\n《跨洲之帆》將於東翼展館展出至 9 月 28 日止。特展門票已包含在一般入館門票內，訪客也可在參觀前上網預約分時段入場券，以享受更大的便利性。",
+    "questions": [
+      {
+        "id": "p6-s7-p3-q1",
+        "slot": 1,
+        "category": "tense",
+        "categoryLabel": "時態語態",
+        "options": ["featuring", "was featured", "features", "will be featured"],
+        "answerIndex": 2,
+        "explanation": "主詞為單數名詞片語 the showcase，後接直接受詞 more than 180 historical maps...，句子缺少主要動詞且為主動語態，描述展覽內容的事實陳述，故選現在簡單式 (C) features。"
+      },
+      {
+        "id": "p6-s7-p3-q2",
+        "slot": 2,
+        "category": "sentence",
+        "categoryLabel": "整句插入",
+        "options": [
+          "One gallery even highlights a full-scale ship rudder recovered from a 1780 shipwreck.",
+          "The museum gift shop will temporarily close at 4:00 P.M. for annual inventory checks.",
+          "Parking rates in the downtown garage increase on public holidays.",
+          "Previous exhibitions focused primarily on twentieth-century industrial architecture."
+        ],
+        "optionTranslations": [
+          "其中一個展間甚至重點展出從 1780 年沉船中打撈修復的全尺寸船舵。",
+          "博物館紀念品店將於下午四點暫時關閉以進行年度盤點。",
+          "市中心停車場的收費標準在國定假日將會調漲。",
+          "先前的展覽主要聚焦於二十世紀的工業建築。"
+        ],
+        "answerIndex": 0,
+        "explanation": "本段介紹展覽的實體展品與展廳動線，前句提及古代商船與蒸汽船，後句接著說明「主展廳沿途的互動式觸控螢幕也將（will also）提供體驗」，空格填入 (A)「其中一個展間甚至重點展出從 1780 年沉船中打撈修復的全尺寸船舵」，最能自然銜接實體展品與 also 引導的數位設施。"
+      },
+      {
+        "id": "p6-s7-p3-q3",
+        "slot": 3,
+        "category": "vocab",
+        "categoryLabel": "商務字彙",
+        "options": ["reluctant", "negligible", "redundant", "compelling"],
+        "answerIndex": 3,
+        "explanation": "館長正在宣傳新特展的價值，修飾名詞 look（視角、呈現方式）應選正面評價字彙，故選 (D) compelling（引人入勝的、極具說服力的）。(A) reluctant（不情願的）、(B) negligible（微不足道的）、(C) redundant（多餘的）皆與新聞稿宣傳語氣相悖。"
+      },
+      {
+        "id": "p6-s7-p3-q4",
+        "slot": 4,
+        "category": "pos",
+        "categoryLabel": "詞性判斷",
+        "options": ["convenient", "convenience", "conveniently", "convenientness"],
+        "answerIndex": 1,
+        "explanation": "空格位於介系詞 for 與比較級形容詞 greater 之後，需填入名詞作為受詞，構成片語 for greater convenience（為了更高的便利性），故選 (B) convenience。(D) convenientness 非標準用字。",
+        "optionBreakdown": [
+          { "pos": "adj.", "meaning": "方便的、便利的" },
+          { "pos": "n.", "meaning": "便利、方便" },
+          { "pos": "adv.", "meaning": "便利地、就近地" },
+          { "pos": "n. (誤)", "meaning": "非標準英文詞彙" }
+        ]
+      }
+    ],
+    "vocabItems": [
+      { "word": "debut", "partOfSpeech": "v.", "meaning": "首次亮相、開幕展出" },
+      { "word": "excerpt", "partOfSpeech": "n.", "meaning": "節錄、摘錄" },
+      { "word": "compelling", "partOfSpeech": "adj.", "meaning": "引人入勝的、令人信服的" },
+      { "word": "reserve", "partOfSpeech": "v.", "meaning": "預約、保留" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-p6-s7-5",
+        "phrase": "in partnership with",
+        "meaning": "與……合作",
+        "example": "The city council launched the bike-sharing program in partnership with a local tech firm.",
+        "exampleZh": "市議會與一家當地科技公司合作推出了公共自行車計畫。"
+      },
+      {
+        "id": "phr-p6-s7-6",
+        "phrase": "on view",
+        "meaning": "展出中、供人觀賞",
+        "example": "Rare botanical illustrations will remain on view at the central library until August.",
+        "exampleZh": "珍稀的植物學插畫將於中央圖書館展出至八月。"
+      }
+    ]
+  },
+  {
+    "id": "p6-s7-p4",
+    "passageNumber": 4,
+    "docType": "訂閱帳單更新通知",
+    "title": "Important Notice: Upcoming Updates to Your CloudSuite Subscription Billing",
+    "paragraphs": [
+      "Dear Valued Subscriber, Thank you for relying on CloudSuite Pro for your daily document collaboration and cloud storage needs. We are writing to inform you of upcoming improvements to our billing system that will take effect on July 1. Under the updated framework, monthly invoices will be issued on the first calendar day of each month [1] the original sign-up date.",
+      "This adjustment will simplify accounting for multi-user business plans by aligning all seat additions and storage upgrades onto a single consolidated statement. For your upcoming transition cycle, you will see a [2] charge covering only the days between your previous billing date and June 30.",
+      "No action is required on your part if your payment card on file remains valid. However, if your company needs to update its tax identification number or switch to annual invoicing, please revise your billing preferences in the Account Settings tab before June 25. Customers who transition to annual billing before that deadline [3] a 15 percent discount on their first full-year renewal.",
+      "[4] Should you have any questions about your upcoming statement, our billing specialists are ready to assist you via live chat or at billing@cloudsuite.example.com."
+    ],
+    "translation": "親愛的尊榮訂閱用戶：感謝您信賴並使用 CloudSuite Pro 處理日常文件協作與雲端儲存需求。我們特此通知您，本公司的帳單系統將於 7 月 1 日起進行升級調整。在更新後的架構下，每月帳單將於每個月的日曆首日開立，而非依照原先的註冊日期。\n\n這項調整將所有新增席次與儲存空間升級整合至單一合併對帳單上，藉此簡化多用戶企業方案的會計作業。在即將到來的過渡週期中，您將會看到一筆按比例計算的費用，僅涵蓋您上一個計費日至 6 月 30 日之間的天數。\n\n若您帳戶內儲存的付款卡仍為有效狀態，則無須採取任何操作。然而，若貴公司需要更新統一編號或改為年度計費，請於 6 月 25 日前至「帳戶設定」分頁修改您的帳單偏好設定。在該截止日前轉為年度計費的客戶，將在首年完整續約時獲得 15% 的折扣。\n\n過渡期結束後，您的自動付款排程將會不中斷地持續執行。若您對即將開立的帳單有任何疑問，我們的帳務專員隨時樂意透過線上即時客服或電子郵件 billing@cloudsuite.example.com 為您服務。",
+    "questions": [
+      {
+        "id": "p6-s7-p4-q1",
+        "slot": 1,
+        "category": "prep",
+        "categoryLabel": "上下文轉折",
+        "options": ["along with", "due to", "in case of", "rather than"],
+        "answerIndex": 3,
+        "explanation": "前文提及帳單系統更新後，將改為每月一日開立帳單，取代原本的註冊日期（the original sign-up date），前後為「取捨、替代」關係，故選 (D) rather than（而非、而不是）。(A) along with（連同）、(B) due to（由於）、(C) in case of（萬一）皆不合邏輯。"
+      },
+      {
+        "id": "p6-s7-p4-q2",
+        "slot": 2,
+        "category": "pos",
+        "categoryLabel": "詞性判斷",
+        "options": ["prorated", "prorate", "proration", "prorating"],
+        "answerIndex": 0,
+        "explanation": "空格位於不定冠詞 a 與單數名詞 charge（費用）之間，需填入形容詞修飾 charge，表示「按比例計算的（費用）」，故選過去分詞作形容詞用的 (A) prorated。",
+        "optionBreakdown": [
+          { "pos": "adj.", "meaning": "按比例分配計算的" },
+          { "pos": "v.", "meaning": "按比例計算" },
+          { "pos": "n.", "meaning": "按比例分攤" },
+          { "pos": "v.-ing", "meaning": "正按比例分配（動名詞／現在分詞）" }
+        ]
+      },
+      {
+        "id": "p6-s7-p4-q3",
+        "slot": 3,
+        "category": "tense",
+        "categoryLabel": "時態語態",
+        "options": ["received", "will receive", "were receiving", "have received"],
+        "answerIndex": 1,
+        "explanation": "本句說明在未來截止日（before that deadline / June 25）前改為年度計費的客戶「將會獲得」折扣，描述尚未發生的未來結果，故選未來式 (B) will receive。"
+      },
+      {
+        "id": "p6-s7-p4-q4",
+        "slot": 4,
+        "category": "sentence",
+        "categoryLabel": "整句插入",
+        "options": [
+          "Free trial accounts are automatically deleted after fourteen days of inactivity.",
+          "Our mobile application has recently added offline editing support for tablet users.",
+          "Once the transition period concludes, your automatic payment schedule will continue seamlessly.",
+          "Please remember to back up your local files before installing the desktop update."
+        ],
+        "optionTranslations": [
+          "免費試用帳戶在閒置十四天後將會自動刪除。",
+          "我們的行動應用程式近期已為平板用戶新增離線編輯支援。",
+          "一旦過渡期結束，您的自動付款排程將會無縫延續。",
+          "安裝桌面版更新前，請記得先備份您的本機檔案。"
+        ],
+        "answerIndex": 2,
+        "explanation": "前段說明過渡期與截止日前的設定修改，最後一段總結後續付款與客服聯絡資訊，故空格填入 (C)「一旦過渡期結束，您的自動付款排程將會無縫延續」能讓用戶安心並自然銜接結尾的客服聯絡句。"
+      }
+    ],
+    "vocabItems": [
+      { "word": "framework", "partOfSpeech": "n.", "meaning": "架構、體制" },
+      { "word": "consolidated", "partOfSpeech": "adj.", "meaning": "合併的、整合的" },
+      { "word": "prorated", "partOfSpeech": "adj.", "meaning": "按比例計算的" },
+      { "word": "seamlessly", "partOfSpeech": "adv.", "meaning": "無縫地、順暢地" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-p6-s7-7",
+        "phrase": "take effect",
+        "meaning": "生效、開始實施",
+        "example": "The revised baggage weight limits will take effect on the first of next month.",
+        "exampleZh": "修訂後的行李重量限制將於下個月一號開始生效。"
+      },
+      {
+        "id": "phr-p6-s7-8",
+        "phrase": "on file",
+        "meaning": "存檔備案的、已登記在案的",
+        "example": "Please verify that the mailing address we have on file is still accurate.",
+        "exampleZh": "請確認我們系統中留存的通訊地址是否仍然正確。"
+      }
+    ]
+  }
+]

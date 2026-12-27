@@ -1,0 +1,360 @@
+[
+  {
+    "id": "p6-s6-p1",
+    "passageNumber": 1,
+    "docType": "航班異動通知信",
+    "title": "Important Update Regarding Your Upcoming Flight Reservation — Booking #AL-8492",
+    "paragraphs": [
+      "Dear Mr. Lin, Thank you for choosing Horizon Air for your upcoming trip from Taipei to Seattle on November 14. Due to a minor operational adjustment at our departure terminal, the departure time of Flight HA-206 has been moved forward by 45 minutes. Under the revised schedule, your flight will now depart at 9:15 A.M. instead of 10:00 A.M., while your seat assignment, meal preference, and checked baggage allowance will remain [1] unchanged.",
+      "Please arrive at Check-In Counter 4 at least two hours before your new departure time. [2] All existing boarding passes showing the previous 10:00 A.M. departure have been automatically invalidated, so please download your updated mobile boarding pass via our website or mobile app.",
+      "If the revised departure time [3] with your connecting flight or ground transportation arrangements, you are eligible to rebook on an alternative flight on the same date at no additional fee. Rebooking requests must be submitted through our Manage Booking portal no later than November 10.",
+      "We appreciate your flexibility and look forward to [4] you aboard Horizon Air next month. Should you need further assistance, please call our 24-hour reservation center at 1-800-555-0148."
+    ],
+    "translation": "敬愛的林先生：\n\n感謝您選擇搭乘地平線航空（Horizon Air）於 11 月 14 日自台北飛往西雅圖的航班。由於出發航廈進行微幅營運調整，HA-206 班機的起飛時間已提前 45 分鐘。依據調整後的時刻表，您的班機現將於上午 9:15 起飛，而非原訂的上午 10:00；同時，您的座位分配、餐點偏好及託運行李額度將維持完全不變。\n\n請於新起飛時間前至少兩小時抵達 4 號報到櫃檯。預留充裕的時間將可確保安全檢查與行李託運作業順暢。所有顯示先前上午 10:00 起飛的舊版登機證皆已自動失效，請透過本公司官網或行動應用程式下載您更新後的電子登機證。\n\n若調整後的起飛時間與您的轉機航班或地面交通安排有所衝突，您有資格免費改訂同日的其他替代班機。改訂申請最遲須於 11 月 10 日前透過我們的「管理預訂」入口網站送出。\n\n感謝您的體諒與配合，我們期待下個月在機上歡迎您的搭乘。若需進一步協助，請撥打 24 小時訂位中心專線 1-800-555-0148。",
+    "questions": [
+      {
+        "id": "p6-s6-p1-q1",
+        "slot": 1,
+        "category": "pos",
+        "categoryLabel": "詞性判斷",
+        "options": ["complete", "completely", "completion", "completeness"],
+        "answerIndex": 1,
+        "explanation": "空格位於連綴動詞 remain 與形容詞 unchanged（未改變的）之間，需填入副詞來修飾形容詞 unchanged，故選 (B) completely（完全地）。",
+        "optionBreakdown": [
+          { "pos": "adj./v.", "meaning": "完整的；完成" },
+          { "pos": "adv.", "meaning": "完全地、徹底地" },
+          { "pos": "n.", "meaning": "完成、結束" },
+          { "pos": "n.", "meaning": "完整性、圓滿" }
+        ]
+      },
+      {
+        "id": "p6-s6-p1-q2",
+        "slot": 2,
+        "category": "sentence",
+        "categoryLabel": "整句插入",
+        "options": [
+          "In-flight meals are prepared by our award-winning culinary partners.",
+          "Passengers traveling in business class enjoy complimentary lounge access.",
+          "Our customer loyalty program allows members to redeem points for hotel stays.",
+          "Allowing extra time will ensure smooth security screening and baggage drop-off."
+        ],
+        "optionTranslations": [
+          "機上餐點由我們屢獲殊榮的餐飲合作夥伴精心製作。",
+          "搭乘商務艙的旅客可免費使用貴賓室。",
+          "我們的顧客忠誠計畫讓會員能以點數兌換飯店住宿。",
+          "預留充裕的時間將可確保安全檢查與行李託運作業順暢。"
+        ],
+        "answerIndex": 3,
+        "explanation": "前句提醒旅客至少於起飛前兩小時抵達報到櫃檯，(D)「預留充裕的時間將可確保安全檢查與行李託運作業順暢」承接提早到場的原因，與語境最為連貫。"
+      },
+      {
+        "id": "p6-s6-p1-q3",
+        "slot": 3,
+        "category": "vocab",
+        "categoryLabel": "商務字彙",
+        "options": ["conflicts", "complies", "collaborates", "concludes"],
+        "answerIndex": 0,
+        "explanation": "依後文所述可免費改訂替代班機，可知此處假設新起飛時間與轉機或交通「衝突」，conflict with 為固定搭配，意為「與……衝突」，故選 (A)。(B) 遵守、(C) 合作、(D) 結束均不合語意。"
+      },
+      {
+        "id": "p6-s6-p1-q4",
+        "slot": 4,
+        "category": "tense",
+        "categoryLabel": "時態語態",
+        "options": ["welcome", "welcomed", "welcoming", "will welcome"],
+        "answerIndex": 2,
+        "explanation": "片語 look forward to（期待）中的 to 為介系詞，後方須接名詞或動名詞（V-ing），故選 (C) welcoming。"
+      }
+    ],
+    "vocabItems": [
+      { "word": "operational", "partOfSpeech": "adj.", "meaning": "營運上的、操作上的" },
+      { "word": "invalidate", "partOfSpeech": "v.", "meaning": "使無效、作廢" },
+      { "word": "eligible", "partOfSpeech": "adj.", "meaning": "有資格的、符合條件的" },
+      { "word": "itinerary", "partOfSpeech": "n.", "meaning": "行程表、旅行路線" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-p6-s6-1",
+        "phrase": "move forward",
+        "meaning": "將（時間）提前；推動進展",
+        "example": "The project review meeting has been moved forward to Thursday morning.",
+        "exampleZh": "專案審查會議已提前至週四上午舉行。"
+      },
+      {
+        "id": "phr-p6-s6-2",
+        "phrase": "at no additional fee",
+        "meaning": "免額外費用地",
+        "example": "Guests may reschedule their hotel reservation up to 48 hours ahead at no additional fee.",
+        "exampleZh": "房客最遲可於 48 小時前免費重新安排飯店預訂時間。"
+      }
+    ]
+  },
+  {
+    "id": "p6-s6-p2",
+    "passageNumber": 2,
+    "docType": "員工健康計畫備忘錄",
+    "title": "MEMO: Launch of the 2026 Employee Wellness & Ergonomics Initiative",
+    "paragraphs": [
+      "To: All Full-Time and Part-Time Staff | From: Human Resources Department | Date: April 3. Beginning May 1, Northstar Logistics will introduce an expanded wellness program designed to support employees' physical and mental health. [1] past initiatives that focused solely on gym discounts, this new program covers ergonomic desk accessories, mindfulness workshops, and annual nutrition consultations. Under the updated benefits package, every staff member will receive an annual wellness stipend of $400.",
+      "To help staff take full advantage of these offerings, HR will host two 30-minute information sessions in Conference Room B next Tuesday at 10:00 A.M. and 2:00 P.M. [2] Attendance is optional, though employees planning to submit reimbursement claims during the first quarter are strongly encouraged to join one of the briefings.",
+      "Additionally, certified ergonomists will visit each floor during the third week of May to [3] individual workstation setups and recommend posture-friendly adjustments. Employees who wish to schedule a one-on-one assessment should sign up on the intranet calendar by April 25.",
+      "We believe that investing in employee well-being leads to higher job satisfaction and [4] workplace productivity. Thank you for helping make Northstar Logistics a healthier place to work."
+    ],
+    "translation": "收件人：全體正職及兼職人員｜寄件人：人力資源部｜日期：4 月 3 日。\n\n自 5 月 1 日起，北星物流（Northstar Logistics）將推出一項擴展版健康促進計畫，旨在支持員工的身心健康。與過去僅著重於健身房折扣的方案不同，這項新計畫涵蓋人體工學辦公配件、正念工作坊以及年度營養諮詢。依據更新後的福利方案，每位員工每年皆可獲得 400 美元的健康津貼。\n\n為協助同仁充分利用這些資源，人資部將於下週二上午 10:00 及下午 2:00 在 B 會議室舉辦兩場 30 分鐘的說明會。在說明會期間，專案協調人員將會講解如何將收據上傳至福利系統。員工可自由決定是否參加，但我們強烈鼓勵計畫於第一季申請報銷的同仁參與其中一場說明會。\n\n此外，認證人體工學專家將於 5 月第三週走訪各樓層，評估個人工作站配置並提出有助良好姿勢的調整建議。希望預約一對一評估的員工，請於 4 月 25 日前至內部網路行事曆完成登記。\n\n我們相信投資員工福祉能帶來更高的工作滿意度與永續的職場生產力。感謝各位共同努力，讓北星物流成為更健康的工作環境。",
+    "questions": [
+      {
+        "id": "p6-s6-p2-q1",
+        "slot": 1,
+        "category": "prep",
+        "categoryLabel": "上下文轉折",
+        "options": ["Because of", "In addition to", "Unlike", "Regardless of"],
+        "answerIndex": 2,
+        "explanation": "前段比較「過去僅著重健身房折扣的舊方案」與「涵蓋多元項目且提供津貼的新計畫」，兩者呈現對比關係，故選 (C) Unlike（與……不同）。(A) 因為、(B) 除了……之外、(D) 不管皆不符對比邏輯。"
+      },
+      {
+        "id": "p6-s6-p2-q2",
+        "slot": 2,
+        "category": "sentence",
+        "categoryLabel": "整句插入",
+        "options": [
+          "During the sessions, coordinators will explain how to upload receipts to the benefits portal.",
+          "The cafeteria menu will be revised next month to include more vegetarian options.",
+          "All company laptops must be returned to the IT desk for software updates.",
+          "Parking permits for the underground garage will expire at the end of June."
+        ],
+        "optionTranslations": [
+          "在說明會期間，專案協調人員將會講解如何將收據上傳至福利系統。",
+          "員工餐廳菜單將於下個月調整，納入更多素食餐點。",
+          "所有公司筆記型電腦皆須繳回資訊部櫃檯進行軟體更新。",
+          "地下停車場的停車證將於六月底到期。"
+        ],
+        "answerIndex": 0,
+        "explanation": "前句說明人資部將舉辦兩場說明會，後句提及計畫申請報銷（reimbursement claims）的同仁應出席，(A) 補充說明會將介紹「上傳收據至福利系統」的報銷操作流程，精準銜接前後文。"
+      },
+      {
+        "id": "p6-s6-p2-q3",
+        "slot": 3,
+        "category": "vocab",
+        "categoryLabel": "商務字彙",
+        "options": ["postpone", "manufacture", "dismiss", "evaluate"],
+        "answerIndex": 3,
+        "explanation": "專家走訪各樓層的目的是「評估」員工工作站配置並提出調整建議（後文亦呼應 assessment 一詞），故選 (D) evaluate（評估）。(A) 延後、(B) 製造、(C) 解散／駁回皆不合文意。"
+      },
+      {
+        "id": "p6-s6-p2-q4",
+        "slot": 4,
+        "category": "pos",
+        "categoryLabel": "詞性判斷",
+        "options": ["sustain", "sustainable", "sustainability", "sustainably"],
+        "answerIndex": 1,
+        "explanation": "空格位於對等連接詞 and 之後、名詞片語 workplace productivity（職場生產力）之前，與前方的 higher 並列，需填入形容詞來修飾 productivity，故選 (B) sustainable（永續的、可持續的）。",
+        "optionBreakdown": [
+          { "pos": "v.", "meaning": "維持、支撐" },
+          { "pos": "adj.", "meaning": "永續的、可持續的" },
+          { "pos": "n.", "meaning": "永續性、持續能力" },
+          { "pos": "adv.", "meaning": "永續地、可持續地" }
+        ]
+      }
+    ],
+    "vocabItems": [
+      { "word": "initiative", "partOfSpeech": "n.", "meaning": "新方案、倡議行動" },
+      { "word": "stipend", "partOfSpeech": "n.", "meaning": "津貼、補助金" },
+      { "word": "reimbursement", "partOfSpeech": "n.", "meaning": "報銷、實報實銷補償" },
+      { "word": "evaluate", "partOfSpeech": "v.", "meaning": "評估、評價" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-p6-s6-3",
+        "phrase": "take full advantage of",
+        "meaning": "充分利用",
+        "example": "Employees are encouraged to take full advantage of the company's tuition assistance program.",
+        "exampleZh": "公司鼓勵員工充分利用進修學費補助計畫。"
+      },
+      {
+        "id": "phr-p6-s6-4",
+        "phrase": "sign up",
+        "meaning": "報名、登記",
+        "example": "Please sign up for the afternoon workshop before Friday at 5:00 P.M.",
+        "exampleZh": "請於週五下午 5:00 前報名參加下午的工作坊。"
+      }
+    ]
+  },
+  {
+    "id": "p6-s6-p3",
+    "passageNumber": 3,
+    "docType": "辦公設備租賃通知",
+    "title": "Notice of Scheduled Maintenance and Lease Renewal — Multifunction Printers",
+    "paragraphs": [
+      "Dear Valued Client, According to our records, your 36-month commercial lease agreement with Apex Office Solutions for four ProPrint X900 multifunction copiers [1] on July 31. Unless we receive written notice of termination at least 30 days prior to that date, your contract will automatically renew on a month-to-month basis at the standard rate.",
+      "If you prefer to upgrade to our newest ProPrint Z200 series—which features faster duplex scanning and lower toner consumption—we can arrange a seamless hardware swap at no installation cost. [2] Our account specialists would be happy to prepare a customized cost comparison based on your office's monthly print volume.",
+      "Please also note that a certified technician will visit your premises on June 18 between 9:00 A.M. and 11:00 A.M. to perform a routine check and ensure [3] operation of the existing units. Each printer will be offline for approximately 20 minutes [4] the diagnostic check and roller cleaning are completed."
+    ],
+    "translation": "敬愛的客戶：\n\n根據本公司紀錄，貴公司與頂峰辦公方案（Apex Office Solutions）簽訂之四台 ProPrint X900 多功能影印機的 36 個月商業租賃合約，將於 7 月 31 日到期。除非我們在該日期至少 30 天前收到書面終止通知，否則您的合約將按標準費率自動轉為按月續租。\n\n若貴公司有意升級至我們最新的 ProPrint Z200 系列——該機種具備更快的雙面掃描速度與更低的碳粉消耗量——我們可為您安排無縫硬體更換，且不收取安裝費用。此外，凡於 7 月 15 日前簽訂三年期新租約的客戶，皆可享有 12% 的折扣優惠。我們的客戶專員非常樂意依據貴辦公室的每月列印量，為您準備客製化的費用比較表。\n\n亦請留意，認證技術人員將於 6 月 18 日上午 9:00 至 11:00 期間前往貴公司進行例行檢查，以確保現有設備維持穩定可靠的運作。在進行診斷檢測與滾輪清潔期間，每台印表機將會離線約 20 分鐘。",
+    "questions": [
+      {
+        "id": "p6-s6-p3-q1",
+        "slot": 1,
+        "category": "tense",
+        "categoryLabel": "時態語態",
+        "options": ["expires", "expired", "had expired", "was expiring"],
+        "answerIndex": 0,
+        "explanation": "合約到期日（7 月 31 日）屬於既定的時間表與合約條款事實，英文中常用現在簡單式表示確定的未來日程或合約到期時間，故選 (A) expires。"
+      },
+      {
+        "id": "p6-s6-p3-q2",
+        "slot": 2,
+        "category": "sentence",
+        "categoryLabel": "整句插入",
+        "options": [
+          "Toner cartridges should be stored in a cool, dry cabinet away from sunlight.",
+          "The reception desk will remain closed during the national holiday.",
+          "Moreover, clients who sign a new three-year lease before July 15 receive a 12 percent discount.",
+          "Several staff members attended an external seminar on financial auditing last week."
+        ],
+        "optionTranslations": [
+          "碳粉匣應存放於陰涼乾燥的櫃中，避免陽光直射。",
+          "接待櫃檯於國定假日期間將不對外開放。",
+          "此外，凡於 7 月 15 日前簽訂三年期新租約的客戶，皆可享有 12% 的折扣優惠。",
+          "數名員工上週參加了外部舉辦的財務稽核研討會。"
+        ],
+        "answerIndex": 2,
+        "explanation": "前句介紹升級新機型並免收安裝費的方案，後句接續提到專員可協助製作「費用比較表」，故選 (C) 補充新租約的折扣優惠，使方案與價格討論完美銜接。"
+      },
+      {
+        "id": "p6-s6-p3-q3",
+        "slot": 3,
+        "category": "pos",
+        "categoryLabel": "詞性判斷",
+        "options": ["rely", "reliable", "reliability", "reliably"],
+        "answerIndex": 1,
+        "explanation": "空格位於動詞 ensure 之後、名詞 operation（運作）之前，需填入形容詞來修飾名詞 operation，故選 (B) reliable（可靠的、穩定的）。",
+        "optionBreakdown": [
+          { "pos": "v.", "meaning": "依賴、仰賴" },
+          { "pos": "adj.", "meaning": "可靠的、穩定的" },
+          { "pos": "n.", "meaning": "可靠性、信賴度" },
+          { "pos": "adv.", "meaning": "可靠地、穩定地" }
+        ]
+      },
+      {
+        "id": "p6-s6-p3-q4",
+        "slot": 4,
+        "category": "prep",
+        "categoryLabel": "上下文轉折",
+        "options": ["whereas", "unless", "although", "while"],
+        "answerIndex": 3,
+        "explanation": "句意為「在診斷檢測與滾輪清潔進行期間，每台印表機將離線約 20 分鐘」，連接兩個同時進行的動作或期間應選 (D) while（當……的時候、在……期間）。(A) 然而、(B) 除非、(C) 雖然皆不合邏輯。"
+      }
+    ],
+    "vocabItems": [
+      { "word": "termination", "partOfSpeech": "n.", "meaning": "終止、結束" },
+      { "word": "duplex", "partOfSpeech": "adj.", "meaning": "雙面的、雙向的" },
+      { "word": "premises", "partOfSpeech": "n.", "meaning": "營業場所、建築物與用地" },
+      { "word": "diagnostic", "partOfSpeech": "adj.", "meaning": "診斷的、檢測的" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-p6-s6-5",
+        "phrase": "prior to",
+        "meaning": "在……之前",
+        "example": "All reimbursement forms must be approved by a supervisor prior to submission.",
+        "exampleZh": "所有報銷申請表在送出前皆須經主管核准。"
+      },
+      {
+        "id": "phr-p6-s6-6",
+        "phrase": "on a month-to-month basis",
+        "meaning": "以按月計算的方式",
+        "example": "After the initial one-year term, the storage unit can be rented on a month-to-month basis.",
+        "exampleZh": "在首年租期結束後，該儲藏室可改以按月租賃的方式續約。"
+      }
+    ]
+  },
+  {
+    "id": "p6-s6-p4",
+    "passageNumber": 4,
+    "docType": "門市開幕宣傳單",
+    "title": "GRAND OPENING: Harborview Home & Living — Downtown Flagship Store",
+    "paragraphs": [
+      "We are thrilled to announce that Harborview Home & Living will open its newest flagship showroom at 420 Market Street on Saturday, September 12, at 10:00 A.M. Spanning two bright floors, the store [1] our complete collection of solid-wood furniture, organic bedding, and handcrafted ceramic tableware.",
+      "To celebrate our arrival in the downtown neighborhood, the first 150 shoppers through the doors on opening day will receive a complimentary woven tote bag and a 20 percent discount voucher valid on any single item. [2] Throughout the weekend, local baristas will also serve complimentary iced coffee and pastries in the courtyard garden.",
+      "Whether you are furnishing a new apartment or simply refreshing a favorite room, our knowledgeable design associates are ready to offer [3] recommendations tailored to your space and budget. Customers who spend $100 or more during opening weekend can also enter a raffle to win a dining set, and two-hour garage parking will be [4] with any purchase."
+    ],
+    "translation": "我們非常欣喜地宣布，海景居家生活館（Harborview Home & Living）將於 9 月 12 日（週六）上午 10:00，在市場街 420 號盛大開幕全新旗艦展示中心。這間佔地兩層、採光明亮的門市將完整展示我們全系列的實木家具、有機寢具以及手工陶瓷餐具。\n\n為慶祝我們進駐市中心商圈，開幕日當天前 150 位進店的顧客將獲得免費編織托特包乙個，以及一張可用於任一單品的八折優惠券。此外，現場不插電音樂演出與免費居家風格諮詢將於中午 12:00 至下午 4:00 舉行。整個週末期間，當地咖啡師也將在庭院花園免費供應冰咖啡與精緻糕點。\n\n無論您正準備佈置新居，或只是想為喜愛的房間煥然一新，我們專業的設計顧問都已準備好根據您的空間與預算，提供量身訂做的個人化建議。開幕週末消費滿 100 美元以上的顧客，還可參加餐桌椅組抽獎活動，且憑任一消費即可折抵兩小時停車場停車費。",
+    "questions": [
+      {
+        "id": "p6-s6-p4-q1",
+        "slot": 1,
+        "category": "tense",
+        "categoryLabel": "時態語態",
+        "options": ["showcased", "was showcasing", "has been showcased", "will showcase"],
+        "answerIndex": 3,
+        "explanation": "前句指出新旗艦門市「將於 9 月 12 日開幕（will open）」，主詞 the store 為執行展示動作的主體（主動語態），因此需使用未來式主動語態，故選 (D) will showcase。"
+      },
+      {
+        "id": "p6-s6-p4-q2",
+        "slot": 2,
+        "category": "sentence",
+        "categoryLabel": "整句插入",
+        "options": [
+          "Store employees are asked to park in the rear lot behind the warehouse.",
+          "In addition, live acoustic music and free home-styling consultations will run from noon until 4:00 P.M.",
+          "Online orders placed after 5:00 P.M. are processed on the following business day.",
+          "Defective appliances may be exchanged within fourteen days with the original receipt."
+        ],
+        "optionTranslations": [
+          "門市員工請將車輛停放於倉庫後方的停車場。",
+          "此外，現場不插電音樂演出與免費居家風格諮詢將於中午 12:00 至下午 4:00 舉行。",
+          "下午 5:00 後送出的線上訂單將於次一營業日處理。",
+          "瑕疵電器憑原始收據可於十四天內辦理換貨。"
+        ],
+        "answerIndex": 1,
+        "explanation": "本段介紹開幕慶祝活動與贈品，前句說明早鳥禮遇，後句補充週末免費咖啡與糕點，(B) 延續開幕活動主題補充音樂演出與居家諮詢時段，前後語氣與結構最為契合。"
+      },
+      {
+        "id": "p6-s6-p4-q3",
+        "slot": 3,
+        "category": "pos",
+        "categoryLabel": "詞性判斷",
+        "options": ["personalize", "personality", "personalized", "personally"],
+        "answerIndex": 2,
+        "explanation": "空格位於動詞 offer 之後、名詞 recommendations（建議）之前，需填入形容詞修飾 recommendations，表示「量身訂做的、個人化的」建議，故選 (C) personalized。",
+        "optionBreakdown": [
+          { "pos": "v.", "meaning": "使個人化、客製化" },
+          { "pos": "n.", "meaning": "個性、人格特質" },
+          { "pos": "adj.", "meaning": "個人化的、量身訂做的" },
+          { "pos": "adv.", "meaning": "親自地、就個人而言" }
+        ]
+      },
+      {
+        "id": "p6-s6-p4-q4",
+        "slot": 4,
+        "category": "vocab",
+        "categoryLabel": "商務字彙",
+        "options": ["validated", "hesitated", "postponed", "exceeded"],
+        "answerIndex": 0,
+        "explanation": "在零售與商業用語中，validate parking 指「驗證並折抵停車費」，句意為「憑任一消費即可折抵兩小時停車場停車費」，故選 (A) validated。(B) 猶豫、(C) 延後、(D) 超越皆不合文意。"
+      }
+    ],
+    "vocabItems": [
+      { "word": "flagship", "partOfSpeech": "adj./n.", "meaning": "旗艦的；旗艦店" },
+      { "word": "complimentary", "partOfSpeech": "adj.", "meaning": "免費贈送的、招待的" },
+      { "word": "associate", "partOfSpeech": "n.", "meaning": "門市專員、同事、夥伴" },
+      { "word": "validate", "partOfSpeech": "v.", "meaning": "驗證（並折抵停車費等）、核實" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-p6-s6-7",
+        "phrase": "tailored to",
+        "meaning": "量身訂做以符合……",
+        "example": "The consulting firm provides financial strategies tailored to small business owners.",
+        "exampleZh": "該顧問公司提供專為小型企業主量身訂做的財務策略。"
+      },
+      {
+        "id": "phr-p6-s6-8",
+        "phrase": "valid on",
+        "meaning": "適用於……、在……上有效",
+        "example": "This promotional code is valid on all online purchases over $50.",
+        "exampleZh": "此優惠代碼適用於所有滿 50 美元的線上消費。"
+      }
+    ]
+  }
+]

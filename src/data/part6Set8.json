@@ -1,0 +1,422 @@
+[
+  {
+    "id": "p6-s8-p1",
+    "passageNumber": 1,
+    "docType": "商務電子郵件",
+    "title": "Subject: Update and Apology Regarding Shipment #OS-4892",
+    "paragraphs": [
+      "Dear Ms. Holloway,\n\nThank you for your recent purchase of commercial espresso machines from Crestline Supplies. We are writing to inform you that your order, originally scheduled to arrive on October 10, [1] due to severe coastal storms that disrupted port operations.",
+      "Our logistics team has already rerouted the cargo through an inland rail hub to minimize any further delay. [2] According to our carrier's latest tracking update, the shipment is now expected to reach your Seattle warehouse by 2:00 P.M. on October 14.",
+      "To express our sincere apologies for the inconvenience this may have caused your café openings, we have applied a 15 percent credit to your account. You may [3] this credit toward any future equipment or maintenance order within the next twelve months.",
+      "If you would prefer to adjust the receiving schedule or require [4] unloading equipment at delivery, please reply directly to this message or call our client support desk at 555-0194.\n\nSincerely,\nMarcus Vance\nCustomer Logistics Manager, Crestline Supplies"
+    ],
+    "translation": "親愛的 Holloway 女士：\n\n感謝您近期向 Crestline Supplies 訂購商用義式濃縮咖啡機。我們特此通知您，原定於 10 月 10 日送達的訂單，因劇烈沿海風暴中斷港口作業而遭到延誤。\n\n我們的物流團隊已將貨物改道經由內陸鐵路樞紐轉運，以盡量減少進一步的延遲。此外，所有易碎組件在轉運過程中皆已由專人檢查並重新加固。根據承運商最新的追蹤更新，該批貨物目前預計將於 10 月 14 日下午 2:00 前送達您位於西雅圖的倉庫。\n\n對於此事可能對您的咖啡館開幕造成的諸多不便，我們謹致上最誠摯的歉意，並已將 15% 的折讓金存入您的帳戶。您可於未來十二個月內，將此折讓金折抵任何設備或維修訂單。\n\n若您希望調整收貨時間，或在交貨時需要額外的卸貨設備，請直接回覆此郵件或致電 555-0194 聯繫我們的客戶支援部門。\n\n謹上\nMarcus Vance\nCrestline Supplies 客戶物流經理",
+    "questions": [
+      {
+        "slot": 1,
+        "id": "p6-s8-p1-q1",
+        "category": "tense",
+        "categoryLabel": "時態語態",
+        "options": [
+          "has been delayed",
+          "was delaying",
+          "will delay",
+          "delays"
+        ],
+        "answerIndex": 0,
+        "explanation": "主詞 your order（您的訂單）為「被延誤」的對象，須使用被動語態；現在完成被動式 has been delayed 表示訂單目前已經處於延誤狀態，最符合通知信語境。"
+      },
+      {
+        "slot": 2,
+        "id": "p6-s8-p1-q2",
+        "category": "sentence",
+        "categoryLabel": "整句插入",
+        "options": [
+          "Our Seattle showroom will be closed next Monday for annual inventory.",
+          "In addition, all fragile components were inspected and re-secured during the transfer.",
+          "Please remember to submit your quarterly tax forms before the end of the month.",
+          "The new espresso machine model features a quieter dual-boiler heating system."
+        ],
+        "optionTranslations": [
+          "我們位於西雅圖的展示中心下週一將因年度盤點而暫停營業。",
+          "此外，所有易碎組件在轉運過程中皆已由專人檢查並重新加固。",
+          "請記得於月底前提交您的季度稅務申報表。",
+          "新款義式咖啡機配備了更安靜的雙鍋爐加熱系統。"
+        ],
+        "answerIndex": 1,
+        "explanation": "前句說明物流團隊已將貨物改道經由鐵路轉運，後句交代最新預計送達時間；(B)「此外，所有易碎組件在轉運過程中皆已由專人檢查並重新加固」延續貨物轉運與保護措施，前後銜接最自然。"
+      },
+      {
+        "slot": 3,
+        "id": "p6-s8-p1-q3",
+        "category": "vocab",
+        "categoryLabel": "商務字彙",
+        "options": [
+          "postpone",
+          "reject",
+          "apply",
+          "cancel"
+        ],
+        "answerIndex": 2,
+        "explanation": "apply ... toward ... 為商務固定搭配，意為「將（款項、折讓金）折抵或應用於……」。postpone（延後）、reject（拒絕）、cancel（取消）皆不符語意。"
+      },
+      {
+        "slot": 4,
+        "id": "p6-s8-p1-q4",
+        "category": "pos",
+        "categoryLabel": "詞性判斷",
+        "options": [
+          "addition",
+          "add",
+          "additionally",
+          "additional"
+        ],
+        "answerIndex": 3,
+        "explanation": "空格位於及物動詞 require 與名詞片語 unloading equipment 之間，需填入形容詞修飾名詞片語，故選 (D) additional（額外的）。",
+        "optionBreakdown": [
+          { "pos": "n.", "meaning": "增加、附加物" },
+          { "pos": "v.", "meaning": "增加、補充" },
+          { "pos": "adv.", "meaning": "此外、另外地" },
+          { "pos": "adj.", "meaning": "額外的、附加的" }
+        ]
+      }
+    ],
+    "vocabItems": [
+      { "word": "reroute", "partOfSpeech": "v.", "meaning": "改道、重新安排路線" },
+      { "word": "fragile", "partOfSpeech": "adj.", "meaning": "易碎的、脆弱的" },
+      { "word": "credit", "partOfSpeech": "n.", "meaning": "折讓金、信用額度" },
+      { "word": "carrier", "partOfSpeech": "n.", "meaning": "承運商、運輸公司" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-p6-s8-apply-toward",
+        "phrase": "apply ... toward ...",
+        "meaning": "將……折抵／應用於……",
+        "example": "You may apply this credit toward any future equipment order within twelve months.",
+        "exampleZh": "您可於十二個月內將此折讓金折抵任何未來的設備訂單。"
+      },
+      {
+        "id": "phr-p6-s8-in-addition",
+        "phrase": "express sincere apologies",
+        "meaning": "致上誠摯歉意",
+        "example": "We would like to express our sincere apologies for the unexpected shipping delay.",
+        "exampleZh": "對於意外的出貨延誤，我們謹致上誠摯的歉意。"
+      }
+    ]
+  },
+  {
+    "id": "p6-s8-p2",
+    "passageNumber": 2,
+    "docType": "公司公告",
+    "title": "NOTICE: Mandatory Annual Cybersecurity Awareness Training",
+    "paragraphs": [
+      "To All Staff:\n\nTo safeguard client records and internal networks against increasingly sophisticated phishing attacks, Meridian Financial is launching its annual cybersecurity training program next Monday, November 4. Completion of this module is [1] for all full-time and part-time personnel.",
+      "The self-paced online course takes approximately 45 minutes and covers password management, secure file sharing, and suspicious email recognition. [2], employees who complete the module before November 15 will automatically qualify for an extended lunch break voucher.",
+      "Upon finishing the final assessment with a score of 80 percent or higher, the learning portal will generate a digital certificate. [3] Please forward any technical questions to the IT Help Desk at extension 210.",
+      "Any employee who fails to [4] the training by Friday, November 22 will have remote VPN access temporarily suspended until all requirements are fulfilled. Thank you for helping us keep our digital infrastructure secure.\n\nInformation Security Office"
+    ],
+    "translation": "致全體員工：\n\n為保護客戶資料與內部網路免受日益精密的網路釣魚攻擊，Meridian Financial 將於下週一（11 月 4 日）啟動年度網路安全培訓計畫。所有全職與兼職人員皆必須完成此課程單元。\n\n此線上自學課程約需 45 分鐘，內容涵蓋密碼管理、安全檔案分享及可疑郵件辨識。此外，於 11 月 15 日前完成課程的員工，將自動獲得延長午休時間的兌換券。\n\n在期末測驗中取得 80% 以上成績後，學習入口網站將會產出一份數位證書。您不需要手動上傳該證書，因為人資系統會自動記錄您的進度。如有任何技術問題，請致電分機 210 轉達 IT 服務台。\n\n任何未能在 11 月 22 日（週五）前完成培訓的員工，其遠端 VPN 存取權限將會暫時停用，直到達成所有要求為止。感謝各位協助維護我們的數位基礎設施安全。\n\n資訊安全辦公室 啟",
+    "questions": [
+      {
+        "slot": 1,
+        "id": "p6-s8-p2-q1",
+        "category": "pos",
+        "categoryLabel": "詞性判斷",
+        "options": [
+          "mandate",
+          "mandatory",
+          "mandatorily",
+          "mandates"
+        ],
+        "answerIndex": 1,
+        "explanation": "空格位於 be 動詞 is 之後，作主詞補語以說明課程的性質，須填入形容詞 (B) mandatory（強制的、必須的）。",
+        "optionBreakdown": [
+          { "pos": "v. / n.", "meaning": "命令、授權；指令" },
+          { "pos": "adj.", "meaning": "強制的、必修的" },
+          { "pos": "adv.", "meaning": "強制地、必須地" },
+          { "pos": "v.", "meaning": "命令（第三人稱單數）" }
+        ]
+      },
+      {
+        "slot": 2,
+        "id": "p6-s8-p2-q2",
+        "category": "prep",
+        "categoryLabel": "上下文轉折",
+        "options": [
+          "Nevertheless",
+          "Otherwise",
+          "Furthermore",
+          "Conversely"
+        ],
+        "answerIndex": 2,
+        "explanation": "前句介紹課程時間與內容，後句補充提早完成課程的額外獎勵措施，前後為遞進補充關係，故選 (C) Furthermore（此外、而且）。Nevertheless（然而）、Otherwise（否則）、Conversely（相反地）皆不符語意。"
+      },
+      {
+        "slot": 3,
+        "id": "p6-s8-p2-q3",
+        "category": "sentence",
+        "categoryLabel": "整句插入",
+        "options": [
+          "All company laptops must be returned to the storage room during office renovations.",
+          "Our external auditors recommended upgrading the lobby security cameras.",
+          "Employees wishing to enroll in advanced coding workshops should contact their supervisors.",
+          "You do not need to upload this document manually, as the HR system records your progress automatically."
+        ],
+        "optionTranslations": [
+          "所有公司筆記型電腦在辦公室整修期間必須歸還至儲藏室。",
+          "我們的外部稽核人員建議升級大廳的安全攝影機。",
+          "希望報名進階程式設計工作坊的員工應聯繫其主管。",
+          "您不需要手動上傳這份文件，因為人資系統會自動記錄您的進度。"
+        ],
+        "answerIndex": 3,
+        "explanation": "前句提到完成測驗後系統會產出數位證書（digital certificate），(D) 中的 this document 即指涉該證書，說明無須手動上傳，前後語意最連貫。"
+      },
+      {
+        "slot": 4,
+        "id": "p6-s8-p2-q4",
+        "category": "vocab",
+        "categoryLabel": "商務字彙",
+        "options": [
+          "complete",
+          "postpone",
+          "ignore",
+          "withdraw"
+        ],
+        "answerIndex": 0,
+        "explanation": "fail to complete the training 意為「未能完成培訓」，與後段 until all requirements are fulfilled（直到達成所有要求）相呼應。postpone（延後）、ignore（忽略）、withdraw（撤回）皆不合句意。"
+      }
+    ],
+    "vocabItems": [
+      { "word": "safeguard", "partOfSpeech": "v.", "meaning": "保護、捍衛" },
+      { "word": "sophisticated", "partOfSpeech": "adj.", "meaning": "精密的、複雜的" },
+      { "word": "suspend", "partOfSpeech": "v.", "meaning": "暫停、中止" },
+      { "word": "fulfill", "partOfSpeech": "v.", "meaning": "履行、達成（條件）" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-p6-s8-self-paced",
+        "phrase": "self-paced",
+        "meaning": "自定進度的、自學式的",
+        "example": "The self-paced online course takes approximately 45 minutes to finish.",
+        "exampleZh": "這門自學式線上課程大約需要 45 分鐘完成。"
+      },
+      {
+        "id": "phr-p6-s8-qualify-for",
+        "phrase": "qualify for",
+        "meaning": "有資格獲得、符合……資格",
+        "example": "Employees who finish early will automatically qualify for a dining voucher.",
+        "exampleZh": "提早完成的員工將自動符合獲得餐券的資格。"
+      }
+    ]
+  },
+  {
+    "id": "p6-s8-p3",
+    "passageNumber": 3,
+    "docType": "活動邀請函",
+    "title": "Invitation: Annual Horizon Foundation Charity Gala",
+    "paragraphs": [
+      "Dear Valued Partners and Colleagues,\n\nWe are delighted to invite you to the Tenth Annual Horizon Foundation Charity Gala, which will take place at the Grand Regency Ballroom on Saturday, December 7, beginning at 6:30 P.M. This year's evening reception aims to raise funds for [1] youth STEM education programs across underserved neighborhoods.",
+      "Over the past decade, your generous sponsorship [2] scholarships for more than 1,400 local students. Guests will enjoy a three-course dinner, live chamber music, and a silent auction featuring artwork donated by regional creators.",
+      "Individual seats are priced at $180, while corporate tables for ten guests are available at a [3] rate of $1,600. All proceeds from ticket sales and auction bids will go directly toward purchasing laboratory equipment and classroom laptops.",
+      "Please confirm your attendance by November 25 through our online registration page so that seating arrangements can be finalized. [4] We look forward to celebrating a decade of community impact with you.\n\nWarm regards,\nElena Rostova\nExecutive Director, Horizon Foundation"
+    ],
+    "translation": "敬愛的合作夥伴與同仁：\n\n我們誠摯邀請您出席第十屆「地平線基金會年度慈善晚宴」，活動將於 12 月 7 日（週六）晚間 6:30 在 Grand Regency 宴會廳隆重舉行。今年的晚宴旨在為資源匱乏社區的青少年 STEM 教育計畫擴展募款。\n\n過去十年來，各位慷慨的贊助已為超過 1,400 名當地學生提供了獎學金。當晚賓客將享用三道式精緻晚宴、現場室內樂演奏，以及包含在地創作者捐贈藝術品的無聲拍賣會。\n\n個人席位票價為 180 美元，十人企業包桌則享有 1,600 美元的優惠價格。門票銷售與拍賣競標的所有收益，將全數直接用於添購實驗室器材與教室筆記型電腦。\n\n請於 11 月 25 日前透過我們的線上報名頁面確認出席，以便我們完成座位安排。當您填寫表格時，也請註明同桌賓客是否有任何過敏或素食需求。期待與您一同慶祝我們回饋社區十週年的重要里程碑。\n\n誠摯問候\nElena Rostova\n地平線基金會執行長",
+    "questions": [
+      {
+        "slot": 1,
+        "id": "p6-s8-p3-q1",
+        "category": "vocab",
+        "categoryLabel": "商務字彙",
+        "options": [
+          "restricting",
+          "postponing",
+          "expanding",
+          "replacing"
+        ],
+        "answerIndex": 2,
+        "explanation": "raise funds for expanding youth STEM education programs 意為「為擴展青少年 STEM 教育計畫募款」，(C) expanding（擴大、擴展）最符合慈善募款宗旨。restricting（限制）、postponing（延後）、replacing（取代）皆不合理。"
+      },
+      {
+        "slot": 2,
+        "id": "p6-s8-p3-q2",
+        "category": "tense",
+        "categoryLabel": "時態語態",
+        "options": [
+          "had provided",
+          "is providing",
+          "was provided",
+          "has provided"
+        ],
+        "answerIndex": 3,
+        "explanation": "句首時間副詞片語 Over the past decade（在過去十年來）表示從過去持續至今的期間，主詞 sponsorship 與「提供」為主動關係，因此應選現在完成式主動語態 (D) has provided。"
+      },
+      {
+        "slot": 3,
+        "id": "p6-s8-p3-q3",
+        "category": "pos",
+        "categoryLabel": "詞性判斷",
+        "options": [
+          "discounted",
+          "discounting",
+          "discounts",
+          "discounter"
+        ],
+        "answerIndex": 0,
+        "explanation": "空格位於不定冠詞 a 與名詞 rate（價格、費率）之間，需填入形容詞修飾 rate；過去分詞轉化的形容詞 (A) discounted（打折的、優惠的）表示「優惠價」，最符合企業包桌十人僅 $1,600（原價 $1,800）的語境。",
+        "optionBreakdown": [
+          { "pos": "adj.", "meaning": "打折的、優惠的" },
+          { "pos": "v-ing", "meaning": "正在打折（現在分詞）" },
+          { "pos": "n. / v.", "meaning": "折扣（複數）；打折" },
+          { "pos": "n.", "meaning": "折扣商店、廉價商店" }
+        ]
+      },
+      {
+        "slot": 4,
+        "id": "p6-s8-p3-q4",
+        "category": "sentence",
+        "categoryLabel": "整句插入",
+        "options": [
+          "The ballroom underwent a complete lighting renovation last spring.",
+          "When completing the form, please also note any allergies or vegetarian preferences for your table.",
+          "Applications for next year's teaching fellowships will open in early February.",
+          "Several local bookstores have agreed to display our annual report at their counters."
+        ],
+        "optionTranslations": [
+          "該宴會廳於去年春天進行了全面的燈光翻新。",
+          "當您填寫表格時，也請註明同桌賓客是否有任何過敏或素食需求。",
+          "明年教學獎助金的申請將於二月初開放。",
+          "幾家當地書店已同意在櫃台展示我們的年度報告。"
+        ],
+        "answerIndex": 1,
+        "explanation": "前句請受邀者透過線上報名頁面（online registration page）確認出席並安排座位，(B) 延續填寫報名表（the form）時一併註明飲食過敏或素食需求，邏輯最為緊密。"
+      }
+    ],
+    "vocabItems": [
+      { "word": "sponsorship", "partOfSpeech": "n.", "meaning": "贊助、資助" },
+      { "word": "underserved", "partOfSpeech": "adj.", "meaning": "資源匱乏的、服務不足的" },
+      { "word": "proceeds", "partOfSpeech": "n.", "meaning": "（活動／銷售）收益、收入" },
+      { "word": "finalize", "partOfSpeech": "v.", "meaning": "敲定、最終確定" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-p6-s8-silent-auction",
+        "phrase": "silent auction",
+        "meaning": "無聲拍賣會（以書面出價競標）",
+        "example": "The gala will feature a silent auction of artwork donated by local creators.",
+        "exampleZh": "這場晚宴將設有由當地創作者捐贈藝術品的無聲拍賣會。"
+      },
+      {
+        "id": "phr-p6-s8-go-toward",
+        "phrase": "go toward",
+        "meaning": "用於……、資助……",
+        "example": "All proceeds from ticket sales will go directly toward purchasing classroom laptops.",
+        "exampleZh": "門票銷售的所有收益將全數直接用於添購教室筆記型電腦。"
+      }
+    ]
+  },
+  {
+    "id": "p6-s8-p4",
+    "passageNumber": 4,
+    "docType": "產業趨勢文章",
+    "title": "Regional Manufacturers Shift Toward Modular Packaging",
+    "paragraphs": [
+      "Across the Pacific Northwest, mid-sized consumer goods manufacturers are rapidly redesigning their shipping workflows to accommodate modular cardboard packaging. [1] By standardizing box dimensions across product lines, companies can stack pallets more densely and cut freight expenses by up to 18 percent.",
+      "Industry analysts note that rising fuel surcharges and stricter municipal recycling regulations have accelerated this transition. Unlike traditional foam inserts, molded fiber trays break down naturally and simplify sorting at distribution hubs. Factory managers also report [2] assembly times, since workers no longer need to cut custom padding for each order.",
+      "[3], adopting a standardized packaging architecture requires substantial upfront investment in automated folding machinery. Smaller suppliers often hesitate to replace functional legacy equipment during periods of sluggish retail demand.",
+      "Even so, packaging consultants predict that regional adoption [4] steadily over the next three years as major grocery chains enforce tougher sustainability scorecards on their vendors."
+    ],
+    "translation": "在整個太平洋西北地區，中型消費品製造商正迅速重新設計其出貨流程，以全面採用模組化紙箱包裝。這種由永續林業協會率先推動的方法，正在減少倉庫浪費與運輸成本。透過跨產品線統一紙箱尺寸，企業得以更緊密地堆疊棧板，並將貨運支出降低高達 18%。\n\n產業分析師指出，不斷攀升的燃油附加費與更嚴格的市政回收法規，加速了這波轉型。不同於傳統泡棉內襯，模塑纖維托盤可自然分解，並簡化物流中心的分類作業。工廠經理也回報組裝時間更為快速，因為作業員不再需要為每筆訂單裁剪客製化緩衝墊。\n\n然而，導入標準化的包裝架構，需要在自動折箱機械上投入可觀的前期資本。在零售需求疲軟的時期，規模較小的供應商往往對汰換仍可運作的舊設備感到猶豫。\n\n儘管如此，包裝顧問預測，隨著大型連鎖超市對供應商實施更嚴格的永續評分標準，未來三年內該地區的採用率仍將穩定成長。",
+    "questions": [
+      {
+        "slot": 1,
+        "id": "p6-s8-p4-q1",
+        "category": "sentence",
+        "categoryLabel": "整句插入",
+        "options": [
+          "This approach, pioneered by sustainable forestry coalitions, reduces both warehouse waste and transit costs.",
+          "Several regional ports recently expanded their cold-storage facilities for fresh seafood.",
+          "Consumers increasingly prefer shopping at neighborhood farmers' markets on weekends.",
+          "Annual trade exhibitions in Portland are expected to attract fewer international exhibitors."
+        ],
+        "optionTranslations": [
+          "這種由永續林業協會率先推動的方法，正在減少倉庫浪費與運輸成本。",
+          "幾個區域港口最近擴建了生鮮海產的冷藏設施。",
+          "消費者越來越喜歡在週末前往社區農夫市集購物。",
+          "波特蘭的年度貿易展預計將吸引較少國際參展商。"
+        ],
+        "answerIndex": 0,
+        "explanation": "前句指出製造商正改採模組化紙箱包裝（modular cardboard packaging），後句接著具體說明如何降低貨運支出高達 18%；(A) 中的 This approach 即回指模組化包裝做法，並帶出減少浪費與運輸成本的效益，銜接最流暢。"
+      },
+      {
+        "slot": 2,
+        "id": "p6-s8-p4-q2",
+        "category": "pos",
+        "categoryLabel": "詞性判斷",
+        "options": [
+          "speed",
+          "rapidly",
+          "faster",
+          "quickness"
+        ],
+        "answerIndex": 2,
+        "explanation": "空格位於及物動詞 report 與複數名詞 assembly times 之間，需填入形容詞來修飾「組裝時間」；(C) faster（更快的）與過去客製裁剪緩衝墊相比，語意最精準。",
+        "optionBreakdown": [
+          { "pos": "n. / v.", "meaning": "速度；加速" },
+          { "pos": "adv.", "meaning": "迅速地、快速地" },
+          { "pos": "adj.", "meaning": "更快的（比較級）" },
+          { "pos": "n.", "meaning": "迅速、敏捷" }
+        ]
+      },
+      {
+        "slot": 3,
+        "id": "p6-s8-p4-q3",
+        "category": "prep",
+        "categoryLabel": "上下文轉折",
+        "options": [
+          "Therefore",
+          "Similarly",
+          "Moreover",
+          "However"
+        ],
+        "answerIndex": 3,
+        "explanation": "前兩段皆在說明模組化包裝的多項優勢，第三段則指出導入需要龐大前期投資、小供應商有所猶豫，前後構成明顯轉折對比，故選 (D) However（然而）。"
+      },
+      {
+        "slot": 4,
+        "id": "p6-s8-p4-q4",
+        "category": "tense",
+        "categoryLabel": "時態語態",
+        "options": [
+          "was rising",
+          "will rise",
+          "has been risen",
+          "had risen"
+        ],
+        "answerIndex": 1,
+        "explanation": "句中動詞 predict（預測）搭配未來時間副詞片語 over the next three years（在未來三年內），且 rise（上升、成長）為不及物動詞沒有被動語態，故應選未來式 (B) will rise。"
+      }
+    ],
+    "vocabItems": [
+      { "word": "accommodate", "partOfSpeech": "v.", "meaning": "配合、容納、適應" },
+      { "word": "surcharge", "partOfSpeech": "n.", "meaning": "附加費、額外費用" },
+      { "word": "substantial", "partOfSpeech": "adj.", "meaning": "可觀的、大量的" },
+      { "word": "sluggish", "partOfSpeech": "adj.", "meaning": "疲軟的、成長緩慢的" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-p6-s8-upfront-investment",
+        "phrase": "upfront investment",
+        "meaning": "前期投資、初期資本投入",
+        "example": "Adopting automated folding systems requires substantial upfront investment.",
+        "exampleZh": "導入自動折箱系統需要相當可觀的前期投資。"
+      },
+      {
+        "id": "phr-p6-s8-break-down",
+        "phrase": "break down",
+        "meaning": "分解、降解",
+        "example": "Molded fiber trays break down naturally without harming the environment.",
+        "exampleZh": "模塑纖維托盤可自然分解而不會危害環境。"
+      }
+    ]
+  }
+]

@@ -1,0 +1,422 @@
+[
+  {
+    "id": "p6-s10-p1",
+    "passageNumber": 1,
+    "docType": "人事公告",
+    "title": "ANNOUNCEMENT: Appointment of Chief Operating Officer",
+    "paragraphs": [
+      "To All Staff,\n\nI am pleased to announce that Elena Vance has been [1] Chief Operating Officer of Crestline Manufacturing, effective October 1. In this role, Ms. Vance will oversee our global supply chain, production facilities, and quality assurance teams across North America and Asia.",
+      "Ms. Vance brings more than fifteen years of executive leadership experience in industrial operations. Prior to joining Crestline, she served as Vice President of Operations at Meridian Dynamics, where she [2] an enterprise-wide automation initiative that reduced manufacturing lead times by 22 percent.",
+      "In addition to her operational achievements, Ms. Vance has extensive experience managing international supply chains across Europe and Southeast Asia. [3] As a result, she is exceptionally well positioned to guide Crestline through our upcoming facility expansion.",
+      "Please join me in welcoming Ms. Vance and offering your full [4] as she assumes her new duties. A reception in her honor will be held in the executive atrium on October 3 at 4:00 P.M.\n\nSincerely,\nMarcus Chen\nChief Executive Officer"
+    ],
+    "translation": "致全體員工：\n\n我很高興宣布 Elena Vance 已獲任命為 Crestline Manufacturing 的營運長，自 10 月 1 日起生效。在此職位上，Vance 女士將督導我們在北美與亞洲的全球供應鏈、生產廠區及品保團隊。\n\nVance 女士擁有超過十五年的工業營運高階主管經驗。在加入 Crestline 之前，她曾擔任 Meridian Dynamics 的營運副總裁，主導一項全企業規模的自動化計畫，使製造前置時間縮短了 22%。\n\n除了營運方面的成就外，Vance 女士在管理歐洲與東南亞的國際供應鏈方面也具備豐富經驗。她先前曾管理位於新加坡與鹿特丹的區域物流中心將近十年。因此，她具備極佳的條件帶領 Crestline 完成即將展開的廠房擴建計畫。\n\n請與我一同歡迎 Vance 女士，並在她履新之際給予全力配合。我們將於 10 月 3 日下午 4:00 在高階主管中庭為她舉辦歡迎茶會。\n\n謹致問候\n執行長 Marcus Chen",
+    "questions": [
+      {
+        "slot": 1,
+        "id": "p6-s10-p1-q1",
+        "category": "vocab",
+        "categoryLabel": "商務字彙",
+        "options": [
+          "appointed",
+          "attended",
+          "composed",
+          "extended"
+        ],
+        "answerIndex": 0,
+        "explanation": "句意為「宣布 Elena Vance 已獲任命為營運長」，appoint（任命、指派）可直接接職稱，被動語態 has been appointed Chief Operating Officer 最符合商務人事公告語意。"
+      },
+      {
+        "slot": 2,
+        "id": "p6-s10-p1-q2",
+        "category": "tense",
+        "categoryLabel": "時態語態",
+        "options": [
+          "spearheads",
+          "spearheaded",
+          "will spearhead",
+          "was spearheaded"
+        ],
+        "answerIndex": 1,
+        "explanation": "前文 Prior to joining Crestline, she served as... 以及後方動詞 reduced 皆為過去式，敘述過去任職期間的經歷，且主詞 she 為主動「主導」計畫，故選過去式主動語態 (B) spearheaded。"
+      },
+      {
+        "slot": 3,
+        "id": "p6-s10-p1-q3",
+        "category": "sentence",
+        "categoryLabel": "整句插入",
+        "options": [
+          "Several regional warehouses were temporarily closed due to severe winter weather.",
+          "Our marketing department plans to launch a new product catalog later this quarter.",
+          "She previously directed regional logistics hubs in Singapore and Rotterdam for nearly a decade.",
+          "All newly hired technicians must complete a mandatory safety orientation before starting."
+        ],
+        "optionTranslations": [
+          "由於嚴峻的冬季氣候，數座區域倉庫已暫時關閉。",
+          "我們的行銷部門計畫於本季稍晚推出全新產品型錄。",
+          "她先前曾管理位於新加坡與鹿特丹的區域物流中心將近十年。",
+          "所有新進技術人員在開始工作前皆須完成必修的安全講習。"
+        ],
+        "answerIndex": 2,
+        "explanation": "前句提到 Vance 女士擁有管理歐洲與東南亞國際供應鏈的豐富經驗，(C) 具體指出她曾在新加坡（東南亞）與鹿特丹（歐洲）管理區域物流中心近十年，完美銜接前句並引出後句的「因此（As a result）」。"
+      },
+      {
+        "slot": 4,
+        "id": "p6-s10-p1-q4",
+        "category": "pos",
+        "categoryLabel": "詞性判斷",
+        "options": [
+          "cooperate",
+          "cooperative",
+          "cooperatively",
+          "cooperation"
+        ],
+        "answerIndex": 3,
+        "explanation": "空格位於所有格形容詞 your 與形容詞 full 之後，作為動詞 offering 的受詞，應填入名詞，故選 (D) cooperation（合作、配合）。",
+        "optionBreakdown": [
+          { "pos": "v.", "meaning": "合作、配合" },
+          { "pos": "adj.", "meaning": "合作的、願意配合的" },
+          { "pos": "adv.", "meaning": "合作地、配合地" },
+          { "pos": "n.", "meaning": "合作、配合" }
+        ]
+      }
+    ],
+    "vocabItems": [
+      { "word": "appoint", "partOfSpeech": "v.", "meaning": "任命、委派" },
+      { "word": "spearhead", "partOfSpeech": "v.", "meaning": "主導、帶頭推動" },
+      { "word": "invaluable", "partOfSpeech": "adj.", "meaning": "極為寶貴的、無價的" },
+      { "word": "atrium", "partOfSpeech": "n.", "meaning": "中庭、挑高大廳" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-p6-s10-prior-to",
+        "phrase": "prior to",
+        "meaning": "在……之前",
+        "example": "Prior to joining Crestline, she served as Vice President of Operations at Meridian Dynamics.",
+        "exampleZh": "在加入 Crestline 之前，她曾擔任 Meridian Dynamics 的營運副總裁。"
+      },
+      {
+        "id": "phr-p6-s10-cross-border",
+        "phrase": "well positioned to",
+        "meaning": "處於有利位置以……、具備極佳條件去做……",
+        "example": "She is exceptionally well positioned to guide Crestline through our upcoming facility expansion.",
+        "exampleZh": "她具備極佳的條件帶領 Crestline 完成即將展開的廠房擴建計畫。"
+      }
+    ]
+  },
+  {
+    "id": "p6-s10-p2",
+    "passageNumber": 2,
+    "docType": "宣傳手冊",
+    "title": "Harborview Grand Hotel — Executive Conference Packages",
+    "paragraphs": [
+      "Host your next corporate summit, training seminar, or board retreat at the Harborview Grand Hotel. Conveniently located just fifteen minutes from the international airport, our property features twelve [1] meeting rooms with high-speed fiber-optic Wi-Fi, 4K projection systems, and acoustic soundproofing.",
+      "Our Full-Day Executive Package includes continuous coffee and tea service, a customized buffet lunch prepared by our culinary team, and dedicated on-site technical support. [2] Whether you are welcoming twenty executives or three hundred conference delegates, our event planners will tailor every detail to your schedule.",
+      "Groups booking fifteen or more guest rooms are eligible for discounted overnight rates, complimentary airport shuttle transfers, and priority check-in. [3], organizations that reserve their event dates before November 30 will receive a complimentary upgrade to our Panoramic Harbor Ballroom.",
+      "To request a personalized [4] or schedule a private tour of our convention facilities, please contact our Corporate Events Desk at events@harborviewgrand.com or call (555) 390-4820."
+    ],
+    "translation": "港景大飯店——高階商務會議專案\n\n歡迎在港景大飯店舉辦您的下一場企業高峰會、教育訓練研討會或董事會商務營。本飯店地點便利，距離國際機場僅十五分鐘車程，館內設有十二間可靈活調整的會議室，配備高速光纖 Wi-Fi、4K 投影系統及專業隔音設備。\n\n我們的全日高階會議專案包含全天候咖啡與茶飲服務、由廚藝團隊客製的自助式午餐，以及駐場專屬技術支援。每間會議室亦免費提供筆記本組、瓶裝水與無線簡報器。無論您要接待二十位高階主管或三百位與會代表，我們的活動規劃師都將依照您的時程量身打造每一個細節。\n\n凡預訂十五間以上客房的團體，即可享有住宿優惠價、免費機場接駁與優先辦理入住禮遇。此外，於 11 月 30 日前預訂活動日期的機構，還可免費升等至全景海港宴會廳。\n\n如需索取客製化報價提案或預約專人導覽會議設施，請來信至 events@harborviewgrand.com 或致電 (555) 390-4820 聯繫企業活動服務台。",
+    "questions": [
+      {
+        "slot": 1,
+        "id": "p6-s10-p2-q1",
+        "category": "pos",
+        "categoryLabel": "詞性判斷",
+        "options": [
+          "adapt",
+          "adaptable",
+          "adaptably",
+          "adaptation"
+        ],
+        "answerIndex": 1,
+        "explanation": "空格位於數量詞 twelve 與名詞片語 meeting rooms 之間，需填入形容詞修飾 meeting rooms，故選 (B) adaptable（可靈活調整的）。",
+        "optionBreakdown": [
+          { "pos": "v.", "meaning": "使適應、調整" },
+          { "pos": "adj.", "meaning": "可靈活調整的、適應力強的" },
+          { "pos": "adv.", "meaning": "靈活地、可調整地" },
+          { "pos": "n.", "meaning": "改編、適應" }
+        ]
+      },
+      {
+        "slot": 2,
+        "id": "p6-s10-p2-q2",
+        "category": "sentence",
+        "categoryLabel": "整句插入",
+        "options": [
+          "Complimentary notepad sets, bottled water, and wireless presentation clickers are also provided in every room.",
+          "The hotel's rooftop swimming pool undergoes routine maintenance every Monday morning.",
+          "Check-out time for standard weekend guests is strictly 11:00 A.M. unless otherwise arranged.",
+          "Local taxi fares from the downtown train station vary depending on evening traffic conditions."
+        ],
+        "optionTranslations": [
+          "每間會議室亦免費提供筆記本組、瓶裝水與無線簡報器。",
+          "本飯店的頂樓游泳池每週一上午進行例行保養。",
+          "除非另有安排，週末一般住客的退房時間一律為上午 11:00。",
+          "從市中心火車站搭乘當地計程車的車資會依晚間交通狀況而異。"
+        ],
+        "answerIndex": 0,
+        "explanation": "前句介紹全日高階會議專案所包含的餐飲與技術支援項目，(A)「每間會議室亦免費提供筆記本組、瓶裝水與無線簡報器」以 also 延續說明會議專案的附加配備，語意最連貫。"
+      },
+      {
+        "slot": 3,
+        "id": "p6-s10-p2-q3",
+        "category": "prep",
+        "categoryLabel": "上下文轉折",
+        "options": [
+          "Otherwise",
+          "However",
+          "Nevertheless",
+          "Furthermore"
+        ],
+        "answerIndex": 3,
+        "explanation": "前句列舉團體訂房享有的三項優惠，後句接著說明「於 11 月 30 日前預訂還能免費升等宴會廳」，屬於語意遞進，故選表「此外、再者」的 (D) Furthermore。"
+      },
+      {
+        "slot": 4,
+        "id": "p6-s10-p2-q4",
+        "category": "vocab",
+        "categoryLabel": "商務字彙",
+        "options": [
+          "ingredient",
+          "symptom",
+          "proposal",
+          "verdict"
+        ],
+        "answerIndex": 2,
+        "explanation": "向飯店企業活動服務台索取客製化的會議專案規劃與報價，應選 (C) proposal（提案、報價方案）。ingredient 為「原料、成分」，symptom 為「症狀」，verdict 為「裁決」。"
+      }
+    ],
+    "vocabItems": [
+      { "word": "retreat", "partOfSpeech": "n.", "meaning": "企業靜修會、異地研討營" },
+      { "word": "culinary", "partOfSpeech": "adj.", "meaning": "烹飪的、廚藝的" },
+      { "word": "delegate", "partOfSpeech": "n.", "meaning": "會議代表、與會者" },
+      { "word": "proposal", "partOfSpeech": "n.", "meaning": "提案、報價方案" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-p6-s10-tailor-to",
+        "phrase": "tailor ... to",
+        "meaning": "依……量身打造、調整以符合……",
+        "example": "Our event planners will tailor every detail to your schedule.",
+        "exampleZh": "我們的活動規劃師都將依照您的時程量身打造每一個細節。"
+      },
+      {
+        "id": "phr-p6-s10-eligible-for",
+        "phrase": "be eligible for",
+        "meaning": "有資格享有、符合……條件",
+        "example": "Groups booking fifteen or more guest rooms are eligible for discounted overnight rates.",
+        "exampleZh": "預訂十五間以上客房的團體即可享有住宿優惠價。"
+      }
+    ]
+  },
+  {
+    "id": "p6-s10-p3",
+    "passageNumber": 3,
+    "docType": "內部備忘錄",
+    "title": "MEMORANDUM: Annual Plant Safety Audit and Corrective Actions",
+    "paragraphs": [
+      "TO: All Plant Supervisors and Production Staff\nFROM: Environmental Health and Safety (EHS) Department\nDATE: September 18\nSUBJECT: Annual Plant Safety Audit Results\n\nEarlier this week, independent inspectors [1] a comprehensive safety audit across Manufacturing Buildings A through C. Overall, the plant achieved a 96 percent compliance score, reflecting the team's ongoing commitment to workplace safety.",
+      "However, the inspection team identified two minor issues in the packaging wing that require immediate attention. Specifically, several emergency exit corridors were partially obstructed by stacked shipping pallets, and three fire extinguisher tags had expired and must be replaced [2] Friday's follow-up inspection.",
+      "Supervisors in Assembly Lines 2 and 4 must ensure that all aisles remain completely clear at all times. [3] Any damaged pallets or unused packaging crates should be relocated immediately to the outdoor storage yard.",
+      "All corrective measures must be documented [4] by 5:00 P.M. on September 25 so that our final report can be submitted to the regional regulatory board. Thank you for your prompt cooperation in maintaining a safe facility."
+    ],
+    "translation": "備忘錄\n收件人：全體廠區主管及生產人員\n寄件人：環境健康安全部（EHS）\n日期：9 月 18 日\n主旨：年度廠區安全稽核結果\n\n本週稍早，獨立稽核人員在 A 棟至 C 棟製造廠區執行了全面的安全稽核。整體而言，廠區獲得 96% 的合規評分，反映出團隊對職場安全的持續投入。\n\n然而，稽核團隊在包裝區發現兩項需要立即處理的輕微缺失。具體來說，數條緊急逃生通道部分被堆疊的貨運棧板擋住，另有三個滅火器的檢查標籤已過期，必須在週五複檢前完成更換。\n\n第二與第四裝配線的主管必須確保所有走道隨時保持完全淨空。標示黃色危險管制區的地面標線也將於本週四下午重新漆繪。任何損壞的棧板或未使用的包裝木箱應立即移至戶外儲放場。\n\n所有改善措施必須於 9 月 25 日下午 5:00 前確實記錄完畢，以便我們將最終報告提交給區域監管委員會。感謝各位迅速配合，共同維護廠區安全。",
+    "questions": [
+      {
+        "slot": 1,
+        "id": "p6-s10-p3-q1",
+        "category": "tense",
+        "categoryLabel": "時態語態",
+        "options": [
+          "conduct",
+          "were conducted",
+          "conducted",
+          "will conduct"
+        ],
+        "answerIndex": 2,
+        "explanation": "句首時間副詞片語 Earlier this week（本週稍早）明確指出過去時間點，且主詞 independent inspectors（獨立稽核人員）為主動「執行」稽核者，故應選過去式主動語態 (C) conducted。"
+      },
+      {
+        "slot": 2,
+        "id": "p6-s10-p3-q2",
+        "category": "prep",
+        "categoryLabel": "上下文轉折",
+        "options": [
+          "prior to",
+          "in spite of",
+          "as well as",
+          "regardless of"
+        ],
+        "answerIndex": 0,
+        "explanation": "句意為「過期的滅火器標籤必須在週五的複檢之前更換」，(A) prior to（在……之前）符合時間先後邏輯。in spite of（儘管）、as well as（以及）、regardless of（無論）皆不合句意。"
+      },
+      {
+        "slot": 3,
+        "id": "p6-s10-p3-q3",
+        "category": "sentence",
+        "categoryLabel": "整句插入",
+        "options": [
+          "The cafeteria will begin serving extended dinner hours for night-shift employees next month.",
+          "Floor markings indicating restricted yellow hazard zones will also be repainted this Thursday afternoon.",
+          "Sales forecasts for the upcoming winter quarter indicate strong demand in overseas markets.",
+          "New employees are encouraged to carpool or use public transit whenever possible."
+        ],
+        "optionTranslations": [
+          "員工餐廳將於下個月起為夜班人員延長晚餐供應時段。",
+          "標示黃色危險管制區的地面標線也將於本週四下午重新漆繪。",
+          "即將到來的冬季季度銷售預測顯示海外市場需求強勁。",
+          "公司鼓勵新進員工盡可能共乘或搭乘大眾運輸工具。"
+        ],
+        "answerIndex": 1,
+        "explanation": "本段主題為廠區走道淨空與安全動線維護，(B)「標示黃色危險管制區的地面標線也將於本週四下午重新漆繪」緊密呼應前句的裝配線通道規範與後句的棧板清理指示。"
+      },
+      {
+        "slot": 4,
+        "id": "p6-s10-p3-q4",
+        "category": "pos",
+        "categoryLabel": "詞性判斷",
+        "options": [
+          "accuracy",
+          "accurate",
+          "accurateness",
+          "accurately"
+        ],
+        "answerIndex": 3,
+        "explanation": "空格位於被動語態動詞片語 must be documented 之後，需使用副詞修飾動詞 documented（被記錄），故選 (D) accurately（準確地、確實地）。",
+        "optionBreakdown": [
+          { "pos": "n.", "meaning": "準確性、精確度" },
+          { "pos": "adj.", "meaning": "準確的、精確的" },
+          { "pos": "n.", "meaning": "精確度" },
+          { "pos": "adv.", "meaning": "準確地、確實地" }
+        ]
+      }
+    ],
+    "vocabItems": [
+      { "word": "compliance", "partOfSpeech": "n.", "meaning": "合規、遵守規定" },
+      { "word": "obstruct", "partOfSpeech": "v.", "meaning": "阻塞、妨礙" },
+      { "word": "relocate", "partOfSpeech": "v.", "meaning": "遷移、搬移" },
+      { "word": "regulatory", "partOfSpeech": "adj.", "meaning": "監管的、法規的" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-p6-s10-immediate-attention",
+        "phrase": "require immediate attention",
+        "meaning": "需要立即處理／關注",
+        "example": "The inspection team identified two minor issues in the packaging wing that require immediate attention.",
+        "exampleZh": "稽核團隊在包裝區發現兩項需要立即處理的輕微缺失。"
+      },
+      {
+        "id": "phr-p6-s10-corrective-measures",
+        "phrase": "corrective measures",
+        "meaning": "改善措施、糾正辦法",
+        "example": "All corrective measures must be documented accurately by 5:00 P.M. on September 25.",
+        "exampleZh": "所有改善措施必須於 9 月 25 日下午 5:00 前確實記錄完畢。"
+      }
+    ]
+  },
+  {
+    "id": "p6-s10-p4",
+    "passageNumber": 4,
+    "docType": "客戶電子郵件",
+    "title": "Subject: Important Updates to Your ShopSphere Rewards Membership",
+    "paragraphs": [
+      "Dear Valued Member,\n\nThank you for being a loyal ShopSphere customer. Beginning November 1, we are introducing an upgraded loyalty program designed to [1] your shopping experience and reward you faster on every order.",
+      "Under the new structure, Gold and Platinum members will earn double points on all electronics and home appliance purchases, along with complimentary express shipping on orders over $35. [2] Moreover, your accumulated points will no longer expire as long as you make at least one purchase per calendar year.",
+      "You do not need to take any action to activate these new benefits. All existing point balances [3] automatically to your updated profile before the launch date, and you can track your tier status anytime through our mobile app.",
+      "If you have questions about your current tier or [4] for upcoming seasonal promotions, please visit our Help Center or chat with a customer care specialist 24/7.\n\nWarm regards,\nThe ShopSphere Member Services Team"
+    ],
+    "translation": "親愛的尊榮會員您好：\n\n感謝您一直以來對 ShopSphere 的支持。自 11 月 1 日起，我們將推出升級版的會員忠誠計畫，旨在提升您的購物體驗，並讓您在每筆訂單中更快累積回饋。\n\n在新制度下，金卡與白金卡會員購買所有電子產品與家用電器皆可獲得雙倍點數，且訂單滿 35 美元即享免費快速宅配。點數可於結帳時直接折抵消費或兌換專屬禮券。此外，只要您在每個日曆年至少消費一次，您累積的點數將不再逾期失效。\n\n您無須進行任何操作即可啟用這些新禮遇。所有現有剩餘點數將於上線日前自動轉移至您更新後的會員帳戶，您也可以隨時透過我們的行動應用程式查詢您的會員等級狀態。\n\n若您對目前的會員等級或即將登場的季節性促銷活動適用資格有任何疑問，請造訪我們的說明中心，或全天候與客服專員線上洽詢。\n\n謹致誠摯問候\nShopSphere 會員服務團隊",
+    "questions": [
+      {
+        "slot": 1,
+        "id": "p6-s10-p4-q1",
+        "category": "vocab",
+        "categoryLabel": "商務字彙",
+        "options": [
+          "postpone",
+          "restrict",
+          "negotiate",
+          "enhance"
+        ],
+        "answerIndex": 3,
+        "explanation": "升級版忠誠計畫的目的是「提升、強化」顧客的購物體驗，故選 (D) enhance。postpone（延後）、restrict（限制）、negotiate（協商）皆不合商務推廣信語意。"
+      },
+      {
+        "slot": 2,
+        "id": "p6-s10-p4-q2",
+        "category": "sentence",
+        "categoryLabel": "整句插入",
+        "options": [
+          "Our flagship retail store in Chicago will close early this Sunday for annual inventory counting.",
+          "Points can be redeemed directly at checkout for instant discounts or exclusive gift vouchers.",
+          "Please do not reply to this automated message, as incoming emails to this address are not monitored.",
+          "Manufacturers typically include a standard one-year limited warranty inside the product box."
+        ],
+        "optionTranslations": [
+          "我們位於芝加哥的旗艦門市將於本週日提前打烊以進行年度盤點。",
+          "點數可於結帳時直接折抵消費或兌換專屬禮券。",
+          "請勿回覆此自動發送的郵件，本信箱不會監看任何來信。",
+          "製造商通常會在產品包裝盒內附上一份標準的一年有限保固書。"
+        ],
+        "answerIndex": 1,
+        "explanation": "前句說明會員可賺取雙倍點數，後句以 Moreover（此外）補充累積點數不再過期；(B) 說明點數如何在結帳時折抵或兌換禮券，承接前句的點數累積並自然引出後句的點數效期規定。"
+      },
+      {
+        "slot": 3,
+        "id": "p6-s10-p4-q3",
+        "category": "tense",
+        "categoryLabel": "時態語態",
+        "options": [
+          "transfer",
+          "have transferred",
+          "will be transferred",
+          "are transferring"
+        ],
+        "answerIndex": 2,
+        "explanation": "主詞 All existing point balances（所有現有剩餘點數）為「被轉移」的對象，且時間在未來新制度上線日（before the launch date）之前，故應選未來式被動語態 (C) will be transferred。"
+      },
+      {
+        "slot": 4,
+        "id": "p6-s10-p4-q4",
+        "category": "pos",
+        "categoryLabel": "詞性判斷",
+        "options": [
+          "eligibility",
+          "eligible",
+          "eligibly",
+          "ineligible"
+        ],
+        "answerIndex": 0,
+        "explanation": "對等連接詞 or 連接介系詞 about 後的兩個受詞，前面為名詞片語 your current tier，故空格亦須填入名詞與之對稱，選 (A) eligibility（適用資格、符合條件的資格）。",
+        "optionBreakdown": [
+          { "pos": "n.", "meaning": "資格、合格條件" },
+          { "pos": "adj.", "meaning": "有資格的、符合條件的" },
+          { "pos": "adv.", "meaning": "符合條件地、適格地" },
+          { "pos": "adj.", "meaning": "沒有資格的、不符合條件的" }
+        ]
+      }
+    ],
+    "vocabItems": [
+      { "word": "enhance", "partOfSpeech": "v.", "meaning": "提升、增進" },
+      { "word": "appliance", "partOfSpeech": "n.", "meaning": "家用電器、裝置" },
+      { "word": "redeem", "partOfSpeech": "v.", "meaning": "兌換、折抵" },
+      { "word": "eligibility", "partOfSpeech": "n.", "meaning": "資格、合格條件" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-p6-s10-complimentary-shipping",
+        "phrase": "complimentary express shipping",
+        "meaning": "免費快速宅配／寄送服務",
+        "example": "Gold and Platinum members will earn double points, along with complimentary express shipping on orders over $35.",
+        "exampleZh": "金卡與白金卡會員可獲得雙倍點數，且訂單滿 35 美元即享免費快速宅配。"
+      },
+      {
+        "id": "phr-p6-s10-at-checkout",
+        "phrase": "at checkout",
+        "meaning": "在結帳時",
+        "example": "Points can be redeemed directly at checkout for instant discounts.",
+        "exampleZh": "點數可於結帳時直接折抵消費。"
+      }
+    ]
+  }
+]
