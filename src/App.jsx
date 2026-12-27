@@ -9,6 +9,7 @@ import {
   SlidersHorizontal,
   FileText,
   BookText,
+  Shuffle,
   RefreshCw,
 } from 'lucide-react'
 import {
@@ -25,6 +26,7 @@ import { QuizStage } from './components/QuizStage'
 import { WordbookList } from './components/WordbookList'
 import { Part5Stage } from './components/Part5Stage'
 import { Part6Stage } from './components/Part6Stage'
+import { SimilarWordsStage } from './components/SimilarWordsStage'
 import { SyncModal } from './components/SyncModal'
 import { MonthlyCalendar } from './components/MonthlyCalendar'
 import { CatCompanion } from './components/CatCompanion'
@@ -313,6 +315,14 @@ export default function App() {
           >
             <BookText size={16} />
             Part 6 短文
+          </button>
+          <button
+            type="button"
+            className={`mode-tab ${mode === 'similar' ? 'is-active' : ''}`}
+            onClick={() => setMode('similar')}
+          >
+            <Shuffle size={16} />
+            相似詞配對
           </button>
         </nav>
       </header>
@@ -629,7 +639,7 @@ export default function App() {
         onAdoptNew={adoptNewCat}
       />
 
-      {mode !== 'part5' && mode !== 'part6' && (
+      {mode !== 'part5' && mode !== 'part6' && mode !== 'similar' && (
         <>
           <div className="deck-switcher" role="tablist" aria-label="單字與片語庫選擇">
             {VOCAB_DECKS.map((deck) => {
@@ -788,6 +798,14 @@ export default function App() {
             onRecordPractice={recordPractice}
             onToggleWordReview={toggleWordReview}
             onTogglePhraseReview={togglePhraseReview}
+          />
+        )}
+
+        {mode === 'similar' && (
+          <SimilarWordsStage
+            allLibraryWords={allLibraryWords}
+            wordStatus={progress.wordStatus}
+            onToggleWordReview={toggleWordReview}
           />
         )}
       </main>

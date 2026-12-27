@@ -1,0 +1,527 @@
+[
+  {
+    "id": "sim-syn-1",
+    "type": "synonym",
+    "title": "postpone / delay / cancel",
+    "distinction": "三者皆與「時程變動」有關。postpone 指「主動有計畫地延期至新日期」，常搭配 until/to；delay 多指「因突發狀況導致進度延誤、耽擱」；cancel 則是「完全取消不再舉辦」，常與退款或通知搭配。",
+    "items": [
+      {
+        "word": "postpone",
+        "partOfSpeech": "v.",
+        "phonetic": "/poʊstˈpoʊn/",
+        "meaning": "主動延期、推遲（改期至日後舉辦）",
+        "blankSentence": "Due to the keynote speaker's illness, the committee decided to _______ the annual symposium until next month.",
+        "example": "Due to the keynote speaker's illness, the committee decided to postpone the annual symposium until next month.",
+        "exampleZh": "由於主題演講者生病，委員會決定將年度研討會延期至下個月。"
+      },
+      {
+        "word": "delay",
+        "partOfSpeech": "v.",
+        "phonetic": "/dɪˈleɪ/",
+        "meaning": "延誤、耽擱（因外力使原訂進度受阻）",
+        "blankSentence": "Severe winter storms along the coast may _______ cargo deliveries by up to three business days.",
+        "example": "Severe winter storms along the coast may delay cargo deliveries by up to three business days.",
+        "exampleZh": "沿海地區的強烈冬季風暴可能會使貨物配送延誤多達三個工作天。"
+      },
+      {
+        "word": "cancel",
+        "partOfSpeech": "v.",
+        "phonetic": "/ˈkænsəl/",
+        "meaning": "取消、撤銷（終止原訂計畫或預約）",
+        "blankSentence": "Passengers who _______ their flight reservations at least 24 hours before departure will receive a full refund.",
+        "example": "Passengers who cancel their flight reservations at least 24 hours before departure will receive a full refund.",
+        "exampleZh": "在起飛前至少二十四小時取消機位預訂的旅客，將可獲得全額退款。"
+      }
+    ]
+  },
+  {
+    "id": "sim-syn-2",
+    "type": "synonym",
+    "title": "mandatory / essential / optional",
+    "distinction": "多益常考「必要程度」的形容詞區分。mandatory 強調「法規或公司規定強制的、不可免除」；essential 強調「事情本身不可或缺、極為關鍵」；optional 則為「可自由選擇、非強制的」。",
+    "items": [
+      {
+        "word": "mandatory",
+        "partOfSpeech": "adj.",
+        "phonetic": "/ˈmændəˌtɔːri/",
+        "meaning": "強制的、規定的（依規則必須遵守）",
+        "blankSentence": "Wearing a photo identification badge is _______ for all employees entering the research facility.",
+        "example": "Wearing a photo identification badge is mandatory for all employees entering the research facility.",
+        "exampleZh": "所有進入研究設施的員工都必須強制配戴附有照片的識別證。"
+      },
+      {
+        "word": "essential",
+        "partOfSpeech": "adj.",
+        "phonetic": "/ɪˈsɛnʃəl/",
+        "meaning": "必要的、不可或缺的（強調關鍵重要性）",
+        "blankSentence": "Strong analytical skills are _______ for anyone hoping to succeed as a senior financial advisor.",
+        "example": "Strong analytical skills are essential for anyone hoping to succeed as a senior financial advisor.",
+        "exampleZh": "對任何想成為成功資深財務顧問的人而言，強大的分析能力是不可或缺的。"
+      },
+      {
+        "word": "optional",
+        "partOfSpeech": "adj.",
+        "phonetic": "/ˈɑːpʃənəl/",
+        "meaning": "可選的、非強制的（依個人意願決定）",
+        "blankSentence": "The afternoon networking lunch is completely _______, so you may return to your office early if you prefer.",
+        "example": "The afternoon networking lunch is completely optional, so you may return to your office early if you prefer.",
+        "exampleZh": "下午的交流午餐完全自由參加，若您願意也可以提前返回辦公室。"
+      }
+    ]
+  },
+  {
+    "id": "sim-syn-3",
+    "type": "synonym",
+    "title": "revenue / profit / budget",
+    "distinction": "財務報表必考三兄弟：revenue 是「總營收」（未扣成本前的進帳）；profit 是「淨利潤」（扣除成本費用後的實際盈餘）；budget 則是「事前編列的預算經費」。",
+    "items": [
+      {
+        "word": "revenue",
+        "partOfSpeech": "n.",
+        "phonetic": "/ˈrɛvənuː/",
+        "meaning": "總營收、營業收入（未扣除支出的進帳）",
+        "blankSentence": "Thanks to strong holiday sales, the retail chain reported a 15 percent increase in quarterly _______ before expenses.",
+        "example": "Thanks to strong holiday sales, the retail chain reported a 15 percent increase in quarterly revenue before expenses.",
+        "exampleZh": "受惠於強勁的節慶買氣，這家連鎖零售商通報扣除費用前的季度營收成長了百分之十五。"
+      },
+      {
+        "word": "profit",
+        "partOfSpeech": "n.",
+        "phonetic": "/ˈprɑːfɪt/",
+        "meaning": "利潤、盈餘（扣除成本後的淨收益）",
+        "blankSentence": "Although overall sales rose, higher shipping costs reduced the company's net _______ for the fiscal year.",
+        "example": "Although overall sales rose, higher shipping costs reduced the company's net profit for the fiscal year.",
+        "exampleZh": "儘管整體銷售額上升，但較高的運輸成本仍降低了該公司本會計年度的淨利潤。"
+      },
+      {
+        "word": "budget",
+        "partOfSpeech": "n.",
+        "phonetic": "/ˈbʌdʒɪt/",
+        "meaning": "預算（規劃並核撥的可用經費上限）",
+        "blankSentence": "The marketing director must ensure that the new advertising campaign stays strictly within the allocated _______.",
+        "example": "The marketing director must ensure that the new advertising campaign stays strictly within the allocated budget.",
+        "exampleZh": "行銷總監必須確保這項新廣告活動的支出嚴格控制在核撥的預算之內。"
+      }
+    ]
+  },
+  {
+    "id": "sim-syn-4",
+    "type": "synonym",
+    "title": "client / customer / consumer",
+    "distinction": "中文常都翻成「客戶／顧客」，但對象不同：client 多指購買律師、顧問、廣告等專業服務的委託客戶；customer 是指在商店或網站消費購物的顧客；consumer 則偏重市場報告或法規中的一般消費者。",
+    "items": [
+      {
+        "word": "client",
+        "partOfSpeech": "n.",
+        "phonetic": "/ˈklaɪənt/",
+        "meaning": "委託客戶（使用專業服務的個人或企業）",
+        "blankSentence": "Before drafting the contract, the consulting firm met with its corporate _______ to clarify the project scope.",
+        "example": "Before drafting the contract, the consulting firm met with its corporate client to clarify the project scope.",
+        "exampleZh": "在起草合約前，顧問公司與其企業客戶會面以釐清專案範圍。"
+      },
+      {
+        "word": "customer",
+        "partOfSpeech": "n.",
+        "phonetic": "/ˈkʌstəmər/",
+        "meaning": "顧客、買主（在門市或商家購物的人）",
+        "blankSentence": "Every _______ who purchases an appliance at our flagship store this weekend receives a complimentary extended warranty.",
+        "example": "Every customer who purchases an appliance at our flagship store this weekend receives a complimentary extended warranty.",
+        "exampleZh": "本週末在我們旗艦店購買家電的每位顧客，皆可免費獲得延長保固服務。"
+      },
+      {
+        "word": "consumer",
+        "partOfSpeech": "n.",
+        "phonetic": "/kənˈsuːmər/",
+        "meaning": "消費者（市場調查或經濟用語中的最終使用者）",
+        "blankSentence": "A recent nationwide survey revealed a sharp shift in _______ preference toward eco-friendly packaging.",
+        "example": "A recent nationwide survey revealed a sharp shift in consumer preference toward eco-friendly packaging.",
+        "exampleZh": "最近一項全國性調查顯示，消費者偏好明顯轉向環保包裝。"
+      }
+    ]
+  },
+  {
+    "id": "sim-syn-5",
+    "type": "synonym",
+    "title": "salary / wage / bonus",
+    "distinction": "人資與招募題型高頻字：salary 指正職人員固定的月薪或年薪；wage 多指按小時、按日或按週計算的工資；bonus 則是依據績效或節慶額外發放的獎金。",
+    "items": [
+      {
+        "word": "salary",
+        "partOfSpeech": "n.",
+        "phonetic": "/ˈsæləri/",
+        "meaning": "固定薪資（正職員工的月薪或年薪）",
+        "blankSentence": "In addition to a competitive annual _______, full-time staff members receive comprehensive health coverage.",
+        "example": "In addition to a competitive annual salary, full-time staff members receive comprehensive health coverage.",
+        "exampleZh": "除了具競爭力的年薪外，全職員工還享有完整的健康保險給付。"
+      },
+      {
+        "word": "wage",
+        "partOfSpeech": "n.",
+        "phonetic": "/weɪdʒ/",
+        "meaning": "工資、時薪（按時數或計件發放的報酬）",
+        "blankSentence": "Part-time warehouse assistants are paid an hourly _______ of eighteen dollars, with overtime rates on weekends.",
+        "example": "Part-time warehouse assistants are paid an hourly wage of eighteen dollars, with overtime rates on weekends.",
+        "exampleZh": "兼職倉儲助理的時薪為十八美元，週末另有加班費率。"
+      },
+      {
+        "word": "bonus",
+        "partOfSpeech": "n.",
+        "phonetic": "/ˈboʊnəs/",
+        "meaning": "獎金、紅利（額外發放的績效獎勵）",
+        "blankSentence": "All sales representatives who exceed their quarterly targets will receive a performance _______ at the end of December.",
+        "example": "All sales representatives who exceed their quarterly targets will receive a performance bonus at the end of December.",
+        "exampleZh": "所有超越季度目標的業務代表，將在十二月底獲得一筆績效獎金。"
+      }
+    ]
+  },
+  {
+    "id": "sim-syn-6",
+    "type": "synonym",
+    "title": "fee / fare / fine",
+    "distinction": "各種「費用」是聽力與閱讀的超級陷阱：fee 用於專業服務、報名、會員或手續費；fare 專指搭乘火車、公車、飛機等的交通票價；fine 則是違規或逾期所處的罰款。",
+    "items": [
+      {
+        "word": "fee",
+        "partOfSpeech": "n.",
+        "phonetic": "/fiː/",
+        "meaning": "服務費、報名費、手續費",
+        "blankSentence": "Applicants must submit a nonrefundable registration _______ of fifty dollars along with their completed entry form.",
+        "example": "Applicants must submit a nonrefundable registration fee of fifty dollars along with their completed entry form.",
+        "exampleZh": "申請者必須連同填妥的報名表，一併繳交五十美元不可退還的報名費。"
+      },
+      {
+        "word": "fare",
+        "partOfSpeech": "n.",
+        "phonetic": "/fɛr/",
+        "meaning": "車資、票價（大眾運輸費用）",
+        "blankSentence": "Commuters can save twenty percent on their daily train _______ by purchasing a monthly transit pass.",
+        "example": "Commuters can save twenty percent on their daily train fare by purchasing a monthly transit pass.",
+        "exampleZh": "通勤族購買月票即可在每日火車票價上節省百分之二十。"
+      },
+      {
+        "word": "fine",
+        "partOfSpeech": "n.",
+        "phonetic": "/faɪn/",
+        "meaning": "罰款、罰金（違規或延遲的處罰）",
+        "blankSentence": "Vehicles parked in the loading zone without a valid permit will be subject to a substantial _______.",
+        "example": "Vehicles parked in the loading zone without a valid permit will be subject to a substantial fine.",
+        "exampleZh": "未持有有效許可證而停放在卸貨區的車輛，將面臨高額罰款。"
+      }
+    ]
+  },
+  {
+    "id": "sim-syn-7",
+    "type": "synonym",
+    "title": "conference / seminar / workshop",
+    "distinction": "商務會議規模各有不同：conference 是規模最大、通常為期數天的正式大型會議或年會；seminar 規模較小，著重特定議題的專題研討或講座；workshop 則強調參與者實際動手演練的實作工作坊。",
+    "items": [
+      {
+        "word": "conference",
+        "partOfSpeech": "n.",
+        "phonetic": "/ˈkɑːnfərəns/",
+        "meaning": "大型會議、年會（規模大且議程正式）",
+        "blankSentence": "Over two thousand industry leaders from thirty countries attended the three-day international technology _______.",
+        "example": "Over two thousand industry leaders from thirty countries attended the three-day international technology conference.",
+        "exampleZh": "來自三十個國家的兩千多名業界領袖出席了為期三天的國際科技大會。"
+      },
+      {
+        "word": "seminar",
+        "partOfSpeech": "n.",
+        "phonetic": "/ˈsɛmɪnɑːr/",
+        "meaning": "研討會、專題講座（聚焦特定主題）",
+        "blankSentence": "Dr. Lin will lead a two-hour afternoon _______ on effective tax planning for small business owners.",
+        "example": "Dr. Lin will lead a two-hour afternoon seminar on effective tax planning for small business owners.",
+        "exampleZh": "林博士將於下午主持一場兩小時的專題研討會，探討小型企業主的有效稅務規劃。"
+      },
+      {
+        "word": "workshop",
+        "partOfSpeech": "n.",
+        "phonetic": "/ˈwɜːrkʃɑːp/",
+        "meaning": "實作工作坊、訓練營（強調動手練習）",
+        "blankSentence": "During the hands-on software _______, participants will practice building automated spreadsheets on their own laptops.",
+        "example": "During the hands-on software workshop, participants will practice building automated spreadsheets on their own laptops.",
+        "exampleZh": "在這場實作軟體工作坊中，參加者將在自己的筆記型電腦上練習製作自動化試算表。"
+      }
+    ]
+  },
+  {
+    "id": "sim-syn-8",
+    "type": "synonym",
+    "title": "notify / inform / remind",
+    "distinction": "商業書信常用通知動詞：notify 語氣最正式，指正式或書面發出通知（notify A of B）；inform 為中性告知某人新訊息或情況（常搭配 regret to inform）；remind 則是提醒對方原本已知但怕忘記的事項或期限。",
+    "items": [
+      {
+        "word": "notify",
+        "partOfSpeech": "v.",
+        "phonetic": "/ˈnoʊtɪfaɪ/",
+        "meaning": "正式通知（多用於合約、公告或書面告知）",
+        "blankSentence": "Tenants must _______ the property management office in writing at least thirty days prior to moving out.",
+        "example": "Tenants must notify the property management office in writing at least thirty days prior to moving out.",
+        "exampleZh": "房客必須在搬離前至少三十天以書面正式通知物業管理處。"
+      },
+      {
+        "word": "inform",
+        "partOfSpeech": "v.",
+        "phonetic": "/ɪnˈfɔːrm/",
+        "meaning": "告知資訊（傳達最新消息或事實）",
+        "blankSentence": "We regret to _______ our subscribers that the print edition of the magazine will cease publication next spring.",
+        "example": "We regret to inform our subscribers that the print edition of the magazine will cease publication next spring.",
+        "exampleZh": "我們很遺憾地告知訂戶，本雜誌的紙本版將於明年春季停止發行。"
+      },
+      {
+        "word": "remind",
+        "partOfSpeech": "v.",
+        "phonetic": "/rɪˈmaɪnd/",
+        "meaning": "提醒（避免忘記已知的事項或期限）",
+        "blankSentence": "This automated email is sent to _______ all team members that timesheets are due by Friday at noon.",
+        "example": "This automated email is sent to remind all team members that timesheets are due by Friday at noon.",
+        "exampleZh": "這封系統自動發送的電子郵件旨在提醒全體團隊成員，工時表須於週五中午前繳交。"
+      }
+    ]
+  },
+  {
+    "id": "sim-syn-9",
+    "type": "synonym",
+    "title": "hire / recruit / appoint",
+    "distinction": "徵才與人事任用三動詞：hire 指「正式雇用並簽約錄用員工」；recruit 強調「對外招募、吸引並篩選人才的過程」；appoint 則多由高層或董事會「任命、指派特定人選擔任要職」。",
+    "items": [
+      {
+        "word": "hire",
+        "partOfSpeech": "v.",
+        "phonetic": "/ˈhaɪər/",
+        "meaning": "雇用、聘請（正式錄用填補職缺）",
+        "blankSentence": "Because order volume doubled this quarter, the logistics department plans to _______ ten additional drivers immediately.",
+        "example": "Because order volume doubled this quarter, the logistics department plans to hire ten additional drivers immediately.",
+        "exampleZh": "由於本季訂單量翻倍，物流部門計畫立即增聘十名司機。"
+      },
+      {
+        "word": "recruit",
+        "partOfSpeech": "v.",
+        "phonetic": "/rɪˈkruːt/",
+        "meaning": "招募、徵才（主動尋找並網羅人才）",
+        "blankSentence": "Our human resources team will visit three local universities this fall to _______ promising engineering graduates.",
+        "example": "Our human resources team will visit three local universities this fall to recruit promising engineering graduates.",
+        "exampleZh": "我們的人資團隊今年秋季將造訪三所當地大學，招募具潛力的工程系畢業生。"
+      },
+      {
+        "word": "appoint",
+        "partOfSpeech": "v.",
+        "phonetic": "/əˈpɔɪnt/",
+        "meaning": "任命、委派（指派擔任主管或特定職務）",
+        "blankSentence": "The board of directors voted unanimously to _______ Ms. Sato as the new chief financial officer.",
+        "example": "The board of directors voted unanimously to appoint Ms. Sato as the new chief financial officer.",
+        "exampleZh": "董事會一致投票通過，任命佐藤女士出任新任財務長。"
+      }
+    ]
+  },
+  {
+    "id": "sim-syn-10",
+    "type": "synonym",
+    "title": "inspect / examine / review",
+    "distinction": "中文都有「檢查」之意，但場景不同：inspect 多指依照安全、衛生或品質標準進行「現場檢驗、視察」；examine 指深入「仔細檢查或診斷問題細節」；review 則是「審閱文件、履歷或進行績效評估」。",
+    "items": [
+      {
+        "word": "inspect",
+        "partOfSpeech": "v.",
+        "phonetic": "/ɪnˈspɛkt/",
+        "meaning": "檢驗、視察（依規範現場查核設施或產品）",
+        "blankSentence": "Government safety officials arrive every quarter to _______ the factory floor and verify equipment compliance.",
+        "example": "Government safety officials arrive every quarter to inspect the factory floor and verify equipment compliance.",
+        "exampleZh": "政府安全稽查員每季都會前來視察工廠現場並確認設備是否符合法規。"
+      },
+      {
+        "word": "examine",
+        "partOfSpeech": "v.",
+        "phonetic": "/ɪɡˈzæmɪn/",
+        "meaning": "仔細檢查、檢視（深入排查故障或細節）",
+        "blankSentence": "A certified technician must thoroughly _______ the malfunctioning printer before deciding whether to replace the motor.",
+        "example": "A certified technician must thoroughly examine the malfunctioning printer before deciding whether to replace the motor.",
+        "exampleZh": "認證技師必須先徹底檢查故障的印表機，再決定是否更換馬達。"
+      },
+      {
+        "word": "review",
+        "partOfSpeech": "v.",
+        "phonetic": "/rɪˈvjuː/",
+        "meaning": "審閱、評核（審查文件報告或申請資料）",
+        "blankSentence": "The hiring manager will _______ all submitted resumes carefully before scheduling initial phone interviews.",
+        "example": "The hiring manager will review all submitted resumes carefully before scheduling initial phone interviews.",
+        "exampleZh": "用人主管在安排初步電話面試前，會仔細審閱所有寄交的履歷。"
+      }
+    ]
+  },
+  {
+    "id": "sim-syn-11",
+    "type": "synonym",
+    "title": "approve / authorize / permit",
+    "distinction": "核准與許可類動詞在辦公流程很常見：approve 指主管對提案、請假或費用報銷的「批准、核可」；authorize 強調賦予權限或簽核款項的「正式授權」；permit 則是依規章制度「允許某行為發生」（permit + sb + to V）。",
+    "items": [
+      {
+        "word": "approve",
+        "partOfSpeech": "v.",
+        "phonetic": "/əˈpruːv/",
+        "meaning": "核准、批准（同意提案、申請或報銷）",
+        "blankSentence": "The department head must sign and _______ your travel expense report before the accounting team issues a reimbursement.",
+        "example": "The department head must sign and approve your travel expense report before the accounting team issues a reimbursement.",
+        "exampleZh": "在會計團隊核發報銷款項前，部門主管必須簽署並核准您的差旅費用報告。"
+      },
+      {
+        "word": "authorize",
+        "partOfSpeech": "v.",
+        "phonetic": "/ˈɔːθəˌraɪz/",
+        "meaning": "授權、核撥（賦予執行權力或准予大額交易）",
+        "blankSentence": "Only the vice president of finance can _______ wire transfers exceeding fifty thousand dollars.",
+        "example": "Only the vice president of finance can authorize wire transfers exceeding fifty thousand dollars.",
+        "exampleZh": "只有財務副總裁有權授權超過五萬美元的電匯款項。"
+      },
+      {
+        "word": "permit",
+        "partOfSpeech": "v.",
+        "phonetic": "/pərˈmɪt/",
+        "meaning": "允許、准許（依規定容許某事進行）",
+        "blankSentence": "For security reasons, building regulations do not _______ visitors to enter the server room without an escort.",
+        "example": "For security reasons, building regulations do not permit visitors to enter the server room without an escort.",
+        "exampleZh": "基於安全考量，大樓規定不允許訪客在無人陪同的情況下進入伺服器機房。"
+      }
+    ]
+  },
+  {
+    "id": "sim-syn-12",
+    "type": "synonym",
+    "title": "replace / substitute / exchange",
+    "distinction": "多益文法介系詞搭配常考這組：replace A with B 是「用新事物完全替換舊事物」；substitute 側重「因原物缺席或缺貨而用替代品頂替」；exchange A for B 則是「雙方互換」或顧客「退換貨」。",
+    "items": [
+      {
+        "word": "replace",
+        "partOfSpeech": "v.",
+        "phonetic": "/rɪˈpleɪs/",
+        "meaning": "替換、更換（以新代舊，常搭 with）",
+        "blankSentence": "The IT department will _______ all outdated desktop monitors with energy-efficient models next month.",
+        "example": "The IT department will replace all outdated desktop monitors with energy-efficient models next month.",
+        "exampleZh": "資訊部門下個月將把所有老舊的桌上型螢幕更換為節能機型。"
+      },
+      {
+        "word": "substitute",
+        "partOfSpeech": "v.",
+        "phonetic": "/ˈsʌbstɪˌtuːt/",
+        "meaning": "替代、頂替（當原選項無法使用時以他物代之）",
+        "blankSentence": "If fresh basil is unavailable, the chef recommends that you _______ dried oregano in equal amounts.",
+        "example": "If fresh basil is unavailable, the chef recommends that you substitute dried oregano in equal amounts.",
+        "exampleZh": "如果買不到新鮮羅勒，主廚建議您改用等量的乾燥奧勒岡葉替代。"
+      },
+      {
+        "word": "exchange",
+        "partOfSpeech": "v.",
+        "phonetic": "/ɪksˈtʃeɪndʒ/",
+        "meaning": "交換、退換貨（常搭配 for 換取不同尺寸或品項）",
+        "blankSentence": "Customers may _______ unworn merchandise for a different size within fourteen days of purchase with a receipt.",
+        "example": "Customers may exchange unworn merchandise for a different size within fourteen days of purchase with a receipt.",
+        "exampleZh": "顧客憑收據可在購買後十四天內將未穿過的商品更換其他尺寸。"
+      }
+    ]
+  },
+  {
+    "id": "sim-syn-13",
+    "type": "synonym",
+    "title": "estimate / evaluate / calculate",
+    "distinction": "商業分析三動詞：estimate 是根據經驗對時間、成本做出「粗略估算」；evaluate 是針對員工表現或方案價值做「綜合評估與考核」；calculate 則是使用公式「精確計算」出具體數據。",
+    "items": [
+      {
+        "word": "estimate",
+        "partOfSpeech": "v.",
+        "phonetic": "/ˈɛstɪˌmeɪt/",
+        "meaning": "估算、預估（得出大約的數字或工期）",
+        "blankSentence": "Contractors typically _______ that a full office renovation will take between six and eight weeks to complete.",
+        "example": "Contractors typically estimate that a full office renovation will take between six and eight weeks to complete.",
+        "exampleZh": "承包商通常預估完整的辦公室翻修工程需要六到八週才能完工。"
+      },
+      {
+        "word": "evaluate",
+        "partOfSpeech": "v.",
+        "phonetic": "/ɪˈvæljuˌeɪt/",
+        "meaning": "評估、考核（評量績效或判斷方案優劣）",
+        "blankSentence": "Supervisors meet annually with every staff member to _______ their job performance and set future goals.",
+        "example": "Supervisors meet annually with every staff member to evaluate their job performance and set future goals.",
+        "exampleZh": "主管每年都會與每位員工面談，以評估其工作績效並設定未來目標。"
+      },
+      {
+        "word": "calculate",
+        "partOfSpeech": "v.",
+        "phonetic": "/ˈkælkjəˌleɪt/",
+        "meaning": "精確計算（透過數學運算得出確切數值）",
+        "blankSentence": "Use the online payroll tool to _______ the exact tax deductions for each employee's paycheck.",
+        "example": "Use the online payroll tool to calculate the exact tax deductions for each employee's paycheck.",
+        "exampleZh": "請使用線上薪資工具精確計算每位員工薪資單應扣除的稅額。"
+      }
+    ]
+  },
+  {
+    "id": "sim-syn-14",
+    "type": "synonym",
+    "title": "acquire / obtain / achieve",
+    "distinction": "多益商務動詞必分清：acquire 常用於企業「收購、併購」公司或取得資產技能；obtain 指透過申請或手續「正式取得」證件、許可或資料；achieve 則是透過努力「達成」目標、業績或里程碑。",
+    "items": [
+      {
+        "word": "acquire",
+        "partOfSpeech": "v.",
+        "phonetic": "/əˈkwaɪər/",
+        "meaning": "收購、取得（企業併購或獲得資產技能）",
+        "blankSentence": "Last year, the telecommunications giant moved to _______ a smaller software startup to expand its cloud services.",
+        "example": "Last year, the telecommunications giant moved to acquire a smaller software startup to expand its cloud services.",
+        "exampleZh": "去年，這家電信巨頭著手收購一家規模較小的軟體新創公司，以擴展其雲端服務。"
+      },
+      {
+        "word": "obtain",
+        "partOfSpeech": "v.",
+        "phonetic": "/əbˈteɪn/",
+        "meaning": "獲得、取得（經由申請取得簽證、許可或資訊）",
+        "blankSentence": "All overseas exhibitors must _______ a temporary business visa from the embassy prior to booking their flights.",
+        "example": "All overseas exhibitors must obtain a temporary business visa from the embassy prior to booking their flights.",
+        "exampleZh": "所有海外參展商在預訂機票前，都必須向大使館取得臨時商務簽證。"
+      },
+      {
+        "word": "achieve",
+        "partOfSpeech": "v.",
+        "phonetic": "/əˈtʃiːv/",
+        "meaning": "達成、實現（完成目標或創下成績）",
+        "blankSentence": "By streamlining its supply chain, the manufacturer managed to _______ a record delivery accuracy rate of 99 percent.",
+        "example": "By streamlining its supply chain, the manufacturer managed to achieve a record delivery accuracy rate of 99 percent.",
+        "exampleZh": "透過精簡供應鏈，該製造商成功達成了百分之九十九的創紀錄配送準確率。"
+      }
+    ]
+  },
+  {
+    "id": "sim-syn-15",
+    "type": "synonym",
+    "title": "reduce / minimize / decline",
+    "distinction": "三者都有「往下、變少」的語意方向，但用法不同：reduce 是最通用的及物動詞，指「降低費用或數量」；minimize 強調將風險、干擾或損失「降至最低限度」；decline 除了可指「數值下滑」（不及物），在商務書信中更常表示「禮貌婉拒邀請」。",
+    "items": [
+      {
+        "word": "reduce",
+        "partOfSpeech": "v.",
+        "phonetic": "/rɪˈduːs/",
+        "meaning": "減少、降低（使費用、數量或程度變少）",
+        "blankSentence": "Switching to LED lighting throughout the warehouse helped the company _______ its monthly electricity bills by thirty percent.",
+        "example": "Switching to LED lighting throughout the warehouse helped the company reduce its monthly electricity bills by thirty percent.",
+        "exampleZh": "將整座倉庫全面換裝 LED 照明，幫助該公司將每月電費降低了百分之三十。"
+      },
+      {
+        "word": "minimize",
+        "partOfSpeech": "v.",
+        "phonetic": "/ˈmɪnəˌmaɪz/",
+        "meaning": "將……降至最低（盡量減少干擾或風險）",
+        "blankSentence": "Road crews will perform repairs overnight to _______ traffic disruption for morning commuters.",
+        "example": "Road crews will perform repairs overnight to minimize traffic disruption for morning commuters.",
+        "exampleZh": "道路施工人員將在夜間進行修繕，以將對早班通勤族造成的交通干擾降至最低。"
+      },
+      {
+        "word": "decline",
+        "partOfSpeech": "v.",
+        "phonetic": "/dɪˈklaɪn/",
+        "meaning": "婉拒（禮貌拒絕邀請）；下滑（數值減少）",
+        "blankSentence": "Although honored by the invitation, Mr. Park had to _______ the speaking engagement due to a scheduling conflict.",
+        "example": "Although honored by the invitation, Mr. Park had to decline the speaking engagement due to a scheduling conflict.",
+        "exampleZh": "儘管對受邀感到榮幸，朴先生仍因行程衝突而不得不婉拒這次演講邀約。"
+      }
+    ]
+  }
+]

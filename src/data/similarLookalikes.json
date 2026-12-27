@@ -1,0 +1,527 @@
+[
+  {
+    "id": "sim-look-1",
+    "type": "lookalike",
+    "title": "adapt / adopt / adept",
+    "distinction": "看中間母音與搭配詞：adapt（a＝調整適應，常搭 adapt to）；adopt（o＝選擇採納/領養，及物接政策或方案）；adept（e＝熟練擅長，形容詞常搭 be adept at）。",
+    "items": [
+      {
+        "word": "adapt",
+        "partOfSpeech": "v.",
+        "phonetic": "/əˈdæpt/",
+        "meaning": "調整；使適應",
+        "blankSentence": "The software company will _______ its mobile application to support the new operating system.",
+        "example": "The software company will adapt its mobile application to support the new operating system.",
+        "exampleZh": "這家軟體公司將調整其行動應用程式，以支援新的作業系統。"
+      },
+      {
+        "word": "adopt",
+        "partOfSpeech": "v.",
+        "phonetic": "/əˈdɑːpt/",
+        "meaning": "採納；採用（政策、方法）",
+        "blankSentence": "After reviewing the proposal, the board voted to _______ a stricter remote-work policy.",
+        "example": "After reviewing the proposal, the board voted to adopt a stricter remote-work policy.",
+        "exampleZh": "審閱提案後，董事會表決通過採納更嚴格的遠距辦公政策。"
+      },
+      {
+        "word": "adept",
+        "partOfSpeech": "adj.",
+        "phonetic": "/əˈdept/",
+        "meaning": "熟練的；擅長的",
+        "blankSentence": "Our senior customer service representative is _______ at resolving billing disputes calmly.",
+        "example": "Our senior customer service representative is adept at resolving billing disputes calmly.",
+        "exampleZh": "我們資深的客服專員非常擅長冷靜解決帳務糾紛。"
+      }
+    ]
+  },
+  {
+    "id": "sim-look-2",
+    "type": "lookalike",
+    "title": "complimentary / complementary / commentary",
+    "distinction": "complimentary（中間有 i＝免費贈送的、讚美的，飯店贈早餐必考）；complementary（中間有 e＝互補的，兩個事物相輔相成）；commentary（名詞＝評論、現場解說）。",
+    "items": [
+      {
+        "word": "complimentary",
+        "partOfSpeech": "adj.",
+        "phonetic": "/ˌkɑːmplɪˈmentri/",
+        "meaning": "免費贈送的；讚美的",
+        "blankSentence": "All hotel guests receive a _______ breakfast buffet each morning from 6:30 to 10:00.",
+        "example": "All hotel guests receive a complimentary breakfast buffet each morning from 6:30 to 10:00.",
+        "exampleZh": "所有飯店房客每天早上六點半至十點皆可享用免費自助早餐。"
+      },
+      {
+        "word": "complementary",
+        "partOfSpeech": "adj.",
+        "phonetic": "/ˌkɑːmplɪˈmentri/",
+        "meaning": "互補的；相輔相成的",
+        "blankSentence": "The two consulting firms offer _______ services that combine legal expertise with financial planning.",
+        "example": "The two consulting firms offer complementary services that combine legal expertise with financial planning.",
+        "exampleZh": "這兩家顧問公司提供互補的服務，將法律專業與財務規劃結合在一起。"
+      },
+      {
+        "word": "commentary",
+        "partOfSpeech": "n.",
+        "phonetic": "/ˈkɑːmənteri/",
+        "meaning": "評論；實況解說",
+        "blankSentence": "The financial analyst provided live _______ on the quarterly earnings call.",
+        "example": "The financial analyst provided live commentary on the quarterly earnings call.",
+        "exampleZh": "這位財務分析師在季度財報電話會議上提供了即時評論。"
+      }
+    ]
+  },
+  {
+    "id": "sim-look-3",
+    "type": "lookalike",
+    "title": "economic / economical / economy",
+    "distinction": "economic（形容詞＝經濟上的、經貿的，如 economic growth）；economical（形容詞＝省錢划算的、節儉的）；economy（名詞＝經濟體、經濟狀況，或作經濟艙）。",
+    "items": [
+      {
+        "word": "economic",
+        "partOfSpeech": "adj.",
+        "phonetic": "/ˌekəˈnɑːmɪk/",
+        "meaning": "經濟的；經濟學的",
+        "blankSentence": "Rising interest rates have slowed _______ growth across several regional markets.",
+        "example": "Rising interest rates have slowed economic growth across several regional markets.",
+        "exampleZh": "利率上升減緩了數個區域市場的經濟成長。"
+      },
+      {
+        "word": "economical",
+        "partOfSpeech": "adj.",
+        "phonetic": "/ˌekəˈnɑːmɪkl/",
+        "meaning": "划算的；節省的",
+        "blankSentence": "Switching to LED lighting proved to be the most _______ way to lower warehouse utility bills.",
+        "example": "Switching to LED lighting proved to be the most economical way to lower warehouse utility bills.",
+        "exampleZh": "事實證明，改用 LED 照明是降低倉庫水電費最划算的方式。"
+      },
+      {
+        "word": "economy",
+        "partOfSpeech": "n.",
+        "phonetic": "/ɪˈkɑːnəmi/",
+        "meaning": "經濟；經濟體",
+        "blankSentence": "Increased exports and strong consumer spending helped strengthen the national _______.",
+        "example": "Increased exports and strong consumer spending helped strengthen the national economy.",
+        "exampleZh": "出口成長與強勁的消費支出有助於強化國家經濟。"
+      }
+    ]
+  },
+  {
+    "id": "sim-look-4",
+    "type": "lookalike",
+    "title": "confirm / conform / confront",
+    "distinction": "confirm（firm＝確定、確認行程或出席）；conform（form＝符合形狀規範，常搭 conform to 規定/標準）；confront（front＝正面迎擊、直面問題）。",
+    "items": [
+      {
+        "word": "confirm",
+        "partOfSpeech": "v.",
+        "phonetic": "/kənˈfɜːrm/",
+        "meaning": "確認；證實",
+        "blankSentence": "Please reply to this email to _______ your attendance at Friday's safety workshop.",
+        "example": "Please reply to this email to confirm your attendance at Friday's safety workshop.",
+        "exampleZh": "請回覆這封電子郵件，以確認您是否出席週五的安全研習會。"
+      },
+      {
+        "word": "conform",
+        "partOfSpeech": "v.",
+        "phonetic": "/kənˈfɔːrm/",
+        "meaning": "遵守；符合（標準、規定）",
+        "blankSentence": "All imported electrical appliances must _______ to local safety regulations before sale.",
+        "example": "All imported electrical appliances must conform to local safety regulations before sale.",
+        "exampleZh": "所有進口電器在販售前都必須符合當地的安全法規。"
+      },
+      {
+        "word": "confront",
+        "partOfSpeech": "v.",
+        "phonetic": "/kənˈfrʌnt/",
+        "meaning": "面對；正視（問題、挑戰）",
+        "blankSentence": "Management decided to _______ the supply chain delays directly during the emergency meeting.",
+        "example": "Management decided to confront the supply chain delays directly during the emergency meeting.",
+        "exampleZh": "管理層決定在緊急會議中直接正視供應鏈延誤的問題。"
+      }
+    ]
+  },
+  {
+    "id": "sim-look-5",
+    "type": "lookalike",
+    "title": "assure / ensure / insure",
+    "distinction": "多益文法高頻考題：assure + 人 + that（向某人保證）；ensure + 事物/that（確保某事發生，不可接人）；insure + 財產/人 + against（為…投保保險）。",
+    "items": [
+      {
+        "word": "assure",
+        "partOfSpeech": "v.",
+        "phonetic": "/əˈʃʊr/",
+        "meaning": "向（某人）保證；使確信",
+        "blankSentence": "I can _______ you that your replacement shipment will arrive before noon tomorrow.",
+        "example": "I can assure you that your replacement shipment will arrive before noon tomorrow.",
+        "exampleZh": "我可以向您保證，您的補寄貨件明天中午前一定會送達。"
+      },
+      {
+        "word": "ensure",
+        "partOfSpeech": "v.",
+        "phonetic": "/ɪnˈʃʊr/",
+        "meaning": "確保；保證（某事發生）",
+        "blankSentence": "Inspectors check every batch carefully to _______ that all products meet quality standards.",
+        "example": "Inspectors check every batch carefully to ensure that all products meet quality standards.",
+        "exampleZh": "品管人員仔細檢查每一批貨品，以確保所有產品皆符合品質標準。"
+      },
+      {
+        "word": "insure",
+        "partOfSpeech": "v.",
+        "phonetic": "/ɪnˈʃʊr/",
+        "meaning": "為…投保",
+        "blankSentence": "The logistics company plans to _______ the high-value cargo against damage during transit.",
+        "example": "The logistics company plans to insure the high-value cargo against damage during transit.",
+        "exampleZh": "這家物流公司計畫為高價值貨物投保運輸損壞險。"
+      }
+    ]
+  },
+  {
+    "id": "sim-look-6",
+    "type": "lookalike",
+    "title": "personnel / personal / personality",
+    "distinction": "personnel（集合名詞，重音在後＝全體員工、人事部門，如 authorized personnel）；personal（形容詞＝私人的、個人的）；personality（名詞＝個性、性格）。",
+    "items": [
+      {
+        "word": "personnel",
+        "partOfSpeech": "n.",
+        "phonetic": "/ˌpɜːrsəˈnel/",
+        "meaning": "全體人員；人事部門",
+        "blankSentence": "Authorized _______ must display their security badges when entering the laboratory.",
+        "example": "Authorized personnel must display their security badges when entering the laboratory.",
+        "exampleZh": "經授權的人員進入實驗室時必須出示安全識別證。"
+      },
+      {
+        "word": "personal",
+        "partOfSpeech": "adj.",
+        "phonetic": "/ˈpɜːrsənl/",
+        "meaning": "個人的；私人的",
+        "blankSentence": "Employees are asked not to store _______ belongings inside the shared conference room.",
+        "example": "Employees are asked not to store personal belongings inside the shared conference room.",
+        "exampleZh": "員工請勿將個人物品存放在共用會議室內。"
+      },
+      {
+        "word": "personality",
+        "partOfSpeech": "n.",
+        "phonetic": "/ˌpɜːrsəˈnæləti/",
+        "meaning": "性格；個性",
+        "blankSentence": "An outgoing _______ is helpful for candidates applying to represent the brand at trade shows.",
+        "example": "An outgoing personality is helpful for candidates applying to represent the brand at trade shows.",
+        "exampleZh": "外向的個性對於應徵在商展代表品牌的候選人很有幫助。"
+      }
+    ]
+  },
+  {
+    "id": "sim-look-7",
+    "type": "lookalike",
+    "title": "principal / principle / primary",
+    "distinction": "principal（名詞＝本金、校長；形容詞＝主要的）；principle（名詞＝原則、原理，結尾 le 跟 rule 同樣有 l+e）；primary（形容詞＝首要的、基本的，常見 primary objective）。",
+    "items": [
+      {
+        "word": "principal",
+        "partOfSpeech": "n.",
+        "phonetic": "/ˈprɪnsəpl/",
+        "meaning": "本金；校長；主要負責人",
+        "blankSentence": "Borrowers must repay both the _______ and the accrued interest by the end of the loan term.",
+        "example": "Borrowers must repay both the principal and the accrued interest by the end of the loan term.",
+        "exampleZh": "借款人必須在貸款期限結束前償還本金與累積利息。"
+      },
+      {
+        "word": "principle",
+        "partOfSpeech": "n.",
+        "phonetic": "/ˈprɪnsəpl/",
+        "meaning": "原則；原理",
+        "blankSentence": "Transparency in financial reporting is a core _______ of our corporate governance.",
+        "example": "Transparency in financial reporting is a core principle of our corporate governance.",
+        "exampleZh": "財務報告的透明度是我們公司治理的核心原則。"
+      },
+      {
+        "word": "primary",
+        "partOfSpeech": "adj.",
+        "phonetic": "/ˈpraɪmeri/",
+        "meaning": "首要的；主要的",
+        "blankSentence": "Reducing customer wait times remains our _______ objective for the third quarter.",
+        "example": "Reducing customer wait times remains our primary objective for the third quarter.",
+        "exampleZh": "縮短顧客等待時間仍然是我們第三季的首要目標。"
+      }
+    ]
+  },
+  {
+    "id": "sim-look-8",
+    "type": "lookalike",
+    "title": "respectable / respectful / respective",
+    "distinction": "respect 三兄弟多益必考：respectable（值得尊敬的；數量/表現可觀體面的）；respectful（對人有禮貌、恭敬的，搭 toward/of）；respective（各自所屬的，常接複數名詞）。",
+    "items": [
+      {
+        "word": "respectable",
+        "partOfSpeech": "adj.",
+        "phonetic": "/rɪˈspektəbl/",
+        "meaning": "可觀的；體面的；值得尊敬的",
+        "blankSentence": "Despite higher shipping costs, the retail division posted a _______ profit margin of twelve percent.",
+        "example": "Despite higher shipping costs, the retail division posted a respectable profit margin of twelve percent.",
+        "exampleZh": "儘管運費上漲，零售部門仍繳出百分之十二的可觀利潤率。"
+      },
+      {
+        "word": "respectful",
+        "partOfSpeech": "adj.",
+        "phonetic": "/rɪˈspektfl/",
+        "meaning": "恭敬的；尊重他人的",
+        "blankSentence": "Staff members are expected to remain _______ toward clients even during tense negotiations.",
+        "example": "Staff members are expected to remain respectful toward clients even during tense negotiations.",
+        "exampleZh": "即使在緊張的談判過程中，員工仍應對客戶保持尊重。"
+      },
+      {
+        "word": "respective",
+        "partOfSpeech": "adj.",
+        "phonetic": "/rɪˈspektɪv/",
+        "meaning": "各自的；分別的",
+        "blankSentence": "After the keynote speech, attendees returned to their _______ department workshops.",
+        "example": "After the keynote speech, attendees returned to their respective department workshops.",
+        "exampleZh": "主題演講結束後，與會者各自回到所屬部門的分組研習。"
+      }
+    ]
+  },
+  {
+    "id": "sim-look-9",
+    "type": "lookalike",
+    "title": "considerable / considerate / consistent",
+    "distinction": "considerable（數量、規模相當大的，修飾時間/金錢/努力）；considerate（待人體貼周到的，常搭 considerate of）；consistent（前後一致的、表現穩定的）。",
+    "items": [
+      {
+        "word": "considerable",
+        "partOfSpeech": "adj.",
+        "phonetic": "/kənˈsɪdərəbl/",
+        "meaning": "相當大的；大量的",
+        "blankSentence": "Renovating the downtown headquarters required a _______ investment of both time and capital.",
+        "example": "Renovating the downtown headquarters required a considerable investment of both time and capital.",
+        "exampleZh": "翻新市中心總部需要投入相當可觀的時間與資金。"
+      },
+      {
+        "word": "considerate",
+        "partOfSpeech": "adj.",
+        "phonetic": "/kənˈsɪdərət/",
+        "meaning": "體貼的；考慮周到的",
+        "blankSentence": "Our manager is always _______ of employees' family commitments when scheduling overtime.",
+        "example": "Our manager is always considerate of employees' family commitments when scheduling overtime.",
+        "exampleZh": "我們的主管在安排加班時，總是會體諒員工的家庭責任。"
+      },
+      {
+        "word": "consistent",
+        "partOfSpeech": "adj.",
+        "phonetic": "/kənˈsɪstənt/",
+        "meaning": "一貫的；穩定的；一致的",
+        "blankSentence": "Because of our _______ service quality, client retention has stayed above ninety percent.",
+        "example": "Because of our consistent service quality, client retention has stayed above ninety percent.",
+        "exampleZh": "由於我們一貫穩定的服務品質，客戶留存率一直維持在九成以上。"
+      }
+    ]
+  },
+  {
+    "id": "sim-look-10",
+    "type": "lookalike",
+    "title": "acquire / require / inquire",
+    "distinction": "同字根 -quire（尋求）：acquire（取得知識或併購公司）；require（規定要求，常接 require + sb + to V）；inquire（詢問打聽，常搭 inquire about）。",
+    "items": [
+      {
+        "word": "acquire",
+        "partOfSpeech": "v.",
+        "phonetic": "/əˈkwaɪər/",
+        "meaning": "收購；獲得；習得",
+        "blankSentence": "The media conglomerate plans to _______ two regional publishing houses next spring.",
+        "example": "The media conglomerate plans to acquire two regional publishing houses next spring.",
+        "exampleZh": "該媒體集團計畫明年春天收購兩家區域出版社。"
+      },
+      {
+        "word": "require",
+        "partOfSpeech": "v.",
+        "phonetic": "/rɪˈkwaɪər/",
+        "meaning": "要求；需要；規定",
+        "blankSentence": "All international flights _______ passengers to present a valid passport at check-in.",
+        "example": "All international flights require passengers to present a valid passport at check-in.",
+        "exampleZh": "所有國際航班均規定旅客在辦理登機報到時必須出示有效護照。"
+      },
+      {
+        "word": "inquire",
+        "partOfSpeech": "v.",
+        "phonetic": "/ɪnˈkwaɪər/",
+        "meaning": "詢問；打聽",
+        "blankSentence": "Customers may call our toll-free hotline to _______ about bulk order discounts.",
+        "example": "Customers may call our toll-free hotline to inquire about bulk order discounts.",
+        "exampleZh": "顧客可撥打免付費專線詢問大量訂購的折扣方案。"
+      }
+    ]
+  },
+  {
+    "id": "sim-look-11",
+    "type": "lookalike",
+    "title": "expand / expend / extend",
+    "distinction": "expand（業務/版圖向四面八方擴張）；expend（花費、耗費時間/精力/資金）；extend（把期限、合約或路線往外延伸延長）。",
+    "items": [
+      {
+        "word": "expand",
+        "partOfSpeech": "v.",
+        "phonetic": "/ɪkˈspænd/",
+        "meaning": "擴展；擴大（業務、市場）",
+        "blankSentence": "With rising demand in Asia, the manufacturer intends to _______ its distribution network.",
+        "example": "With rising demand in Asia, the manufacturer intends to expand its distribution network.",
+        "exampleZh": "隨著亞洲需求上升，這家製造商打算擴展其配銷網絡。"
+      },
+      {
+        "word": "expend",
+        "partOfSpeech": "v.",
+        "phonetic": "/ɪkˈspend/",
+        "meaning": "耗費；花費（精力、資源）",
+        "blankSentence": "The engineering team had to _______ considerable effort to resolve the server outage overnight.",
+        "example": "The engineering team had to expend considerable effort to resolve the server outage overnight.",
+        "exampleZh": "工程團隊不得不耗費大量心力，連夜解決伺服器中斷的問題。"
+      },
+      {
+        "word": "extend",
+        "partOfSpeech": "v.",
+        "phonetic": "/ɪkˈstend/",
+        "meaning": "延長（期限）；延伸",
+        "blankSentence": "Due to strong applications, the human resources office decided to _______ the submission deadline by one week.",
+        "example": "Due to strong applications, the human resources office decided to extend the submission deadline by one week.",
+        "exampleZh": "由於應徵狀況踴躍，人資部門決定將繳交截止日期延長一週。"
+      }
+    ]
+  },
+  {
+    "id": "sim-look-12",
+    "type": "lookalike",
+    "title": "proceed / precede / process",
+    "distinction": "proceed（繼續進行、前往，常搭 proceed to）；precede（pre＝在…之前發生或領先）；process（動詞＝處理訂單/申請/資料；名詞＝流程）。",
+    "items": [
+      {
+        "word": "proceed",
+        "partOfSpeech": "v.",
+        "phonetic": "/prəˈsiːd/",
+        "meaning": "繼續進行；前往",
+        "blankSentence": "Once your payment is verified, you may _______ to the download page.",
+        "example": "Once your payment is verified, you may proceed to the download page.",
+        "exampleZh": "一旦您的付款獲得驗證，即可前往下載頁面。"
+      },
+      {
+        "word": "precede",
+        "partOfSpeech": "v.",
+        "phonetic": "/prɪˈsiːd/",
+        "meaning": "在…之前；先於",
+        "blankSentence": "A brief safety demonstration will _______ the factory tour for all visiting clients.",
+        "example": "A brief safety demonstration will precede the factory tour for all visiting clients.",
+        "exampleZh": "在所有來訪客戶參觀工廠之前，會先進行一場簡短的安全示範。"
+      },
+      {
+        "word": "process",
+        "partOfSpeech": "v.",
+        "phonetic": "/ˈprɑːses/",
+        "meaning": "處理；審核；加工",
+        "blankSentence": "It usually takes three business days to _______ an international refund request.",
+        "example": "It usually takes three business days to process an international refund request.",
+        "exampleZh": "處理一筆國際退款申請通常需要三個工作天。"
+      }
+    ]
+  },
+  {
+    "id": "sim-look-13",
+    "type": "lookalike",
+    "title": "affect / effect / efficient",
+    "distinction": "詞性先決：affect 多數作及物動詞「影響」；effect 多數作名詞「效果/影響」（have an effect on）；efficient 是形容詞「有效率的」。",
+    "items": [
+      {
+        "word": "affect",
+        "partOfSpeech": "v.",
+        "phonetic": "/əˈfekt/",
+        "meaning": "影響；對…產生作用",
+        "blankSentence": "Unscheduled maintenance could temporarily _______ train departures along the coastal line.",
+        "example": "Unscheduled maintenance could temporarily affect train departures along the coastal line.",
+        "exampleZh": "臨時維修可能會暫時影響海線列車的發車時間。"
+      },
+      {
+        "word": "effect",
+        "partOfSpeech": "n.",
+        "phonetic": "/ɪˈfekt/",
+        "meaning": "效果；影響；效力",
+        "blankSentence": "The new tax incentive had an immediate positive _______ on small business hiring.",
+        "example": "The new tax incentive had an immediate positive effect on small business hiring.",
+        "exampleZh": "新的稅賦優惠對小型企業的招募立即產生了正面影響。"
+      },
+      {
+        "word": "efficient",
+        "partOfSpeech": "adj.",
+        "phonetic": "/ɪˈfɪʃnt/",
+        "meaning": "有效率的；效能高的",
+        "blankSentence": "Automated sorting machines have made parcel delivery far more _______ than manual handling.",
+        "example": "Automated sorting machines have made parcel delivery far more efficient than manual handling.",
+        "exampleZh": "自動化分揀機器讓包裹配送比人工處理有效率得多。"
+      }
+    ]
+  },
+  {
+    "id": "sim-look-14",
+    "type": "lookalike",
+    "title": "stationery / stationary / status",
+    "distinction": "拼字記憶法：stationery 有 e（信封 envelope、紙張 paper＝文具，不可數名詞）；stationary 有 a（站著 stand＝靜止不動的，形容詞）；status（名詞＝狀態、地位、進度）。",
+    "items": [
+      {
+        "word": "stationery",
+        "partOfSpeech": "n.",
+        "phonetic": "/ˈsteɪʃəneri/",
+        "meaning": "文具；信紙",
+        "blankSentence": "Please contact the office supply coordinator if you need branded _______ for client letters.",
+        "example": "Please contact the office supply coordinator if you need branded stationery for client letters.",
+        "exampleZh": "如果您需要印有公司標誌的信紙來寄給客戶，請聯繫辦公用品協調員。"
+      },
+      {
+        "word": "stationary",
+        "partOfSpeech": "adj.",
+        "phonetic": "/ˈsteɪʃəneri/",
+        "meaning": "靜止不動的；固定的",
+        "blankSentence": "For safety reasons, passengers must remain seated until the airport shuttle is completely _______.",
+        "example": "For safety reasons, passengers must remain seated until the airport shuttle is completely stationary.",
+        "exampleZh": "基於安全考量，旅客在機場接駁車完全靜止前必須保持就座。"
+      },
+      {
+        "word": "status",
+        "partOfSpeech": "n.",
+        "phonetic": "/ˈsteɪtəs/",
+        "meaning": "狀態；進度；地位",
+        "blankSentence": "Applicants can log into the career portal at any time to check the _______ of their submission.",
+        "example": "Applicants can log into the career portal at any time to check the status of their submission.",
+        "exampleZh": "應徵者隨時可以登入招募入口網站查看申請進度。"
+      }
+    ]
+  },
+  {
+    "id": "sim-look-15",
+    "type": "lookalike",
+    "title": "sensitive / sensible / sensory",
+    "distinction": "sensitive（敏感的、易受影響或需保密的，如 sensitive data）；sensible（有理智的、明智合理的，如 sensible decision）；sensory（感官知覺的，視覺聽覺味覺等）。",
+    "items": [
+      {
+        "word": "sensitive",
+        "partOfSpeech": "adj.",
+        "phonetic": "/ˈsensətɪv/",
+        "meaning": "敏感的；機密的",
+        "blankSentence": "Employees must use encrypted drives when transferring _______ customer data.",
+        "example": "Employees must use encrypted drives when transferring sensitive customer data.",
+        "exampleZh": "員工在傳輸機密客戶資料時必須使用加密磁碟。"
+      },
+      {
+        "word": "sensible",
+        "partOfSpeech": "adj.",
+        "phonetic": "/ˈsensəbl/",
+        "meaning": "明智的；合理的",
+        "blankSentence": "Leasing office equipment rather than buying it outright is a _______ decision for a startup.",
+        "example": "Leasing office equipment rather than buying it outright is a sensible decision for a startup.",
+        "exampleZh": "對新創公司而言，租賃辦公設備而非直接買斷是一個明智的決定。"
+      },
+      {
+        "word": "sensory",
+        "partOfSpeech": "adj.",
+        "phonetic": "/ˈsensəri/",
+        "meaning": "感官的；感覺的",
+        "blankSentence": "The food laboratory conducts _______ evaluations to test product aroma, texture, and flavor.",
+        "example": "The food laboratory conducts sensory evaluations to test product aroma, texture, and flavor.",
+        "exampleZh": "這間食品實驗室進行感官評估，以測試產品的香氣、口感與風味。"
+      }
+    ]
+  }
+]
