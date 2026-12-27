@@ -465,8 +465,42 @@
   font-weight: 500;
   font-variant-numeric: tabular-nums slashed-zero;
   color: var(--color-ink);
-  min-width: 64px;
+  min-width: 78px;
   text-align: center;
+}
+
+.cal-view-toggle {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px;
+  background-color: var(--color-paper-3);
+  border: var(--rule-hair) solid var(--color-rule);
+  border-radius: var(--radius-chip);
+  gap: 2px;
+}
+
+.cal-view-btn {
+  padding: 2px 9px;
+  border-radius: 3px;
+  font-size: 0.74rem;
+  font-weight: 500;
+  color: var(--color-muted);
+  transition: background-color var(--dur-short) var(--ease-out),
+    color var(--dur-short) var(--ease-out);
+}
+
+.cal-view-btn:hover {
+  color: var(--color-ink);
+}
+
+.cal-view-btn.is-active {
+  background-color: var(--color-cool-soft);
+  color: var(--color-cool);
+}
+
+.cal-cell.is-week-cell {
+  height: 36px;
+  font-size: 0.72rem;
 }
 
 .calendar-meta {
