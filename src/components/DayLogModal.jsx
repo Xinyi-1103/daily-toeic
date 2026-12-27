@@ -86,16 +86,14 @@ export function DayLogModal({
 
   const wordGoal = log?.wordGoal || 10
   const phraseGoal = log?.phraseGoal || 5
-  const part5Goal = log?.part5Goal || 1
-  const part6Goal = log?.part6Goal || 0.5
+  const rawP5 = log?.part5Goal || 15
+  const part5Goal = rawP5 <= 10 ? Math.round(rawP5 * 30) : rawP5
+  const rawP6 = log?.part6Goal || 2
+  const part6Goal = rawP6 <= 1.5 && rawP6 % 1 !== 0 ? Math.round(rawP6 * 4) : rawP6
   const wordCount = (log?.wordIds || []).length
   const phraseCount = (log?.phraseIds || []).length
   const part5QCount = (log?.part5Ids || []).length
-  const part5SetsDone = Math.floor((part5QCount / 30) * 10) / 10
-  const part5TargetQ = Math.round(part5Goal * 30)
   const part6PCount = (log?.part6Ids || []).length
-  const part6SetsDone = Math.floor((part6PCount / 4) * 100) / 100
-  const part6TargetP = Math.round(part6Goal * 4)
 
   const hasDetail =
     Boolean(log) &&
@@ -202,21 +200,21 @@ export function DayLogModal({
                     <span className="goal-bar-name">Part 5</span>
                     <span
                       className={`daily-goal-count ${
-                        part5QCount >= part5TargetQ ? 'is-done' : ''
+                        part5QCount >= part5Goal ? 'is-done' : ''
                       }`}
                     >
-                      {part5SetsDone}/{part5Goal} 回
+                      {part5QCount}/{part5Goal} 題
                     </span>
                   </div>
                   <div className="progress-track">
                     <div
                       className={`progress-fill ${
-                        part5QCount >= part5TargetQ ? 'is-done' : ''
+                        part5QCount >= part5Goal ? 'is-done' : ''
                       }`}
                       style={{
                         transform: `scaleX(${Math.min(
                           1,
-                          part5QCount / part5TargetQ
+                          part5QCount / part5Goal
                         )})`,
                       }}
                     />
@@ -228,21 +226,21 @@ export function DayLogModal({
                     <span className="goal-bar-name">Part 6</span>
                     <span
                       className={`daily-goal-count ${
-                        part6PCount >= part6TargetP ? 'is-done' : ''
+                        part6PCount >= part6Goal ? 'is-done' : ''
                       }`}
                     >
-                      {part6SetsDone}/{part6Goal} 回
+                      {part6PCount}/{part6Goal} 篇
                     </span>
                   </div>
                   <div className="progress-track">
                     <div
                       className={`progress-fill ${
-                        part6PCount >= part6TargetP ? 'is-done' : ''
+                        part6PCount >= part6Goal ? 'is-done' : ''
                       }`}
                       style={{
                         transform: `scaleX(${Math.min(
                           1,
-                          part6PCount / part6TargetP
+                          part6PCount / part6Goal
                         )})`,
                       }}
                     />

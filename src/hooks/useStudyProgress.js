@@ -3,8 +3,8 @@ import { useState, useEffect, useCallback } from 'react'
 const STORAGE_KEY = 'kototoeic_progress_v1'
 const DEFAULT_DAILY_GOAL = 10
 const DEFAULT_DAILY_PHRASE_GOAL = 5
-const DEFAULT_DAILY_PART5_GOAL = 1
-const DEFAULT_DAILY_PART6_GOAL = 0.5
+const DEFAULT_DAILY_PART5_GOAL = 15 // questions
+const DEFAULT_DAILY_PART6_GOAL = 2 // passages
 
 function isPhraseId(id) {
   return (
@@ -130,6 +130,7 @@ function loadInitialState() {
     dailyPhraseGoal: DEFAULT_DAILY_PHRASE_GOAL,
     dailyPart5Goal: DEFAULT_DAILY_PART5_GOAL,
     dailyPart6Goal: DEFAULT_DAILY_PART6_GOAL,
+    goalUnitVersion: 2,
     todayDate: today,
     todayPracticedIds: [],
     todayPracticedPhraseIds: [],
@@ -150,6 +151,29 @@ function loadInitialState() {
     const raw = window.localStorage.getItem(STORAGE_KEY)
     if (!raw) return fallback
     const parsed = JSON.parse(raw)
+
+    // Migrate old set-based Part 5 / Part 6 goals (v1) to question/passage units (v2)
+    if ((parsed.goalUnitVersion || 1) < 2) {
+      if (typeof parsed.dailyPart5Goal === 'number' && parsed.dailyPart5Goal <= 10) {
+        parsed.dailyPart5Goal = Math.min(120, Math.max(1, Math.round(parsed.dailyPart5Goal * 30)))
+      }
+      if (typeof parsed.dailyPart6Goal === 'number' && parsed.dailyPart6Goal <= 5) {
+        parsed.dailyPart6Goal = Math.min(12, Math.max(1, Math.round(parsed.dailyPart6Goal * 4)))
+      }
+      if (parsed.dailyLogs && typeof parsed.dailyLogs === 'object') {
+        for (const k of Object.keys(parsed.dailyLogs)) {
+          const entry = parsed.dailyLogs[k]
+          if (entry && typeof entry.part5Goal === 'number' && entry.part5Goal <= 10) {
+            entry.part5Goal = Math.round(entry.part5Goal * 30)
+          }
+          if (entry && typeof entry.part6Goal === 'number' && entry.part6Goal <= 5) {
+            entry.part6Goal = Math.round(entry.part6Goal * 4)
+          }
+        }
+      }
+      parsed.goalUnitVersion = 2
+    }
+
     const rawCat = { ...createDefaultCat(today), ...(parsed.cat || {}) }
     const isNewDay = parsed.todayDate !== today
 
@@ -381,24 +405,34 @@ export function useStudyProgress() {
   }, [])
 
   const setDailyPart5Goal = useCallback((nextGoal) => {
-    const parsed = Number(nextGoal)
+    const parsed = Math.round(Number(nextGoal))
     if (!Number.isFinite(parsed)) return
-    const snapped = Math.round(parsed * 2) / 2
-    const clamped = Math.min(10, Math.max(0.5, snapped))
+    const clamped = Math.min(120, Math.max(1, parsed))
+    const today = getLocalDateKey()
     setProgress((prev) => ({
       ...prev,
       dailyPart5Goal: clamped,
+      goalUnitVersion: 2,
+      dailyLogs: {
+        ...(prev.dailyLogs || {}),
+        [today]: buildDayLogSnapshot(prev, today, { part5Goal: clamped }),
+      },
     }))
   }, [])
 
   const setDailyPart6Goal = useCallback((nextGoal) => {
-    const parsed = Number(nextGoal)
+    const parsed = Math.round(Number(nextGoal))
     if (!Number.isFinite(parsed)) return
-    const snapped = Math.round(parsed * 2) / 2
-    const clamped = Math.min(5, Math.max(0.5, snapped))
+    const clamped = Math.min(12, Math.max(1, parsed))
+    const today = getLocalDateKey()
     setProgress((prev) => ({
       ...prev,
       dailyPart6Goal: clamped,
+      goalUnitVersion: 2,
+      dailyLogs: {
+        ...(prev.dailyLogs || {}),
+        [today]: buildDayLogSnapshot(prev, today, { part6Goal: clamped }),
+      },
     }))
   }, [])
 
@@ -652,17 +686,11 @@ export function useStudyProgress() {
     (progress.todayCompletedPart5Sets || []).length * 30
   )
   const dailyPart5GoalValue = progress.dailyPart5Goal || DEFAULT_DAILY_PART5_GOAL
-  const todayPart5SetsCount =
-    Math.floor((todayPart5QuestionsCount / 30) * 10) / 10
-  const part5GoalReached =
-    todayPart5QuestionsCount >= Math.round(dailyPart5GoalValue * 30)
+  const part5GoalReached = todayPart5QuestionsCount >= dailyPart5GoalValue
 
   const todayPart6PassagesCount = (progress.todayPart6PassageIds || []).length
   const dailyPart6GoalValue = progress.dailyPart6Goal || DEFAULT_DAILY_PART6_GOAL
-  const todayPart6SetsCount =
-    Math.floor((todayPart6PassagesCount / 4) * 100) / 100
-  const part6GoalReached =
-    todayPart6PassagesCount >= Math.round(dailyPart6GoalValue * 4)
+  const part6GoalReached = todayPart6PassagesCount >= dailyPart6GoalValue
 
   const masteredCount = Object.values(progress.wordStatus).filter(
     (s) => s === 'mastered'
@@ -712,10 +740,8 @@ export function useStudyProgress() {
     todayPhraseCount,
     phraseGoalReached,
     todayPart5QuestionsCount,
-    todayPart5SetsCount,
     part5GoalReached,
     todayPart6PassagesCount,
-    todayPart6SetsCount,
     part6GoalReached,
     hasPracticedToday,
     goalsCompletedCount,

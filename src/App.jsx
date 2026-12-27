@@ -45,6 +45,8 @@ export default function App() {
   const [editingGoal, setEditingGoal] = useState(false)
   const [goalDraft, setGoalDraft] = useState('')
   const [phraseGoalDraft, setPhraseGoalDraft] = useState('')
+  const [part5GoalDraft, setPart5GoalDraft] = useState('')
+  const [part6GoalDraft, setPart6GoalDraft] = useState('')
   const [syncOpen, setSyncOpen] = useState(false)
   const [selectedDateKey, setSelectedDateKey] = useState(null)
   const [ghConfig, setGhConfig] = useState(loadGithubSyncConfig)
@@ -74,10 +76,8 @@ export default function App() {
     todayPhraseCount,
     phraseGoalReached,
     todayPart5QuestionsCount,
-    todayPart5SetsCount,
     part5GoalReached,
     todayPart6PassagesCount,
-    todayPart6SetsCount,
     part6GoalReached,
     hasPracticedToday,
     goalsCompletedCount,
@@ -151,6 +151,8 @@ export default function App() {
   const openGoalEditor = () => {
     setGoalDraft(String(progress.dailyGoal))
     setPhraseGoalDraft(String(progress.dailyPhraseGoal || 5))
+    setPart5GoalDraft(String(progress.dailyPart5Goal || 15))
+    setPart6GoalDraft(String(progress.dailyPart6Goal || 2))
     setEditingGoal((prev) => !prev)
   }
 
@@ -162,6 +164,16 @@ export default function App() {
   const applyCustomPhraseGoal = (e) => {
     e.preventDefault()
     setDailyPhraseGoal(phraseGoalDraft)
+  }
+
+  const applyCustomPart5Goal = (e) => {
+    e.preventDefault()
+    setDailyPart5Goal(part5GoalDraft)
+  }
+
+  const applyCustomPart6Goal = (e) => {
+    e.preventDefault()
+    setDailyPart6Goal(part6GoalDraft)
   }
 
   // On page load: if GitHub sync is connected, check if remote Gist is newer and pull
@@ -239,18 +251,10 @@ export default function App() {
   const progressRatio = Math.min(1, todayCount / progress.dailyGoal)
   const phraseGoal = progress.dailyPhraseGoal || 5
   const phraseProgressRatio = Math.min(1, todayPhraseCount / phraseGoal)
-  const part5Goal = progress.dailyPart5Goal || 1
-  const part5TargetQuestions = Math.round(part5Goal * 30)
-  const part5ProgressRatio = Math.min(
-    1,
-    todayPart5QuestionsCount / part5TargetQuestions
-  )
-  const part6Goal = progress.dailyPart6Goal || 0.5
-  const part6TargetPassages = Math.round(part6Goal * 4)
-  const part6ProgressRatio = Math.min(
-    1,
-    todayPart6PassagesCount / part6TargetPassages
-  )
+  const part5Goal = progress.dailyPart5Goal || 15
+  const part5ProgressRatio = Math.min(1, todayPart5QuestionsCount / part5Goal)
+  const part6Goal = progress.dailyPart6Goal || 2
+  const part6ProgressRatio = Math.min(1, todayPart6PassagesCount / part6Goal)
   const allGoalsReached =
     goalReached && phraseGoalReached && part5GoalReached && part6GoalReached
 
@@ -391,16 +395,13 @@ export default function App() {
               </div>
             </div>
 
-            <div
-              className="goal-bar-item"
-              title={`今日已作答 ${todayPart5QuestionsCount} / ${part5TargetQuestions} 題`}
-            >
+            <div className="goal-bar-item">
               <div className="goal-bar-row">
                 <span className="goal-bar-name">Part 5</span>
                 <span
                   className={`daily-goal-count ${part5GoalReached ? 'is-done' : ''}`}
                 >
-                  {todayPart5SetsCount}/{part5Goal} 回
+                  {todayPart5QuestionsCount}/{part5Goal} 題
                 </span>
               </div>
               <div
@@ -409,7 +410,7 @@ export default function App() {
                 aria-label="今日 Part 5 目標進度"
                 aria-valuenow={todayPart5QuestionsCount}
                 aria-valuemin={0}
-                aria-valuemax={part5TargetQuestions}
+                aria-valuemax={part5Goal}
               >
                 <div
                   className={`progress-fill ${part5GoalReached ? 'is-done' : ''}`}
@@ -418,16 +419,13 @@ export default function App() {
               </div>
             </div>
 
-            <div
-              className="goal-bar-item"
-              title={`今日已完成 ${todayPart6PassagesCount} / ${part6TargetPassages} 篇`}
-            >
+            <div className="goal-bar-item">
               <div className="goal-bar-row">
                 <span className="goal-bar-name">Part 6</span>
                 <span
                   className={`daily-goal-count ${part6GoalReached ? 'is-done' : ''}`}
                 >
-                  {todayPart6SetsCount}/{part6Goal} 回
+                  {todayPart6PassagesCount}/{part6Goal} 篇
                 </span>
               </div>
               <div
@@ -436,7 +434,7 @@ export default function App() {
                 aria-label="今日 Part 6 目標進度"
                 aria-valuenow={todayPart6PassagesCount}
                 aria-valuemin={0}
-                aria-valuemax={part6TargetPassages}
+                aria-valuemax={part6Goal}
               >
                 <div
                   className={`progress-fill ${part6GoalReached ? 'is-done' : ''}`}
@@ -524,37 +522,77 @@ export default function App() {
               <div className="goal-editor-row">
                 <span className="goal-editor-label">每日 Part 5</span>
                 <div className="goal-presets">
-                  {[0.5, 1, 1.5, 2, 3, 5].map((num) => (
+                  {[15, 30, 45, 60].map((num) => (
                     <button
                       key={num}
                       type="button"
                       className={`goal-preset-btn ${
                         part5Goal === num ? 'is-active' : ''
                       }`}
-                      onClick={() => setDailyPart5Goal(num)}
+                      onClick={() => {
+                        setDailyPart5Goal(num)
+                        setPart5GoalDraft(String(num))
+                      }}
                     >
-                      {num} 回
+                      {num} 題
                     </button>
                   ))}
                 </div>
+                <form
+                  className="goal-custom-form"
+                  onSubmit={applyCustomPart5Goal}
+                >
+                  <input
+                    type="number"
+                    min={1}
+                    max={120}
+                    className="goal-input"
+                    value={part5GoalDraft}
+                    onChange={(e) => setPart5GoalDraft(e.target.value)}
+                    aria-label="自訂每日 Part 5 題數"
+                  />
+                  <button type="submit" className="goal-save-btn">
+                    套用
+                  </button>
+                </form>
               </div>
 
               <div className="goal-editor-row">
                 <span className="goal-editor-label">每日 Part 6</span>
                 <div className="goal-presets">
-                  {[0.5, 1, 1.5, 2].map((num) => (
+                  {[2, 4, 6, 8].map((num) => (
                     <button
                       key={num}
                       type="button"
                       className={`goal-preset-btn ${
                         part6Goal === num ? 'is-active' : ''
                       }`}
-                      onClick={() => setDailyPart6Goal(num)}
+                      onClick={() => {
+                        setDailyPart6Goal(num)
+                        setPart6GoalDraft(String(num))
+                      }}
                     >
-                      {num} 回
+                      {num} 篇
                     </button>
                   ))}
                 </div>
+                <form
+                  className="goal-custom-form"
+                  onSubmit={applyCustomPart6Goal}
+                >
+                  <input
+                    type="number"
+                    min={1}
+                    max={12}
+                    className="goal-input"
+                    value={part6GoalDraft}
+                    onChange={(e) => setPart6GoalDraft(e.target.value)}
+                    aria-label="自訂每日 Part 6 篇數"
+                  />
+                  <button type="submit" className="goal-save-btn">
+                    套用
+                  </button>
+                </form>
               </div>
             </div>
           )}
