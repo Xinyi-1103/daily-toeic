@@ -163,6 +163,12 @@
   background-color: var(--color-accent-soft);
 }
 
+.goal-edit-btn.is-synced {
+  color: var(--color-ok);
+  border-color: var(--color-ok);
+  background-color: var(--color-ok-soft);
+}
+
 .dual-goals-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1604,6 +1610,75 @@
 .sync-textarea::placeholder {
   color: var(--color-muted);
   font-family: var(--font-body);
+}
+
+.sync-guide {
+  font-size: 0.84rem;
+  color: var(--color-ink-2);
+  background-color: var(--color-paper-3);
+  border: var(--rule-hair) solid var(--color-rule);
+  border-radius: var(--radius-pill);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sync-guide ol {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  color: var(--color-muted);
+}
+
+.sync-guide strong {
+  color: var(--color-ink);
+}
+
+.sync-token-input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-paper-3);
+  border: var(--rule-hair) solid var(--color-rule-2);
+  color: var(--color-ink);
+  font-family: var(--font-outlier);
+  font-size: 0.875rem;
+}
+
+.sync-token-input::placeholder {
+  color: var(--color-muted);
+}
+
+.sync-connected-box {
+  padding: 12px 14px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-paper-3);
+  border: var(--rule-hair) solid var(--color-rule);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sync-connected-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.sync-meta-time {
+  font-family: var(--font-outlier);
+  font-size: 0.8rem;
+  color: var(--color-muted);
+}
+
+.sync-divider {
+  height: var(--rule-hair);
+  background-color: var(--color-rule);
 }
 
 .sync-status {

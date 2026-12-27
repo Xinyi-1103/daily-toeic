@@ -1,4 +1,4 @@
-import { useState, useMemo } from 'react'
+import { useState, useMemo, useEffect, useRef } from 'react'
 import {
   BookOpen,
   Layers,
@@ -26,6 +26,11 @@ import { QuizStage } from './components/QuizStage'
 import { WordbookList } from './components/WordbookList'
 import { Part5Stage } from './components/Part5Stage'
 import { SyncModal } from './components/SyncModal'
+import {
+  loadGithubSyncConfig,
+  checkRemoteNewerAndPull,
+  pushToGithubGist,
+} from './utils/githubSync'
 
 export default function App() {
   const [mode, setMode] = useState('flashcards')
@@ -38,6 +43,9 @@ export default function App() {
   const [goalDraft, setGoalDraft] = useState('')
   const [phraseGoalDraft, setPhraseGoalDraft] = useState('')
   const [syncOpen, setSyncOpen] = useState(false)
+  const [ghConfig, setGhConfig] = useState(loadGithubSyncConfig)
+  const [syncState, setSyncState] = useState('idle') // 'idle' | 'syncing' | 'synced'
+  const firstRenderRef = useRef(true)
 
   const activeDeck = useMemo(
     () => VOCAB_DECKS.find((d) => d.id === deckId) || VOCAB_DECKS[0],
@@ -118,6 +126,45 @@ export default function App() {
     e.preventDefault()
     setDailyPhraseGoal(phraseGoalDraft)
   }
+
+  // On page load: if GitHub sync is connected, check if remote Gist is newer and pull
+  useEffect(() => {
+    if (!ghConfig?.token || !ghConfig?.gistId) return undefined
+    let cancelled = false
+    checkRemoteNewerAndPull(ghConfig).then((res) => {
+      if (!cancelled && res.updated) {
+        window.location.reload()
+      }
+    })
+    return () => {
+      cancelled = true
+    }
+    // Run once on mount when token exists
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [])
+
+  // Auto-push to GitHub Gist (debounced 2.5s) whenever study progress changes
+  useEffect(() => {
+    if (firstRenderRef.current) {
+      firstRenderRef.current = false
+      return undefined
+    }
+    if (!ghConfig?.token) return undefined
+
+    setSyncState('syncing')
+    const timer = window.setTimeout(async () => {
+      try {
+        const updated = await pushToGithubGist(ghConfig)
+        setGhConfig(updated)
+        setSyncState('synced')
+      } catch {
+        setSyncState('idle')
+      }
+    }, 2500)
+
+    return () => window.clearTimeout(timer)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [progress])
 
   const deckMasteredCount = useMemo(
     () =>
@@ -219,11 +266,15 @@ export default function App() {
             <div className="daily-goal-right">
               <button
                 type="button"
-                className="goal-edit-btn"
+                className={`goal-edit-btn ${ghConfig ? 'is-synced' : ''}`}
                 onClick={() => setSyncOpen(true)}
               >
                 <RefreshCw size={13} />
-                跨裝置同步
+                {!ghConfig
+                  ? 'GitHub 同步'
+                  : syncState === 'syncing'
+                    ? '同步中...'
+                    : '雲端已連線'}
               </button>
               <button
                 type="button"
@@ -621,7 +672,12 @@ export default function App() {
         </div>
       </footer>
 
-      {syncOpen && <SyncModal onClose={() => setSyncOpen(false)} />}
+      {syncOpen && (
+        <SyncModal
+          onClose={() => setSyncOpen(false)}
+          onConfigChange={(next) => setGhConfig(next)}
+        />
+      )}
     </div>
   )
 }

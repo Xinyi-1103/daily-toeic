@@ -1,32 +1,127 @@
 import { useState, useRef } from 'react'
-import { Copy, Check, Download, Upload, X, RefreshCw } from 'lucide-react'
 import {
-  encodeSyncCode,
-  exportSyncPayload,
-  importSyncInput,
-} from '../utils/syncStorage'
+  X,
+  RefreshCw,
+  Cloud,
+  CloudUpload,
+  CloudDownload,
+  Unlink,
+  Download,
+  Upload,
+  ExternalLink,
+} from 'lucide-react'
+import { exportSyncPayload, importSyncInput } from '../utils/syncStorage'
+import {
+  loadGithubSyncConfig,
+  saveGithubSyncConfig,
+  connectGithubToken,
+  pushToGithubGist,
+  pullFromGithubGist,
+} from '../utils/githubSync'
 
-export function SyncModal({ onClose }) {
-  const [copied, setCopied] = useState(false)
-  const [importText, setImportText] = useState('')
+function formatSyncedTime(iso) {
+  if (!iso) return '尚未同步'
+  try {
+    const d = new Date(iso)
+    return d.toLocaleString('zh-TW', {
+      month: 'numeric',
+      day: 'numeric',
+      hour: '2-digit',
+      minute: '2-digit',
+    })
+  } catch {
+    return iso
+  }
+}
+
+export function SyncModal({ onClose, onConfigChange }) {
+  const [config, setConfig] = useState(loadGithubSyncConfig)
+  const [tokenInput, setTokenInput] = useState('')
+  const [busy, setBusy] = useState(false)
   const [statusMsg, setStatusMsg] = useState(null)
   const [isError, setIsError] = useState(false)
   const fileInputRef = useRef(null)
 
-  const handleCopyCode = async () => {
+  const handleConnect = async (e) => {
+    e.preventDefault()
+    if (!tokenInput.trim()) return
+    setBusy(true)
+    setStatusMsg(null)
+    setIsError(false)
+
     try {
-      const code = encodeSyncCode()
-      await navigator.clipboard.writeText(code)
-      setCopied(true)
-      setIsError(false)
-      setStatusMsg('已複製同步碼！貼到手機打開本網站並匯入即可同步。')
-      window.setTimeout(() => setCopied(false), 2500)
-    } catch {
-      const code = encodeSyncCode()
-      setImportText(code)
-      setIsError(false)
-      setStatusMsg('瀏覽器不支援自動複製，已將同步碼顯示在下方框中，請手動全選複製。')
+      const { config: connected, foundExisting } =
+        await connectGithubToken(tokenInput)
+
+      if (foundExisting) {
+        const pulled = await pullFromGithubGist(connected)
+        setConfig(pulled.config)
+        onConfigChange?.(pulled.config)
+        setStatusMsg('已連線並找到雲端紀錄！正在載入最新進度...')
+        window.setTimeout(() => window.location.reload(), 700)
+      } else {
+        const pushed = await pushToGithubGist(connected)
+        setConfig(pushed)
+        onConfigChange?.(pushed)
+        setTokenInput('')
+        setStatusMsg(
+          `已連線（@${pushed.username}）並建立私人雲端備份！現在到另一台裝置輸入同一組代碼就會自動同步。`
+        )
+      }
+    } catch (err) {
+      setIsError(true)
+      setStatusMsg(err.message || '連線失敗，請確認 Token 是否正確。')
+    } finally {
+      setBusy(false)
     }
+  }
+
+  const handlePush = async () => {
+    setBusy(true)
+    setStatusMsg(null)
+    setIsError(false)
+    try {
+      const updated = await pushToGithubGist(config)
+      setConfig(updated)
+      onConfigChange?.(updated)
+      setStatusMsg('已將本機進度上傳至 GitHub 雲端！')
+    } catch (err) {
+      setIsError(true)
+      setStatusMsg(err.message || '上傳失敗。')
+    } finally {
+      setBusy(false)
+    }
+  }
+
+  const handlePull = async () => {
+    setBusy(true)
+    setStatusMsg(null)
+    setIsError(false)
+    try {
+      const result = await pullFromGithubGist(config)
+      if (!result.applied) {
+        setIsError(true)
+        setStatusMsg('雲端尚未有同步紀錄，請先在有進度的裝置按「上傳進度」。')
+      } else {
+        setConfig(result.config)
+        onConfigChange?.(result.config)
+        setStatusMsg('已從雲端拉取最新進度，正在重新載入...')
+        window.setTimeout(() => window.location.reload(), 700)
+      }
+    } catch (err) {
+      setIsError(true)
+      setStatusMsg(err.message || '下載失敗。')
+    } finally {
+      setBusy(false)
+    }
+  }
+
+  const handleDisconnect = () => {
+    saveGithubSyncConfig(null)
+    setConfig(null)
+    onConfigChange?.(null)
+    setIsError(false)
+    setStatusMsg('已解除此裝置的 GitHub 同步連線（本機進度不受影響）。')
   }
 
   const handleDownloadJson = () => {
@@ -36,27 +131,12 @@ export function SyncModal({ onClose }) {
     })
     const url = URL.createObjectURL(blob)
     const a = document.createElement('a')
-    const dateStr = new Date().toISOString().slice(0, 10)
     a.href = url
-    a.download = `daily-toeic-backup-${dateStr}.json`
+    a.download = `daily-toeic-backup-${new Date().toISOString().slice(0, 10)}.json`
     a.click()
     URL.revokeObjectURL(url)
     setIsError(false)
-    setStatusMsg('已下載進度備份檔 (.json)。')
-  }
-
-  const handleApplyImport = () => {
-    try {
-      importSyncInput(importText)
-      setIsError(false)
-      setStatusMsg('同步成功！正在重新載入最新進度...')
-      window.setTimeout(() => {
-        window.location.reload()
-      }, 600)
-    } catch (err) {
-      setIsError(true)
-      setStatusMsg(err.message || '匯入失敗，請確認同步碼完整無缺。')
-    }
+    setStatusMsg('已下載 JSON 備份檔。')
   }
 
   const handleFileUpload = (e) => {
@@ -67,10 +147,8 @@ export function SyncModal({ onClose }) {
       try {
         importSyncInput(String(reader.result || ''))
         setIsError(false)
-        setStatusMsg('備份檔匯入成功！正在重新載入最新進度...')
-        window.setTimeout(() => {
-          window.location.reload()
-        }, 600)
+        setStatusMsg('備份檔匯入成功！正在重新載入...')
+        window.setTimeout(() => window.location.reload(), 600)
       } catch (err) {
         setIsError(true)
         setStatusMsg(err.message || '備份檔格式不正確。')
@@ -84,14 +162,14 @@ export function SyncModal({ onClose }) {
       className="modal-backdrop"
       role="dialog"
       aria-modal="true"
-      aria-label="跨裝置同步與備份進度"
+      aria-label="GitHub 雲端同步設定"
       onClick={onClose}
     >
       <div className="modal-panel" onClick={(e) => e.stopPropagation()}>
         <div className="modal-header">
           <div className="modal-title-group">
-            <RefreshCw size={18} />
-            <h2>手機與電腦進度同步</h2>
+            <Cloud size={18} />
+            <h2>GitHub 雲端自動同步</h2>
           </div>
           <button
             type="button"
@@ -103,49 +181,115 @@ export function SyncModal({ onClose }) {
           </button>
         </div>
 
-        <p className="modal-desc">
-          包含所有單字／片語熟練度、待複習清單、Part 5 10 回作答進度與七日打卡紀錄。免登入帳號即可透過同步碼或備份檔在手機與電腦間轉移。
-        </p>
+        {!config ? (
+          <>
+            <p className="modal-desc">
+              在手機與電腦都貼上同一組 GitHub Token，系統會透過你帳號下的**私人 Gist**自動同步所有單字、片語、待複習與 Part 5 進度。
+            </p>
+
+            <div className="sync-guide">
+              <span>如何取得代碼（30 秒完成）：</span>
+              <ol>
+                <li>
+                  前往{' '}
+                  <a
+                    href="https://github.com/settings/tokens/new?description=Daily%20TOEIC%20Sync&scopes=gist"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="ghost-link"
+                  >
+                    GitHub 建立 Token 頁面 <ExternalLink size={12} />
+                  </a>
+                </li>
+                <li>
+                  確認只勾選 <strong>gist</strong> 權限，Expiration 選{' '}
+                  <strong>No expiration</strong>，點 Generate token。
+                </li>
+                <li>將產生的 `ghp_...` 代碼分別貼到電腦與手機的下方欄位即可！</li>
+              </ol>
+            </div>
+
+            <form className="sync-section" onSubmit={handleConnect}>
+              <label className="sync-section-label" htmlFor="gh-token-input">
+                貼上你的 GitHub Token
+              </label>
+              <input
+                id="gh-token-input"
+                type="password"
+                className="sync-token-input"
+                value={tokenInput}
+                onChange={(e) => setTokenInput(e.target.value)}
+                placeholder="ghp_xxxxxxxxxxxxxxxxxxxx"
+                autoComplete="off"
+              />
+              <button
+                type="submit"
+                className="primary-btn"
+                disabled={busy || !tokenInput.trim()}
+              >
+                <RefreshCw size={15} />
+                {busy ? '連線同步中...' : '連線並開始同步'}
+              </button>
+            </form>
+          </>
+        ) : (
+          <div className="sync-section">
+            <div className="sync-connected-box">
+              <div className="sync-connected-row">
+                <span className="sync-section-label">
+                  已連線帳號：@{config.username}
+                </span>
+                <span className="tag-badge is-mastered">自動同步開啟</span>
+              </div>
+              <span className="sync-meta-time">
+                上次同步：{formatSyncedTime(config.lastSyncedAt)}
+              </span>
+            </div>
+
+            <div className="sync-btn-row">
+              <button
+                type="button"
+                className="primary-btn"
+                disabled={busy}
+                onClick={handlePush}
+              >
+                <CloudUpload size={15} />
+                {busy ? '處理中...' : '立即上傳進度'}
+              </button>
+              <button
+                type="button"
+                className="secondary-review-btn"
+                disabled={busy}
+                onClick={handlePull}
+              >
+                <CloudDownload size={15} />
+                從雲端拉取
+              </button>
+              <button
+                type="button"
+                className="secondary-review-btn"
+                disabled={busy}
+                onClick={handleDisconnect}
+              >
+                <Unlink size={15} />
+                解除連線
+              </button>
+            </div>
+          </div>
+        )}
+
+        <div className="sync-divider" />
 
         <div className="sync-section">
-          <span className="sync-section-label">1. 從這台裝置匯出</span>
+          <span className="sync-section-label">本機檔案備份（選用）</span>
           <div className="sync-btn-row">
-            <button
-              type="button"
-              className="primary-btn"
-              onClick={handleCopyCode}
-            >
-              {copied ? <Check size={15} /> : <Copy size={15} />}
-              {copied ? '已複製同步碼' : '一鍵複製同步碼'}
-            </button>
             <button
               type="button"
               className="secondary-review-btn"
               onClick={handleDownloadJson}
             >
               <Download size={15} />
-              下載 JSON 備份檔
-            </button>
-          </div>
-        </div>
-
-        <div className="sync-section">
-          <span className="sync-section-label">2. 匯入到這台裝置</span>
-          <textarea
-            className="sync-textarea"
-            rows={4}
-            value={importText}
-            onChange={(e) => setImportText(e.target.value)}
-            placeholder="貼上從另一台裝置複製的 DTE1:... 同步碼，或貼上備份檔內容..."
-          />
-          <div className="sync-btn-row">
-            <button
-              type="button"
-              className="primary-btn"
-              onClick={handleApplyImport}
-            >
-              <Upload size={15} />
-              套用同步碼
+              下載 JSON 備份
             </button>
             <button
               type="button"
@@ -153,7 +297,7 @@ export function SyncModal({ onClose }) {
               onClick={() => fileInputRef.current?.click()}
             >
               <Upload size={15} />
-              選擇 JSON 檔匯入
+              匯入 JSON 備份
             </button>
             <input
               ref={fileInputRef}
