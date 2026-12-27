@@ -31,8 +31,8 @@ export const ALL_PHRASE_ITEMS = [...prepeduPhrases, ...extraPhrases]
 export const VOCAB_DECKS = [
   {
     id: 'shuashuaguo',
-    label: '刷刷鍋多益核心',
-    shortLabel: '刷刷鍋 1000',
+    label: '核心1000單字',
+    shortLabel: '核心 1000',
     unitNoun: '字',
     words: shuashuaguoWords,
     filterType: 'tier',
@@ -46,8 +46,8 @@ export const VOCAB_DECKS = [
   },
   {
     id: 'bsl-tsl',
-    label: 'BSL 商務補強',
-    shortLabel: 'BSL 補強 405',
+    label: '補充單字',
+    shortLabel: '補充 405',
     unitNoun: '字',
     words: bslSupplementWords,
     filterType: 'category',
