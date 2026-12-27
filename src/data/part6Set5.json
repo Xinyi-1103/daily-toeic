@@ -31,6 +31,12 @@
           "This collaboration lowered urban transport emissions by 24 metric tons in the fourth quarter alone.",
           "Customers may return damaged items to any retail branch for a full refund."
         ],
+        "optionTranslations": [
+          "所有駕駛員下個月都必須參加年度安全講習。",
+          "數家供應商婉拒續簽多年期的倉儲合約。",
+          "僅在第四季，這項合作就降低了 24 公噸的城市運輸排放量。",
+          "顧客可將受損商品退回任一零售門市以獲得全額退款。"
+        ],
         "answerIndex": 2,
         "explanation": "前句提到公司與營運電動貨車的貨運業者合作，後句則指出「將這支低排放車隊擴展至郊區路線是下季首要任務」，故空格需承接合作成果並銜接減碳主題，選 (C)「僅在第四季，這項合作就降低了 24 公噸的城市運輸排放量」最為連貫。"
       },
@@ -114,6 +120,12 @@
           "Your quarterly paper statement has already been mailed to your office address.",
           "Wire transfer fees are waived for premier account holders on Fridays.",
           "You may also apply for a commercial vehicle loan at any local branch."
+        ],
+        "optionTranslations": [
+          "一旦您的身分獲得確認，轉帳功能將會立即恢復。",
+          "您的季度紙本對帳單已寄送至您的辦公室地址。",
+          "尊榮帳戶持有人於週五可享電匯手續費減免。",
+          "您亦可於任一當地分行申請商用車輛貸款。"
         ],
         "answerIndex": 0,
         "explanation": "前句指示客戶完成身分驗證步驟以恢復完整存取權限，(A)「一旦您的身分獲得確認，轉帳功能將會立即恢復」直接說明完成驗證後的結果，前後銜接最自然。"
@@ -199,6 +211,12 @@
           "These assets will be featured on both our digital floor map and event mobile app.",
           "The catering menu for the closing banquet is still under review by the venue."
         ],
+        "optionTranslations": [
+          "免費接駁巴士將每二十分鐘自市中心主要飯店發車。",
+          "所有與會者在展館內期間皆須配戴訪客證。",
+          "這些資料將會顯示於我們的數位樓層平面圖與活動行動應用程式中。",
+          "閉幕晚宴的外燴菜單目前仍由場地方審核中。"
+        ],
         "answerIndex": 2,
         "explanation": "前句要求於期限前上傳公司簡介與高解析度標誌，(C)「這些資料將會顯示於我們的數位樓層平面圖與活動行動應用程式中」中的 These assets 正好回指前句的公司簡介與標誌，並與後句提及紙本名錄延誤形成邏輯銜接。"
       },
@@ -282,6 +300,12 @@
           "In addition, early renewals include two complimentary guest passes for our upcoming autumn sculpture exhibition.",
           "Photography with flash is strictly prohibited inside the permanent collection rooms.",
           "Parking validation is no longer available for visitors arriving after 6:00 P.M."
+        ],
+        "optionTranslations": [
+          "美術館咖啡廳將於五月第一週因廚房整修而暫停營業。",
+          "此外，提早續約還可獲得兩張即將登場的秋季雕塑特展免費貴賓券。",
+          "常設展廳內嚴禁使用閃光燈拍照。",
+          "晚間 6:00 後抵達的訪客將不再提供停車折抵優惠。"
         ],
         "answerIndex": 1,
         "explanation": "前句說明在 6 月 15 日前續約可持續享有的多項優惠，後句接著說明「出示數位會員卡即可享有這些權益（these privileges）」，(B)「此外，提早續約還可獲得兩張即將登場的秋季雕塑特展免費貴賓券」補充早鳥續約禮遇，與上下文緊密呼應。"

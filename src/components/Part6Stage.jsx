@@ -493,6 +493,33 @@ export function Part6Stage({
               </span>
               <p className="part5-explanation">{currentQuestion.explanation}</p>
 
+              {currentQuestion.category === 'sentence' &&
+                currentQuestion.optionTranslations?.length === 4 && (
+                  <div
+                    className="sentence-trans-box"
+                    aria-label="四個選項句子翻譯"
+                  >
+                    <span className="part5-pick-label">各選項中文翻譯</span>
+                    <div className="sentence-trans-list">
+                      {currentQuestion.optionTranslations.map((zh, idx) => (
+                        <div
+                          key={idx}
+                          className={`sentence-trans-row ${
+                            idx === currentQuestion.answerIndex
+                              ? 'is-answer'
+                              : ''
+                          }`}
+                        >
+                          <span className="part5-letter">
+                            ({OPTION_LETTERS[idx]})
+                          </span>
+                          <span className="sentence-trans-text">{zh}</span>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
               {currentQuestion.category === 'pos' &&
                 currentQuestion.optionBreakdown?.length === 4 && (
                   <div className="pos-breakdown-grid">

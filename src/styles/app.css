@@ -2356,6 +2356,47 @@
   border-top: var(--rule-hair) solid var(--color-rule);
 }
 
+.sentence-trans-box {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sentence-trans-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--rule-hair);
+  background-color: var(--color-rule);
+  border: var(--rule-hair) solid var(--color-rule);
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+}
+
+.sentence-trans-row {
+  background-color: var(--color-paper-3);
+  padding: 8px 12px;
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: var(--color-ink-2);
+}
+
+.sentence-trans-row.is-answer {
+  background-color: var(--color-ok-soft);
+  color: var(--color-ok);
+}
+
+.sentence-trans-row.is-answer .part5-letter {
+  color: var(--color-ok);
+}
+
+.sentence-trans-text {
+  flex: 1;
+  min-width: 0;
+}
+
 .day-cat-chip {
   display: inline-flex;
   align-items: center;

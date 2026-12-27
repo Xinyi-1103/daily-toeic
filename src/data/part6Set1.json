@@ -37,6 +37,12 @@
           "Please submit your quarterly expense reports before the end of October.",
           "Unfortunately, the keynote speaker had to cancel his appearance this year."
         ],
+        "optionTranslations": [
+          "此外，所有與會者皆可享有免費停車與晨間茶點。",
+          "該會議中心近期因其現代化的建築設計而備受讚譽。",
+          "請於十月底前提交您的季度費用報告。",
+          "遺憾的是，主題演講嘉賓今年不得不取消出席。"
+        ],
         "answerIndex": 0,
         "explanation": "前句說明新飯店場地提供更大討論室與升級視聽設備，後句緊接接駁車資訊；(A)「此外，所有與會者皆可享有免費停車與晨間茶點」自然補充飯店配套福利，前後銜接最流暢。"
       },
@@ -135,6 +141,12 @@
           "Temporary visitor passes will no longer be issued by the reception team.",
           "Waiting times are expected to be minimal, as the registration process takes less than five minutes.",
           "Several parking spaces near the loading dock have been reserved for executives."
+        ],
+        "optionTranslations": [
+          "三樓的自助餐廳整個週末都將維持開放。",
+          "接待團隊將不再核發臨時訪客通行證。",
+          "由於登記流程不到五分鐘，預計等候時間相當短暫。",
+          "裝卸區附近的幾個停車位已保留給高階主管使用。"
         ],
         "answerIndex": 2,
         "explanation": "本段說明員工須前往大廳安全服務台領取新智慧門禁卡並攜帶舊證；(C)「由於登記流程不到五分鐘，預計等候時間相當短暫」緊扣領卡作業說明，與上下文主題一致。"
@@ -255,6 +267,12 @@
           "Our retail stores will be closed next Monday for a national holiday.",
           "All warranty claims must be submitted in person at an authorized service center."
         ],
+        "optionTranslations": [
+          "我們已將追蹤編號寄送至您的電子郵件信箱，方便您隨時掌握配送進度。",
+          "請預留最多六週的時間，讓我們的會計團隊處理您的退款。",
+          "由於適逢國定假日，我們的零售門市將於下週一公休。",
+          "所有保固申請皆須親自前往授權服務中心辦理。"
+        ],
         "answerIndex": 0,
         "explanation": "前段末句說明替換品已寄出並預計週四送達，(A)「我們已將追蹤編號寄給您，方便您追蹤運送進度」承接配送通知，最符合客服信函脈絡。"
       },
@@ -353,6 +371,12 @@
           "Booth spaces for food vendors are sold separately at the entrance.",
           "Exhibitors must remove all display materials by noon on the final day.",
           "Those who register before March 31 will save $80 off the standard ticket price."
+        ],
+        "optionTranslations": [
+          "去年的會議因嚴寒的冬季氣候而延期舉行。",
+          "餐飲攤商的攤位空間將於入口處另行販售。",
+          "參展商必須於展期最後一天中午前撤除所有展示物品。",
+          "凡於 3 月 31 日前完成報名者，皆可享有標準票價現省 80 美元的優惠。"
         ],
         "answerIndex": 3,
         "explanation": "前句提到「早鳥報名現已開放」，後句接續「四人以上團體另有優惠」，(D)「3 月 31 日前報名者可享標準票價省 80 美元」具體說明早鳥優惠內容，承上啟下最為自然。"

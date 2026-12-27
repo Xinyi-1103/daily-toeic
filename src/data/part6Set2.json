@@ -37,6 +37,12 @@
           "Several desktop computers were recently upgraded with larger monitors.",
           "New hires must complete their safety training prior to receiving an access badge."
         ],
+        "optionTranslations": [
+          "四樓的自助餐廳也將延長午餐供餐時段。",
+          "在此時段內參加每日團隊進度確認會議為全體人員的強制規定。",
+          "幾台桌上型電腦近期已升級配備更大的螢幕。",
+          "新進人員在領取門禁識別證前，必須先完成安全訓練。"
+        ],
         "answerIndex": 1,
         "explanation": "前句說明員工於上午 10 點至下午 3 點的核心工時必須保持可聯繫狀態，(B) 中的 this window 即指代該核心時段，且後句以 However 轉折說明請假申請彈性時間的例外情況，語意連貫最自然。"
       },
@@ -141,6 +147,12 @@
           "Breakfast vouchers can be redeemed at the lobby cafe until noon.",
           "Should you arrive earlier than scheduled, our concierge will gladly store your luggage at no charge.",
           "Conference rooms on the second floor accommodate up to eighty guests."
+        ],
+        "optionTranslations": [
+          "我們的頂樓游泳池目前因年度維修而暫時關閉。",
+          "早餐券可於中午前在大廳咖啡廳兌換使用。",
+          "若您比預定時間提早抵達，我們的禮賓部人員將很樂意免費為您寄放行李。",
+          "二樓的會議室最多可容納八十位賓客。"
         ],
         "answerIndex": 2,
         "explanation": "前句說明入住時間為下午三點，(C) 承接「若比預定時間早到，禮賓部人員可免費寄放行李」，接著說明辦理入住時需備妥的證件與信用卡，脈絡最合理。"
@@ -249,6 +261,12 @@
           "Attendees at the trade show received complimentary tote bags at the registration booth.",
           "Shareholders will vote on the proposed merger during Friday's annual meeting."
         ],
+        "optionTranslations": [
+          "其耐候鋁合金外殼亦能保護內部電路，免受灰塵與突發陣雨的影響。",
+          "該公司計畫於明年初將其區域倉庫遷至芝加哥。",
+          "貿易展的與會者在報到櫃檯領取了免費的托特包。",
+          "股東將於週五的年度會議上就擬議的合併案進行表決。"
+        ],
         "answerIndex": 0,
         "explanation": "第二段聚焦於 Solis X20 的充電效能與產品設計，(A) 補充說明該產品耐候鋁合金外殼的防塵防雨保護功能，並自然銜接下段副總裁提及「適合戶外長途行程」的引言。"
       },
@@ -353,6 +371,12 @@
           "You can monitor real-time delivery updates on the carrier's tracking portal using reference number NFE-7731.",
           "All factory employees are invited to attend Friday's safety awards luncheon.",
           "The newly hired regional manager previously worked in the hospitality sector."
+        ],
+        "optionTranslations": [
+          "我們的會計部門將針對年度會員費另行開立發票。",
+          "您可使用追蹤參考編號 NFE-7731，在承運商的追蹤入口網站上即時掌握配送進度更新。",
+          "所有工廠員工皆受邀參加週五的安全獎項午宴。",
+          "新聘任的區域經理先前曾於飯店餐旅業任職。"
         ],
         "answerIndex": 1,
         "explanation": "本信件主旨為出貨通知，前兩段說明貨物發運與隨附文件後，(B) 提供貨運追蹤編號與查詢方式，並順暢銜接後句收貨簽收注意事項，最符合商務出貨通知結構。"

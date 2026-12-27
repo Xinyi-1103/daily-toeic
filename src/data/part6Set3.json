@@ -38,6 +38,12 @@
           "Please submit your travel reimbursement receipts no later than Friday afternoon.",
           "The annual shareholder meeting was postponed until the audit report is finalized."
         ],
+        "optionTranslations": [
+          "幾位區域經理將於明年春天調派至新加坡分公司。",
+          "這波強勁成長反映出長期企業客戶的續約率有所提升。",
+          "請最遲於週五下午前提交您的差旅費報銷收據。",
+          "年度股東大會已延後至審計報告定案後再行召開。"
+        ],
         "answerIndex": 1,
         "explanation": "前句指出企業軟體訂閱營收超出最初預測 11%，後句以 Consequently 總結董事會因此核准增加研發經費，(B) 說明這波強勁成長反映出長期企業客戶續約率提升，承先啟後最為連貫。"
       },
@@ -115,6 +121,12 @@
           "The outdoor courtyard fountain was recently repaired by an external contractor.",
           "Please submit all maintenance reimbursement claims to the accounting office.",
           "As a result, only essential personnel should plan to visit the premises on Saturday."
+        ],
+        "optionTranslations": [
+          "自下週一起，自助餐廳的供餐時間將延長至晚上 8:00。",
+          "戶外中庭的噴水池近期已由外部承包商修復完成。",
+          "請將所有維修報銷申請提交至會計辦公室。",
+          "因此，週六僅必要人員應規劃前往本大樓。"
         ],
         "answerIndex": 3,
         "explanation": "前句說明受影響樓層的電梯將暫停服務，後句則提醒「必須於該時段進入大樓的租戶」須走樓梯並向警衛登記，(D)「因此，週六僅必要人員應規劃前往本大樓」最能銜接前後文脈。"
@@ -215,6 +227,12 @@
           "Full details regarding our retirement savings plan are enclosed in the attached handbook.",
           "Travel expenses for the regional conference should be approved by your supervisor."
         ],
+        "optionTranslations": [
+          "請注意，辦公室自助餐廳於週末因整修暫停營業。",
+          "我們的製造工廠近期榮獲一項國際品質大獎。",
+          "關於我們退休儲蓄計畫的完整細節均附於隨函的手冊中。",
+          "區域會議的差旅費用應先取得您的主管核准。"
+        ],
         "answerIndex": 2,
         "explanation": "本段主題為員工福利（醫療牙科保險、20 天帶薪年假以及福利投保入口網站），(C) 補充說明退休儲蓄計畫的完整細節附於手冊中，與前後文主題完全一致。"
       },
@@ -283,6 +301,12 @@
           "Customer service representatives are available by phone from Monday to Friday.",
           "Gift cards purchased during promotional events cannot be redeemed for cash.",
           "International shipping rates vary depending on package weight and destination."
+        ],
+        "optionTranslations": [
+          "接著，選擇您的退貨原因並指定您偏好退款或換貨。",
+          "客服專員於週一至週五提供電話諮詢服務。",
+          "促銷活動期間購買的禮品卡恕無法兌換現金。",
+          "國際運費會依據包裹重量與目的地而有所不同。"
         ],
         "answerIndex": 0,
         "explanation": "前句說明申請退貨的第一步（登入帳號並選取訂單），後句說明送出申請後系統會產生寄件標籤，(A) 接續說明「接著選擇退貨原因並指定退款或換貨」，使步驟流程完整連貫。"

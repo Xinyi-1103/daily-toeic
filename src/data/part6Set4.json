@@ -23,6 +23,12 @@
           "To complete the data migration safely, all primary servers must remain offline throughout this period.",
           "Replacement badges can be obtained from the security desk on weekdays."
         ],
+        "optionTranslations": [
+          "更新完成後，您可以在個人資料分頁下自訂通知設定。",
+          "上一季的資安稽核顯示，大多數員工都有使用高強度密碼。",
+          "為安全完成資料遷移，所有主要伺服器在此期間必須維持離線狀態。",
+          "補發的識別證可於平日向警衛櫃檯領取。"
+        ],
         "answerIndex": 2,
         "explanation": "前句說明週六晚間 10:00 至凌晨 4:00 將進行升級，後句緊接著提到「在此維護時段內（During this maintenance window）」服務將暫停，故選 (C)「為安全完成資料遷移，所有主要伺服器在此期間必須維持離線狀態」最能承接前後文意。"
       },
@@ -156,6 +162,12 @@
           "Last year's summit featured a panel discussion on renewable energy investments.",
           "Unfortunately, the exhibition hall has already reached full capacity for vendor booths."
         ],
+        "optionTranslations": [
+          "演說結束後，緊接著將進行 15 分鐘的現場觀眾問答時間。",
+          "所有與會者必須於開幕晚宴前至少兩週完成線上報名。",
+          "去年的高峰會特別舉辦了一場關於再生能源投資的專題座談。",
+          "很遺憾，展覽廳的廠商攤位目前已全部額滿。"
+        ],
         "answerIndex": 0,
         "explanation": "前句說明受邀者的 45 分鐘演說安排於 5 月 19 日上午全體大會開場，(A) 補充演說結束後隨即進行 15 分鐘問答時間，與演講流程緊密銜接；其餘選項分別談論與會者報名、去年議程與攤位額滿，皆與講者議程無關。"
       },
@@ -234,6 +246,12 @@
           "Many landlords are converting outdated layouts into collaborative spaces that appeal to hybrid teams.",
           "Construction materials have remained affordable due to lower fuel costs this year.",
           "Tenants are generally responsible for paying their own utility bills under standard leases."
+        ],
+        "optionTranslations": [
+          "多個市政府已調高住宅公寓的財產稅。",
+          "許多房東正將過時的格局改造成能吸引混合辦公團隊的協作空間。",
+          "受惠於今年燃料成本下降，建築材料的價格依然維持在可負擔的水準。",
+          "依據標準租約，租戶通常須自行負擔水電瓦斯費用。"
         ],
         "answerIndex": 1,
         "explanation": "前句提到開發商重新設計傳統辦公大樓，後句緊接著具體描述翻修後的樓層擺脫傳統隔間、增設模組化會議室與休憩區，(B)「許多房東正將過時格局改造成吸引混合辦公團隊的協作空間」完美銜接前後句。"
@@ -333,6 +351,12 @@
           "Every waiter is required to complete a food safety course before working in the kitchen.",
           "Customers who dine in on Tuesday evenings receive a complimentary dessert.",
           "Each dish is clearly labeled so guests can easily identify allergens and ingredients."
+        ],
+        "optionTranslations": [
+          "我們市中心的餐廳於週日及國定假日晚間 9:30 打烊。",
+          "每位服務生在進入廚房工作前，都必須完成食品安全課程。",
+          "週二晚間前來內用的顧客可獲贈一份免費甜點。",
+          "每道餐點皆清楚標示，讓賓客能輕鬆辨識過敏原與食材成分。"
         ],
         "answerIndex": 3,
         "explanation": "前句說明餐點可免費配合素食與無麩質等飲食需求，(D)「每道餐點皆清楚標示，讓賓客輕鬆辨識過敏原與食材」緊密承接飲食限制與過敏原標示的主題；其餘選項談論門市營業時間、服務生訓練或內用優惠，與段落核心不符。"
