@@ -1,0 +1,557 @@
+[
+  {
+    "id": "p5-s9-101",
+    "number": 101,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "All export shipments must be _______ documented on the commercial invoice before leaving the port warehouse.",
+    "options": ["accurate", "accurately", "accuracy", "accurateness"],
+    "answerIndex": 1,
+    "translation": "所有出口貨物在離開港口倉庫前，都必須準確地登載於商業發票上。",
+    "explanation": "空格位於助動詞 be 與過去分詞 documented 之間，用來修飾動詞 documented，因此需要副詞，故選 (B) accurately（準確地）。",
+    "phrases": [
+      {
+        "id": "phr-s9-commercial-invoice",
+        "phrase": "commercial invoice",
+        "meaning": "商業發票",
+        "example": "All export shipments must be accurately documented on the commercial invoice before leaving the port warehouse.",
+        "exampleZh": "所有出口貨物在離開港口倉庫前，都必須準確地登載於商業發票上。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s9-102",
+    "number": 102,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Due to rising import tariffs, several boutique retailers decided to _______ alternative suppliers in Southeast Asia.",
+    "options": ["reimburse", "occupy", "seek", "compliment"],
+    "answerIndex": 2,
+    "translation": "由於進口關稅上升，數家精品零售商決定在東南亞尋找替代供應商。",
+    "explanation": "seek 意為「尋找、尋求」，與受詞 alternative suppliers（替代供應商）搭配最符合句意。reimburse（補償、報銷）、occupy（佔據）、compliment（稱讚）皆不符語意。",
+    "vocabItems": [
+      { "word": "reimburse", "partOfSpeech": "v.", "meaning": "償還、報銷" },
+      { "word": "occupy", "partOfSpeech": "v.", "meaning": "佔領、佔用" },
+      { "word": "seek", "partOfSpeech": "v.", "meaning": "尋找、尋求" },
+      { "word": "compliment", "partOfSpeech": "v.", "meaning": "讚美、恭維" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s9-import-tariff",
+        "phrase": "import tariff",
+        "meaning": "進口關稅",
+        "example": "Due to rising import tariffs, several boutique retailers decided to seek alternative suppliers in Southeast Asia.",
+        "exampleZh": "由於進口關稅上升，數家精品零售商決定在東南亞尋找替代供應商。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s9-103",
+    "number": 103,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "_______ strict customs regulations in the destination country, perishable food items require phytosanitary certificates.",
+    "options": ["Even though", "Unless", "Whereas", "Under"],
+    "answerIndex": 3,
+    "translation": "根據目的國嚴格的海關規定，易腐敗食品必須具備植物檢疫證明書。",
+    "explanation": "空格後接名詞片語 strict customs regulations in the destination country，需填入介系詞。(A)(B)(C) 皆為從屬連接詞，後須接完整子句；(D) Under（根據、在……規定下）為介系詞，符合文法與句意。",
+    "phrases": [
+      {
+        "id": "phr-s9-customs-regulations",
+        "phrase": "customs regulations",
+        "meaning": "海關規定",
+        "example": "Under strict customs regulations in the destination country, perishable food items require phytosanitary certificates.",
+        "exampleZh": "根據目的國嚴格的海關規定，易腐敗食品必須具備植物檢疫證明書。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s9-104",
+    "number": 104,
+    "category": "pronoun",
+    "categoryLabel": "代名詞",
+    "sentence": "The regional sales director _______ inspected the flagship store's holiday window display prior to the grand opening.",
+    "options": ["herself", "her", "hers", "she"],
+    "answerIndex": 0,
+    "translation": "區域銷售總監在盛大開幕前，親自視察了旗艦店的節日櫥窗陳列。",
+    "explanation": "空格緊跟在主詞 The regional sales director 之後，用來強調「親自」，故選反身代名詞 (A) herself。",
+    "phrases": [
+      {
+        "id": "phr-s9-flagship-store",
+        "phrase": "flagship store",
+        "meaning": "旗艦店",
+        "example": "The regional sales director herself inspected the flagship store's holiday window display prior to the grand opening.",
+        "exampleZh": "區域銷售總監在盛大開幕前，親自視察了旗艦店的節日櫥窗陳列。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s9-105",
+    "number": 105,
+    "category": "tense",
+    "categoryLabel": "時態語態",
+    "sentence": "Over three hundred metric tons of raw coffee beans _______ at the Rotterdam terminal since early Monday morning.",
+    "options": ["have unloaded", "have been unloaded", "are unloading", "will unload"],
+    "answerIndex": 1,
+    "translation": "自週一清晨以來，鹿特丹貨運站已卸載超過三百公噸的生咖啡豆。",
+    "explanation": "時間副詞片語 since early Monday morning 表示從過去持續到現在的動作，應搭配現在完成式；且主詞 raw coffee beans（生咖啡豆）為「被卸載」，須用被動語態，故選 (B) have been unloaded。"
+  },
+  {
+    "id": "p5-s9-106",
+    "number": 106,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "The trade ministry announced a temporary _______ on imported luxury automobiles to protect domestic manufacturers.",
+    "options": ["restrict", "restrictive", "restriction", "restrictively"],
+    "answerIndex": 2,
+    "translation": "貿易部宣布對進口豪華汽車實施暫時性限制，以保護國內製造商。",
+    "explanation": "空格位於不定冠詞 a 及形容詞 temporary 之後、介系詞 on 之前，需要可數名詞單數作為 announced 的受詞，故選 (C) restriction（限制）。"
+  },
+  {
+    "id": "p5-s9-107",
+    "number": 107,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Customers who return unopened electronics within thirty days with a valid receipt are eligible for a full _______.",
+    "options": ["refund", "tariff", "freight", "surplus"],
+    "answerIndex": 0,
+    "translation": "凡於三十天內憑有效收據退回未開封電子產品的顧客，均有資格獲得全額退款。",
+    "explanation": "full refund 意為「全額退款」，符合退貨情境。tariff（關稅）、freight（運費／貨運）、surplus（剩餘、順差）皆不合句意。",
+    "vocabItems": [
+      { "word": "refund", "partOfSpeech": "n.", "meaning": "退款" },
+      { "word": "tariff", "partOfSpeech": "n.", "meaning": "關稅" },
+      { "word": "freight", "partOfSpeech": "n.", "meaning": "貨運、運費" },
+      { "word": "surplus", "partOfSpeech": "n.", "meaning": "剩餘、盈餘" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s9-full-refund",
+        "phrase": "full refund",
+        "meaning": "全額退款",
+        "example": "Customers who return unopened electronics within thirty days with a valid receipt are eligible for a full refund.",
+        "exampleZh": "凡於三十天內憑有效收據退回未開封電子產品的顧客，均有資格獲得全額退款。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s9-108",
+    "number": 108,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Maritime logistics providers are investing in _______ tracking software to minimize container delays at congested ports.",
+    "options": ["rely", "reliably", "reliability", "reliable"],
+    "answerIndex": 3,
+    "translation": "海運物流業者正投資可靠的追蹤軟體，以減少貨櫃在擁擠港口的延誤。",
+    "explanation": "空格修飾後方的名詞片語 tracking software，需要形容詞，因此選 (D) reliable（可靠的）。",
+    "phrases": [
+      {
+        "id": "phr-s9-congested-port",
+        "phrase": "congested port",
+        "meaning": "擁擠的港口",
+        "example": "Maritime logistics providers are investing in reliable tracking software to minimize container delays at congested ports.",
+        "exampleZh": "海運物流業者正投資可靠的追蹤軟體，以減少貨櫃在擁擠港口的延誤。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s9-109",
+    "number": 109,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "_______ air freight is substantially costlier than ocean shipping, it remains essential for urgent seasonal merchandise.",
+    "options": ["Despite", "Although", "Because of", "During"],
+    "answerIndex": 1,
+    "translation": "儘管空運比海運昂貴許多，但對於急需的季節性商品來說仍然不可或缺。",
+    "explanation": "空格後接完整子句 air freight is substantially costlier than ocean shipping，且前後句意呈轉折關係，須選從屬連接詞 (B) Although（雖然、儘管）。Despite、Because of、During 皆為介系詞，後只能接名詞片語。",
+    "phrases": [
+      {
+        "id": "phr-s9-ocean-shipping",
+        "phrase": "ocean shipping",
+        "meaning": "海運、海洋運輸",
+        "example": "Although air freight is substantially costlier than ocean shipping, it remains essential for urgent seasonal merchandise.",
+        "exampleZh": "儘管空運比海運昂貴許多，但對於急需的季節性商品來說仍然不可或缺。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s9-110",
+    "number": 110,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Because the ceramic tableware was packed in _______ crates, every piece arrived at the department store completely intact.",
+    "options": ["fragile", "obsolete", "sturdy", "scarce"],
+    "answerIndex": 2,
+    "translation": "由於這批陶瓷餐具裝在堅固的板條箱裡，每一件抵達百貨公司時都完好無損。",
+    "explanation": "由後方「every piece arrived ... completely intact（每一件都完好無損）」可知箱子相當「堅固」，故選 (C) sturdy。fragile（易碎的）、obsolete（過時的）、scarce（稀缺的）皆不符邏輯。",
+    "vocabItems": [
+      { "word": "fragile", "partOfSpeech": "adj.", "meaning": "易碎的、脆弱的" },
+      { "word": "obsolete", "partOfSpeech": "adj.", "meaning": "過時的、淘汰的" },
+      { "word": "sturdy", "partOfSpeech": "adj.", "meaning": "堅固的、結實的" },
+      { "word": "scarce", "partOfSpeech": "adj.", "meaning": "缺乏的、稀少的" }
+    ]
+  },
+  {
+    "id": "p5-s9-111",
+    "number": 111,
+    "category": "tense",
+    "categoryLabel": "時態語態",
+    "sentence": "By the time the cargo vessel docked in Yokohama, the customs broker _______ all mandatory declaration forms.",
+    "options": ["submits", "will submit", "is submitting", "had submitted"],
+    "answerIndex": 3,
+    "translation": "在貨輪停靠橫濱港之前，報關行便已提交所有強制性的申報表格。",
+    "explanation": "By the time 引導過去式子句（docked），表示「在過去某時間點之前已經完成某動作」，主要子句應使用過去完成式，故選 (D) had submitted。",
+    "phrases": [
+      {
+        "id": "phr-s9-customs-broker",
+        "phrase": "customs broker",
+        "meaning": "報關行、報關代理人",
+        "example": "By the time the cargo vessel docked in Yokohama, the customs broker had submitted all mandatory declaration forms.",
+        "exampleZh": "在貨輪停靠橫濱港之前，報關行便已提交所有強制性的申報表格。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s9-112",
+    "number": 112,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "The wholesale _______ offered an additional five percent discount on bulk orders placed before the end of the quarter.",
+    "options": ["distributor", "distribute", "distribution", "distributed"],
+    "answerIndex": 0,
+    "translation": "該批發經銷商針對季末前下達的大量訂單，提供了額外百分之五的折扣。",
+    "explanation": "空格前有定冠詞 The 與形容詞 wholesale，後方接過去式動詞 offered，需要表示「人或機構」的主詞名詞，故選 (A) distributor（經銷商、配銷商）。",
+    "phrases": [
+      {
+        "id": "phr-s9-bulk-order",
+        "phrase": "bulk order",
+        "meaning": "大量訂單、大批採購",
+        "example": "The wholesale distributor offered an additional five percent discount on bulk orders placed before the end of the quarter.",
+        "exampleZh": "該批發經銷商針對季末前下達的大量訂單，提供了額外百分之五的折扣。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s9-113",
+    "number": 113,
+    "category": "pronoun",
+    "categoryLabel": "代名詞",
+    "sentence": "While two of the container ships were cleared immediately, _______ remained anchored offshore awaiting inspection.",
+    "options": ["another", "the others", "each other", "other"],
+    "answerIndex": 1,
+    "translation": "雖然其中兩艘貨櫃輪立即獲准通關，但其餘的船隻仍停泊在外海等候檢查。",
+    "explanation": "句意指特定一群貨櫃輪中的兩艘已通關，「剩餘全部的船隻」需用複數定指代名詞 (B) the others。another 指單數另一個；each other 為相互代名詞「彼此」；other 不可單獨作主詞代名詞。"
+  },
+  {
+    "id": "p5-s9-114",
+    "number": 114,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "To boost autumn retail foot traffic, the chain plans to _______ its loyalty rewards program across all urban branches.",
+    "options": ["prohibit", "postpone", "confiscate", "revamp"],
+    "answerIndex": 3,
+    "translation": "為了提升秋季零售門市來客數，該連鎖品牌計畫全面翻新所有都會分店的會員回饋方案。",
+    "explanation": "revamp 意為「翻新、徹底改造」，符合「為了提升來客數而改造會員方案」的語意。prohibit（禁止）、postpone（延後）、confiscate（沒收）皆不合句意。",
+    "vocabItems": [
+      { "word": "prohibit", "partOfSpeech": "v.", "meaning": "禁止" },
+      { "word": "postpone", "partOfSpeech": "v.", "meaning": "延後、延期" },
+      { "word": "confiscate", "partOfSpeech": "v.", "meaning": "沒收、充公" },
+      { "word": "revamp", "partOfSpeech": "v.", "meaning": "翻新、重整" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s9-foot-traffic",
+        "phrase": "foot traffic",
+        "meaning": "人流量、來客數",
+        "example": "To boost autumn retail foot traffic, the chain plans to revamp its loyalty rewards program across all urban branches.",
+        "exampleZh": "為了提升秋季零售門市來客數，該連鎖品牌計畫全面翻新所有都會分店的會員回饋方案。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s9-115",
+    "number": 115,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "_______ the updated shipping manifest, forty pallets of frozen seafood were transferred to refrigerated trucks.",
+    "options": ["In accordance with", "As soon as", "Now that", "Provided that"],
+    "answerIndex": 0,
+    "translation": "根據更新後的裝貨清單，四十個棧板的冷凍海鮮已轉運至冷藏貨車。",
+    "explanation": "空格後接名詞片語 the updated shipping manifest，需選介系詞片語。(A) In accordance with（依照、根據）後接名詞；其餘選項皆為連接詞，後須接完整子句。",
+    "phrases": [
+      {
+        "id": "phr-s9-shipping-manifest",
+        "phrase": "shipping manifest",
+        "meaning": "裝貨清單、載貨艙單",
+        "example": "In accordance with the updated shipping manifest, forty pallets of frozen seafood were transferred to refrigerated trucks.",
+        "exampleZh": "根據更新後的裝貨清單，四十個棧板的冷凍海鮮已轉運至冷藏貨車。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s9-116",
+    "number": 116,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Retailers reported _______ demand for eco-friendly packaging materials during the annual trade exposition.",
+    "options": ["grow", "growing", "growth", "growingly"],
+    "answerIndex": 1,
+    "translation": "零售商在年度貿易博覽會期間回報，環保包裝材料的需求持續成長。",
+    "explanation": "空格位於及物動詞 reported 之後、名詞 demand 之前，用來修飾 demand（成長中的需求），應選現在分詞轉化而成的形容詞 (B) growing（日益成長的）。"
+  },
+  {
+    "id": "p5-s9-117",
+    "number": 117,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Overseas buyers must inspect incoming textile shipments _______ upon delivery and report any water damage within 48 hours.",
+    "options": ["reluctantly", "vaguely", "promptly", "barely"],
+    "answerIndex": 2,
+    "translation": "海外買家必須在交貨後立即檢查進貨的紡織品，並在 48 小時內通報任何水漬損壞。",
+    "explanation": "promptly 意為「迅速地、立即地」，與後方的 upon delivery（一經交貨）及 48 hours 相呼應。reluctantly（勉強地）、vaguely（模糊地）、barely（幾乎不）皆不合句意。",
+    "vocabItems": [
+      { "word": "reluctantly", "partOfSpeech": "adv.", "meaning": "不情願地、勉強地" },
+      { "word": "vaguely", "partOfSpeech": "adv.", "meaning": "含糊地、模糊地" },
+      { "word": "promptly", "partOfSpeech": "adv.", "meaning": "迅速地、立即地" },
+      { "word": "barely", "partOfSpeech": "adv.", "meaning": "幾乎不、僅僅" }
+    ]
+  },
+  {
+    "id": "p5-s9-118",
+    "number": 118,
+    "category": "tense",
+    "categoryLabel": "時態語態",
+    "sentence": "Starting next month, all cross-border e-commerce parcels _______ to an automated X-ray screening process.",
+    "options": ["will be subjected", "have subjected", "subjecting", "were subjecting"],
+    "answerIndex": 0,
+    "translation": "從下個月開始，所有跨境電商包裹都將接受自動化 X 光安檢程序。",
+    "explanation": "時間片語 Starting next month 表示未來時間，且主詞 parcels（包裹）與動詞 subject（使接受、使遭受）為被動關係（be subjected to），故選未來被動式 (A) will be subjected。"
+  },
+  {
+    "id": "p5-s9-119",
+    "number": 119,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Sales of winter outerwear rose _______ after the flagship department store launched its early-bird promotional campaign.",
+    "options": ["sharp", "sharpen", "sharpness", "sharply"],
+    "answerIndex": 3,
+    "translation": "旗艦百貨公司推出早鳥促銷活動後，冬季外套的銷售額急劇上升。",
+    "explanation": "空格修飾前面的不及物動詞 rose（上升），需要副詞，故選 (D) sharply（急劇地、顯著地）。",
+    "phrases": [
+      {
+        "id": "phr-s9-promotional-campaign",
+        "phrase": "promotional campaign",
+        "meaning": "促銷活動、推廣活動",
+        "example": "Sales of winter outerwear rose sharply after the flagship department store launched its early-bird promotional campaign.",
+        "exampleZh": "旗艦百貨公司推出早鳥促銷活動後，冬季外套的銷售額急劇上升。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s9-120",
+    "number": 120,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "A sudden port strike created a severe _______ in the supply chain, delaying deliveries to European supermarkets.",
+    "options": ["allowance", "bottleneck", "warranty", "incentive"],
+    "answerIndex": 1,
+    "translation": "突如其來的港口罷工在供應鏈中造成嚴重瓶頸，延誤了對歐洲超市的供貨。",
+    "explanation": "bottleneck 意為「瓶頸、阻塞點」，常與 supply chain 搭配使用，表示物流或生產受阻。allowance（津貼／免稅額）、warranty（保固）、incentive（誘因）皆不合句意。",
+    "vocabItems": [
+      { "word": "allowance", "partOfSpeech": "n.", "meaning": "津貼；免稅額度" },
+      { "word": "bottleneck", "partOfSpeech": "n.", "meaning": "瓶頸、阻塞" },
+      { "word": "warranty", "partOfSpeech": "n.", "meaning": "保固、保證書" },
+      { "word": "incentive", "partOfSpeech": "n.", "meaning": "誘因、獎勵" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s9-supply-chain",
+        "phrase": "supply chain",
+        "meaning": "供應鏈",
+        "example": "A sudden port strike created a severe bottleneck in the supply chain, delaying deliveries to European supermarkets.",
+        "exampleZh": "突如其來的港口罷工在供應鏈中造成嚴重瓶頸，延誤了對歐洲超市的供貨。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s9-121",
+    "number": 121,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "Duty-free allowances apply only to goods purchased for personal use _______ commercial resale.",
+    "options": ["despite", "even if", "rather than", "in order that"],
+    "answerIndex": 2,
+    "translation": "免稅額度僅適用於購買供個人使用的商品，而非用於商業轉售。",
+    "explanation": "空格連接前後兩個對等的名詞片語 personal use 與 commercial resale，表示「而非、而不是」，故選 (C) rather than。",
+    "phrases": [
+      {
+        "id": "phr-s9-duty-free",
+        "phrase": "duty-free allowance",
+        "meaning": "免稅額度",
+        "example": "Duty-free allowances apply only to goods purchased for personal use rather than commercial resale.",
+        "exampleZh": "免稅額度僅適用於購買供個人使用的商品，而非用於商業轉售。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s9-122",
+    "number": 122,
+    "category": "pronoun",
+    "categoryLabel": "代名詞",
+    "sentence": "Any importer _______ cargo lacks a valid certificate of origin will face extended clearance procedures at the border.",
+    "options": ["who", "whom", "which", "whose"],
+    "answerIndex": 3,
+    "translation": "任何進口商若其貨物缺少有效的產地證明書，在邊境都將面臨更長的清關程序。",
+    "explanation": "空格引導形容詞子句修飾先行詞 Any importer，且後方接名詞 cargo（該進口商的貨物），須用所有格關係代名詞 (D) whose。",
+    "phrases": [
+      {
+        "id": "phr-s9-certificate-of-origin",
+        "phrase": "certificate of origin",
+        "meaning": "原產地證明書",
+        "example": "Any importer whose cargo lacks a valid certificate of origin will face extended clearance procedures at the border.",
+        "exampleZh": "任何進口商若其貨物缺少有效的產地證明書，在邊境都將面臨更長的清關程序。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s9-123",
+    "number": 123,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "The trade delegation negotiated _______ tariff reductions on agricultural machinery to expand market access.",
+    "options": ["substantial", "negligent", "hesitant", "trivial"],
+    "answerIndex": 0,
+    "translation": "貿易代表團針對農業機械談成了大幅度的關稅減免，以擴大市場準入。",
+    "explanation": "substantial 意為「大幅的、實質性的」，與 tariff reductions（關稅減免）搭配最為自然。negligent（疏忽的）、hesitant（猶豫的）、trivial（微不足道的）皆不合語意。",
+    "vocabItems": [
+      { "word": "substantial", "partOfSpeech": "adj.", "meaning": "大幅的、可觀的" },
+      { "word": "negligent", "partOfSpeech": "adj.", "meaning": "疏忽的、大意的" },
+      { "word": "hesitant", "partOfSpeech": "adj.", "meaning": "猶豫的、遲疑的" },
+      { "word": "trivial", "partOfSpeech": "adj.", "meaning": "瑣碎的、微不足道的" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s9-market-access",
+        "phrase": "market access",
+        "meaning": "市場準入、進入市場的機會",
+        "example": "The trade delegation negotiated substantial tariff reductions on agricultural machinery to expand market access.",
+        "exampleZh": "貿易代表團針對農業機械談成了大幅度的關稅減免，以擴大市場準入。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s9-124",
+    "number": 124,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Clear product labeling ensures full _______ with international safety standards in every target market.",
+    "options": ["comply", "compliant", "compliance", "complied"],
+    "answerIndex": 2,
+    "translation": "清楚的產品標示可確保在每個目標市場完全符合國際安全標準。",
+    "explanation": "空格位於形容詞 full 之後、介系詞 with 之前，作為及物動詞 ensures 的受詞，需要名詞，故選 (C) compliance（遵守、符合；常構成 compliance with）。"
+  },
+  {
+    "id": "p5-s9-125",
+    "number": 125,
+    "category": "tense",
+    "categoryLabel": "時態語態",
+    "sentence": "Last Friday, the customs authority _______ three undeclared shipments of counterfeit designer handbags at the terminal.",
+    "options": ["seizes", "seized", "has been seized", "will seize"],
+    "answerIndex": 1,
+    "translation": "上週五，海關當局在貨運站查扣了三批未申報的仿冒名牌手提包。",
+    "explanation": "句首明確指出過去時間點 Last Friday（上週五），且主詞 the customs authority（海關當局）主動執行「查扣」動作，故應使用過去簡單式主動語態 (B) seized。"
+  },
+  {
+    "id": "p5-s9-126",
+    "number": 126,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Freight carriers frequently _______ peak-season surcharges on oversized containers between October and December.",
+    "options": ["comply", "reside", "hesitate", "impose"],
+    "answerIndex": 3,
+    "translation": "貨運業者常於十月至十二月期間，對超大尺寸貨櫃加收旺季附加費。",
+    "explanation": "impose 意為「課徵、強加」，常與稅款、罰款或附加費（surcharges）搭配（impose ... on ...）。comply（遵守）、reside（居住）、hesitate（猶豫）皆為不及物動詞且語意不合。",
+    "vocabItems": [
+      { "word": "comply", "partOfSpeech": "v.", "meaning": "遵守、依從" },
+      { "word": "reside", "partOfSpeech": "v.", "meaning": "居住、駐留" },
+      { "word": "hesitate", "partOfSpeech": "v.", "meaning": "猶豫、躊躇" },
+      { "word": "impose", "partOfSpeech": "v.", "meaning": "課徵、加收；強制實行" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s9-peak-season-surcharge",
+        "phrase": "peak-season surcharge",
+        "meaning": "旺季附加費",
+        "example": "Freight carriers frequently impose peak-season surcharges on oversized containers between October and December.",
+        "exampleZh": "貨運業者常於十月至十二月期間，對超大尺寸貨櫃加收旺季附加費。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s9-127",
+    "number": 127,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Offering flexible return policies has proven _______ in converting first-time online shoppers into repeat buyers.",
+    "options": ["beneficial", "benefit", "beneficially", "beneficiary"],
+    "answerIndex": 0,
+    "translation": "事實證明，提供彈性的退貨政策有助於將首次網購者轉化為回頭客。",
+    "explanation": "連綴動詞 proven（被證明為……）後方需接形容詞作為主詞補語，故選 (A) beneficial（有益的、有幫助的）。"
+  },
+  {
+    "id": "p5-s9-128",
+    "number": 128,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "_______ all export permits are approved by the trade office, the freight forwarder will book space on Friday's vessel.",
+    "options": ["Regardless of", "Once", "In spite of", "Due to"],
+    "answerIndex": 1,
+    "translation": "一旦所有出口許可證獲得貿易局核准，貨運承攬商就會預訂週五船班的艙位。",
+    "explanation": "空格後接完整子句 all export permits are approved by the trade office，須用連接詞。(B) Once（一旦）為從屬連接詞，符合句意與文法；Regardless of、In spite of、Due to 皆為介系詞片語，不可直接引導子句。",
+    "phrases": [
+      {
+        "id": "phr-s9-freight-forwarder",
+        "phrase": "freight forwarder",
+        "meaning": "貨運承攬商、貨運代理",
+        "example": "Once all export permits are approved by the trade office, the freight forwarder will book space on Friday's vessel.",
+        "exampleZh": "一旦所有出口許可證獲得貿易局核准，貨運承攬商就會預訂週五船班的艙位。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s9-129",
+    "number": 129,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Quarterly _______ audits help retail chains identify fast-moving merchandise and eliminate excess warehouse stock.",
+    "options": ["itinerary", "legislation", "inventory", "testimonial"],
+    "answerIndex": 2,
+    "translation": "每季進行的庫存盤點有助於零售連鎖店找出熱銷商品，並消除過多的倉庫存貨。",
+    "explanation": "inventory 意為「庫存、存貨」，inventory audit 即「庫存盤點／稽核」，與後文 warehouse stock（倉庫存貨）相呼應。itinerary（行程表）、legislation（法規）、testimonial（推薦信／見證）皆不合句意。",
+    "vocabItems": [
+      { "word": "itinerary", "partOfSpeech": "n.", "meaning": "行程表、旅行路線" },
+      { "word": "legislation", "partOfSpeech": "n.", "meaning": "法規、立法" },
+      { "word": "inventory", "partOfSpeech": "n.", "meaning": "庫存、存貨清單" },
+      { "word": "testimonial", "partOfSpeech": "n.", "meaning": "推薦信、見證書" }
+    ]
+  },
+  {
+    "id": "p5-s9-130",
+    "number": 130,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "The new automated sorting system will significantly _______ parcel dispatch times at our coastal fulfillment center.",
+    "options": ["short", "shortly", "shortness", "shorten"],
+    "answerIndex": 3,
+    "translation": "新的自動化分揀系統將大幅縮短我們沿海物流中心的包裹出貨時間。",
+    "explanation": "空格位於助動詞 will 與副詞 significantly 之後，且後方接名詞受詞 parcel dispatch times，需要及物動詞原形，故選 (D) shorten（縮短）。",
+    "phrases": [
+      {
+        "id": "phr-s9-fulfillment-center",
+        "phrase": "fulfillment center",
+        "meaning": "物流出貨中心、履約中心",
+        "example": "The new automated sorting system will significantly shorten parcel dispatch times at our coastal fulfillment center.",
+        "exampleZh": "新的自動化分揀系統將大幅縮短我們沿海物流中心的包裹出貨時間。"
+      }
+    ]
+  }
+]

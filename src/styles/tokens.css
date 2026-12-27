@@ -1,0 +1,57 @@
+/* Hallmark v2.0.0 · theme: Console (graphite) + Garden typography · scope: app */
+/* critique: Console 3-step graphite hairline panels paired with Garden Vollkorn 600 + Hanken Grotesk + Newsreader */
+
+:root {
+  /* Console (graphite) core tokens */
+  --color-paper: oklch(17% 0.008 250);
+  --color-paper-2: oklch(21% 0.009 250);
+  --color-paper-3: oklch(13.5% 0.007 250);
+  --color-paper-hover: oklch(24.5% 0.01 250);
+
+  --color-ink: oklch(95% 0.005 250);
+  --color-ink-2: oklch(83% 0.008 250);
+  --color-muted: oklch(71% 0.01 250);
+
+  --color-rule: oklch(31% 0.01 250);
+  --color-rule-2: oklch(42% 0.012 250);
+
+  /* Dual signals: amber = person/action, cool = instrument/system */
+  --color-accent: oklch(82% 0.15 80);
+  --color-accent-hover: oklch(86% 0.14 80);
+  --color-accent-ink: oklch(18% 0.04 75);
+  --color-accent-soft: oklch(29% 0.05 80);
+  --color-focus: oklch(82% 0.15 80);
+
+  --color-cool: oklch(77% 0.12 245);
+  --color-cool-soft: oklch(29% 0.05 245);
+
+  /* Status (diffs / ok / bad) */
+  --color-ok: oklch(76% 0.15 150);
+  --color-ok-soft: oklch(24.5% 0.03 150);
+  --color-bad: oklch(70% 0.17 25);
+  --color-bad-soft: oklch(24.5% 0.035 25);
+
+  --color-selection: color-mix(in oklab, var(--color-accent) 25%, transparent);
+
+  /* Typography (Garden prose/display + Console mono numbers) */
+  --font-display: 'Vollkorn', 'Noto Serif TC', ui-serif, Georgia, serif;
+  --font-body: 'Hanken Grotesk', 'Noto Sans TC', ui-sans-serif, system-ui, sans-serif;
+  --font-outlier: 'Atkinson Hyperlegible Mono', 'Noto Sans TC', ui-monospace, monospace;
+  --tracking-display: -0.012em;
+  --display-weight: 600;
+
+  /* Console geometry: hairline panels, crisp controls, zero shadows */
+  --radius-card: 10px;
+  --radius-pill: 6px;
+  --radius-chip: 4px;
+  --rule-hair: 1px;
+  --shadow-card: none;
+
+  /* Layout */
+  --container-max: 960px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-short: 140ms;
+  --dur-med: 220ms;
+}

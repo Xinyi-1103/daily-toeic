@@ -1,0 +1,548 @@
+[
+  {
+    "id": "p5-s10-101",
+    "number": 101,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "The board of directors must review all executive compensation packages _______ to maintain shareholder trust.",
+    "options": ["transparent", "transparently", "transparency", "transparentness"],
+    "answerIndex": 1,
+    "translation": "董事會必須透明地審查所有高階主管薪酬方案，以維持股東的信任。",
+    "explanation": "空格修飾前面的動詞片語 review all executive compensation packages（審查高階主管薪酬方案），需要副詞來說明審查的方式，因此選 (B) transparently（透明地）。",
+    "phrases": [
+      {
+        "id": "phr-s10-board-of-directors",
+        "phrase": "board of directors",
+        "meaning": "董事會",
+        "example": "The board of directors must review all executive compensation packages transparently to maintain shareholder trust.",
+        "exampleZh": "董事會必須透明地審查所有高階主管薪酬方案，以維持股東的信任。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s10-102",
+    "number": 102,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "GreenPeak Energy has pledged to _______ its carbon emissions from manufacturing facilities by 40 percent over the next five years.",
+    "options": ["cultivate", "entertain", "curtail", "overlook"],
+    "answerIndex": 2,
+    "translation": "綠峰能源承諾在未來五年內將其製造廠房的碳排放量削減百分之四十。",
+    "explanation": "curtail 意為「削減、縮減」，與 carbon emissions（碳排放量）搭配最符合企業減碳承諾語境。cultivate（培養／耕作）、entertain（娛樂／款待）、overlook（忽略／俯瞰）皆不合句意。",
+    "vocabItems": [
+      { "word": "cultivate", "partOfSpeech": "v.", "meaning": "培養；耕作" },
+      { "word": "entertain", "partOfSpeech": "v.", "meaning": "娛樂；款待" },
+      { "word": "curtail", "partOfSpeech": "v.", "meaning": "削減、縮減" },
+      { "word": "overlook", "partOfSpeech": "v.", "meaning": "忽略；俯瞰" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s10-carbon-emissions",
+        "phrase": "carbon emissions",
+        "meaning": "碳排放量",
+        "example": "GreenPeak Energy has pledged to curtail its carbon emissions from manufacturing facilities by 40 percent over the next five years.",
+        "exampleZh": "綠峰能源承諾在未來五年內將其製造廠房的碳排放量削減百分之四十。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s10-103",
+    "number": 103,
+    "category": "tense",
+    "categoryLabel": "時態語態",
+    "sentence": "By the time the accreditation team arrives next Monday, the clinic _______ all updated patient privacy protocols.",
+    "options": ["will have implemented", "is implementing", "was implemented", "implement"],
+    "answerIndex": 0,
+    "translation": "在下週一評鑑小組抵達之前，該診所將已經全面實施更新後的病患隱私規範。",
+    "explanation": "句首 By the time + 現在簡單式表未來時間點（next Monday），主要子句需搭配未來完成式表達「在未來某時間點之前已完成」，且主詞 the clinic 主動實施規範，故選 (A) will have implemented。",
+    "phrases": [
+      {
+        "id": "phr-s10-privacy-protocol",
+        "phrase": "privacy protocol",
+        "meaning": "隱私規範、隱私作業準則",
+        "example": "By the time the accreditation team arrives next Monday, the clinic will have implemented all updated patient privacy protocols.",
+        "exampleZh": "在下週一評鑑小組抵達之前，該診所將已經全面實施更新後的病患隱私規範。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s10-104",
+    "number": 104,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "The public broadcaster issued an official _______ after an inaccurate financial figure appeared during Tuesday's evening news segment.",
+    "options": ["retract", "retractable", "retracting", "retraction"],
+    "answerIndex": 3,
+    "translation": "在週二晚間新聞時段出現不準確的財務數據後，該公共廣播機構發布了正式的更正撤回聲明。",
+    "explanation": "空格位於不定冠詞 an 與形容詞 official 之後，需要單數可數名詞作動詞 issued 的受詞，因此選 (D) retraction（撤回聲明、更正啟事）。"
+  },
+  {
+    "id": "p5-s10-105",
+    "number": 105,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "_______ strict hospital sanitation guidelines, all visitors entering the intensive care unit must wear protective gowns.",
+    "options": ["In order that", "In accordance with", "As long as", "Even if"],
+    "answerIndex": 1,
+    "translation": "依據嚴格的醫院衛生準則，所有進入加護病房的訪客都必須穿著防護衣。",
+    "explanation": "空格後接名詞片語 strict hospital sanitation guidelines，而非完整子句，因此需選介系詞片語 (B) In accordance with（依據、依照）。其餘選項皆為連接詞，後須接子句。",
+    "phrases": [
+      {
+        "id": "phr-s10-in-accordance-with",
+        "phrase": "in accordance with",
+        "meaning": "依據、依照（後接名詞）",
+        "example": "In accordance with strict hospital sanitation guidelines, all visitors entering the intensive care unit must wear protective gowns.",
+        "exampleZh": "依據嚴格的醫院衛生準則，所有進入加護病房的訪客都必須穿著防護衣。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s10-106",
+    "number": 106,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Internal auditors must remain completely _______ when evaluating potential conflicts of interest among senior executives.",
+    "options": ["impartial", "fragile", "obsolete", "excessive"],
+    "answerIndex": 0,
+    "translation": "內部稽核人員在評估高階主管之間潛在的利益衝突時，必須保持完全公正。",
+    "explanation": "impartial 意為「公正的、不偏不倚的」，符合稽核人員評估利益衝突的專業要求。fragile（脆弱的）、obsolete（過時的）、excessive（過度的）皆不符語意。",
+    "vocabItems": [
+      { "word": "impartial", "partOfSpeech": "adj.", "meaning": "公正的、客觀的" },
+      { "word": "fragile", "partOfSpeech": "adj.", "meaning": "脆弱的、易碎的" },
+      { "word": "obsolete", "partOfSpeech": "adj.", "meaning": "過時的、汰換的" },
+      { "word": "excessive", "partOfSpeech": "adj.", "meaning": "過度的、過多的" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s10-conflict-of-interest",
+        "phrase": "conflict of interest",
+        "meaning": "利益衝突",
+        "example": "Internal auditors must remain completely impartial when evaluating potential conflicts of interest among senior executives.",
+        "exampleZh": "內部稽核人員在評估高階主管之間潛在的利益衝突時，必須保持完全公正。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s10-107",
+    "number": 107,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Cityview Medical Center upgraded its scheduling software to make outpatient appointment booking more _______ for elderly patients.",
+    "options": ["access", "accesses", "accessible", "accessibility"],
+    "answerIndex": 2,
+    "translation": "市景醫療中心升級了排程軟體，使門診預約對年長病患而言更加容易使用。",
+    "explanation": "受詞補語結構 make + 受詞 (outpatient appointment booking) + more + 形容詞，說明事物特性，因此選形容詞 (C) accessible（易於使用的、可取得的）。"
+  },
+  {
+    "id": "p5-s10-108",
+    "number": 108,
+    "category": "pronoun",
+    "categoryLabel": "代名詞",
+    "sentence": "The investigative journalist verified every source _______ before submitting the documentary script to the legal review team.",
+    "options": ["she", "her", "hers", "herself"],
+    "answerIndex": 3,
+    "translation": "該名調查記者在將紀錄片腳本提交給法務審查團隊之前，親自核實了每一個消息來源。",
+    "explanation": "空格置於受詞 every source 之後，用來強調主詞 The investigative journalist「親自」執行動作，應使用反身代名詞 (D) herself。"
+  },
+  {
+    "id": "p5-s10-109",
+    "number": 109,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "To minimize landfill waste, the hotel chain switched from single-use plastic toiletries to _______ refillable dispensers.",
+    "options": ["impulsive", "durable", "ambiguous", "hesitant"],
+    "answerIndex": 1,
+    "translation": "為減少掩埋場垃圾量，該連鎖飯店將一次性塑膠盥洗用品全面更換為耐用的可補充式給皂機。",
+    "explanation": "durable 意為「耐用的、持久的」，與可重複補充使用的永續替代方案（refillable dispensers）搭配最自然。impulsive（衝動的）、ambiguous（模稜兩可的）、hesitant（猶豫的）皆不符語意。",
+    "vocabItems": [
+      { "word": "impulsive", "partOfSpeech": "adj.", "meaning": "衝動的" },
+      { "word": "durable", "partOfSpeech": "adj.", "meaning": "耐用的、持久的" },
+      { "word": "ambiguous", "partOfSpeech": "adj.", "meaning": "模稜兩可的、不明確的" },
+      { "word": "hesitant", "partOfSpeech": "adj.", "meaning": "猶豫的、遲疑的" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s10-single-use",
+        "phrase": "single-use",
+        "meaning": "一次性的、拋棄式的",
+        "example": "To minimize landfill waste, the hotel chain switched from single-use plastic toiletries to durable refillable dispensers.",
+        "exampleZh": "為減少掩埋場垃圾量，該連鎖飯店將一次性塑膠盥洗用品全面更換為耐用的可補充式給皂機。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s10-110",
+    "number": 110,
+    "category": "tense",
+    "categoryLabel": "時態語態",
+    "sentence": "Since last quarter, all regional health clinics _______ to submit monthly medication inventory reports through the centralized portal.",
+    "options": ["required", "will require", "have been required", "are requiring"],
+    "answerIndex": 2,
+    "translation": "自上一季以來，所有區域衛生診所都被要求透過集中入口網站提交每月藥品庫存報告。",
+    "explanation": "句首 Since last quarter 提示應使用現在完成式；此外，主詞 all regional health clinics 與動詞 require（要求）之間為被動關係（「被要求提交」），因此選現在完成被動式 (C) have been required。"
+  },
+  {
+    "id": "p5-s10-111",
+    "number": 111,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Strong corporate _______ requires clear separation between the roles of the board chair and the chief executive officer.",
+    "options": ["governance", "govern", "governing", "governable"],
+    "answerIndex": 0,
+    "translation": "健全的公司治理要求董事長與執行長兩項職務之間維持明確區隔。",
+    "explanation": "空格位於形容詞 corporate 之後、動詞 requires 之前，需使用名詞作為主詞核心，且為不可數抽象名詞概念，故選 (A) governance（治理；corporate governance 為固定搭配詞「公司治理」）。",
+    "phrases": [
+      {
+        "id": "phr-s10-corporate-governance",
+        "phrase": "corporate governance",
+        "meaning": "公司治理",
+        "example": "Strong corporate governance requires clear separation between the roles of the board chair and the chief executive officer.",
+        "exampleZh": "健全的公司治理要求董事長與執行長兩項職務之間維持明確區隔。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s10-112",
+    "number": 112,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "The streaming platform experienced a sharp surge in paid _______ following the release of its award-winning medical drama.",
+    "options": ["resignations", "penalties", "vacancies", "subscriptions"],
+    "answerIndex": 3,
+    "translation": "在推出獲獎醫療劇集之後，該串流平台的付費訂閱數出現大幅成長。",
+    "explanation": "subscriptions 意為「訂閱（數）」，最符合串流媒體平台（streaming platform）的商業指標語境。resignations（辭職）、penalties（罰款）、vacancies（職缺）皆不合句意。",
+    "vocabItems": [
+      { "word": "resignations", "partOfSpeech": "n.", "meaning": "辭職、辭呈" },
+      { "word": "penalties", "partOfSpeech": "n.", "meaning": "罰則、罰款" },
+      { "word": "vacancies", "partOfSpeech": "n.", "meaning": "職缺、空缺" },
+      { "word": "subscriptions", "partOfSpeech": "n.", "meaning": "訂閱、訂購" }
+    ]
+  },
+  {
+    "id": "p5-s10-113",
+    "number": 113,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "_______ the solar microgrid installation is initially costly, it will lower the hospital's utility expenses over the next decade.",
+    "options": ["Despite", "Because of", "Although", "During"],
+    "answerIndex": 2,
+    "translation": "儘管太陽能微電網的安裝初期成本高昂，但它將在未來十年降低醫院的水電支出。",
+    "explanation": "空格後接完整子句 the solar microgrid installation is initially costly，且前後句意呈現「雖然成本高，但長期省錢」的讓步轉折關係，故選從屬連接詞 (C) Although。Despite、Because of、During 皆為介系詞，後不可接子句。",
+    "phrases": [
+      {
+        "id": "phr-s10-utility-expenses",
+        "phrase": "utility expenses",
+        "meaning": "水電瓦斯等公用事業費用",
+        "example": "Although the solar microgrid installation is initially costly, it will lower the hospital's utility expenses over the next decade.",
+        "exampleZh": "儘管太陽能微電網的安裝初期成本高昂，但它將在未來十年降低醫院的水電支出。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s10-114",
+    "number": 114,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "All clinical staff members must complete an annual _______ training course on electronic health record security.",
+    "options": ["mandatory", "mandate", "mandates", "mandatorily"],
+    "answerIndex": 0,
+    "translation": "所有臨床工作人員每年都必須完成電子健康紀錄資安的必修培訓課程。",
+    "explanation": "空格位於冠詞 an 與名詞片語 training course 之間，修飾名詞需使用形容詞，因此選 (A) mandatory（強制的、必選的）。"
+  },
+  {
+    "id": "p5-s10-115",
+    "number": 115,
+    "category": "pronoun",
+    "categoryLabel": "代名詞",
+    "sentence": "Shareholders _______ intend to vote by proxy at the annual general meeting must submit their ballots before Friday afternoon.",
+    "options": ["whom", "who", "whose", "which"],
+    "answerIndex": 1,
+    "translation": "打算在年度股東大會上委託投票的股東，必須在週五下午前提交選票。",
+    "explanation": "空格引導關係子句修飾先行詞 Shareholders（人），且在子句中擔任主詞（intend to vote...），因此選主格關係代名詞 (B) who。",
+    "phrases": [
+      {
+        "id": "phr-s10-annual-general-meeting",
+        "phrase": "annual general meeting",
+        "meaning": "年度股東大會（常縮寫為 AGM）",
+        "example": "Shareholders who intend to vote by proxy at the annual general meeting must submit their ballots before Friday afternoon.",
+        "exampleZh": "打算在年度股東大會上委託投票的股東，必須在週五下午前提交選票。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s10-116",
+    "number": 116,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Under the updated whistleblower policy, employees can report ethical violations _______ without fear of workplace retaliation.",
+    "options": ["carelessly", "recklessly", "temporarily", "confidentially"],
+    "answerIndex": 3,
+    "translation": "依據更新後的吹哨者保護政策，員工可以保密通報違反道德行為，而不必擔心在職場遭到報復。",
+    "explanation": "confidentially 意為「機密地、保密地」，符合吹哨者通報機制的核心保障。carelessly（粗心地）、recklessly（魯莽地）、temporarily（暫時地）皆不合句意。",
+    "vocabItems": [
+      { "word": "carelessly", "partOfSpeech": "adv.", "meaning": "粗心地、大意地" },
+      { "word": "recklessly", "partOfSpeech": "adv.", "meaning": "魯莽地、不計後果地" },
+      { "word": "temporarily", "partOfSpeech": "adv.", "meaning": "暫時地、臨時地" },
+      { "word": "confidentially", "partOfSpeech": "adv.", "meaning": "保密地、機密地" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s10-whistleblower-policy",
+        "phrase": "whistleblower policy",
+        "meaning": "吹哨者保護政策、內部檢舉制度",
+        "example": "Under the updated whistleblower policy, employees can report ethical violations confidentially without fear of workplace retaliation.",
+        "exampleZh": "依據更新後的吹哨者保護政策，員工可以保密通報違反道德行為，而不必擔心在職場遭到報復。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s10-117",
+    "number": 117,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "Newspaper editors must verify every statistical claim _______ publishing an investigative article in the weekend edition.",
+    "options": ["prior to", "aside from", "instead of", "regardless of"],
+    "answerIndex": 0,
+    "translation": "報社編輯在週末版刊登調查報導之前，必須先核實每一項統計數據宣稱。",
+    "explanation": "空格後接動名詞片語 publishing an investigative article，句意強調「在刊登之前」必須先行查證，故選介系詞片語 (A) prior to（在……之前）。aside from（除了……之外）、instead of（代替）、regardless of（不管）皆不符時間先後邏輯。",
+    "phrases": [
+      {
+        "id": "phr-s10-prior-to",
+        "phrase": "prior to",
+        "meaning": "在……之前（後接名詞或動名詞）",
+        "example": "Newspaper editors must verify every statistical claim prior to publishing an investigative article in the weekend edition.",
+        "exampleZh": "報社編輯在週末版刊登調查報導之前，必須先核實每一項統計數據宣稱。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s10-118",
+    "number": 118,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "The environmental consultancy prepared a _______ assessment of how the proposed packaging redesign would affect recycling rates.",
+    "options": ["comprehend", "comprehension", "comprehensive", "comprehensively"],
+    "answerIndex": 2,
+    "translation": "這家環境顧問公司就擬議中的包裝重新設計將如何影響回收率，編製了一份全面性的評估報告。",
+    "explanation": "空格位於不定冠詞 a 與名詞 assessment（評估）之間，需填入形容詞修飾名詞，因此選 (C) comprehensive（全面的、詳盡的）。"
+  },
+  {
+    "id": "p5-s10-119",
+    "number": 119,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Hospital administrators decided to _______ additional nursing staff to the emergency department during the winter flu season.",
+    "options": ["criticize", "allocate", "postpone", "dissolve"],
+    "answerIndex": 1,
+    "translation": "醫院管理階層決定在冬季流感期間，向急診室調派更多護理人員。",
+    "explanation": "allocate 意為「分配、撥給（資源、人力等）」，常見搭配為 allocate ... to ...，符合調度護理人力的醫療行政情境。criticize（批評）、postpone（延後）、dissolve（解散／溶解）皆不合句意。",
+    "vocabItems": [
+      { "word": "criticize", "partOfSpeech": "v.", "meaning": "批評、指責" },
+      { "word": "allocate", "partOfSpeech": "v.", "meaning": "分配、調撥" },
+      { "word": "postpone", "partOfSpeech": "v.", "meaning": "延後、推遲" },
+      { "word": "dissolve", "partOfSpeech": "v.", "meaning": "解散；溶解" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s10-allocate-to",
+        "phrase": "allocate ... to ...",
+        "meaning": "將（資源／人力／經費）分配給……",
+        "example": "Hospital administrators decided to allocate additional nursing staff to the emergency department during the winter flu season.",
+        "exampleZh": "醫院管理階層決定在冬季流感期間，向急診室調派更多護理人員。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s10-120",
+    "number": 120,
+    "category": "tense",
+    "categoryLabel": "時態語態",
+    "sentence": "Last year's sustainability report _______ by an independent accounting firm before being released to institutional investors.",
+    "options": ["certifies", "will certify", "has certified", "was certified"],
+    "answerIndex": 3,
+    "translation": "去年的永續發展報告在向機構投資人發布之前，已由一家獨立會計師事務所進行認證。",
+    "explanation": "主詞 Last year's sustainability report 有過去時間標記 Last year's，且「報告」是被會計師事務所認證（by an independent accounting firm），需用過去簡單被動語態，故選 (D) was certified。",
+    "phrases": [
+      {
+        "id": "phr-s10-sustainability-report",
+        "phrase": "sustainability report",
+        "meaning": "永續發展報告（ESG 報告）",
+        "example": "Last year's sustainability report was certified by an independent accounting firm before being released to institutional investors.",
+        "exampleZh": "去年的永續發展報告在向機構投資人發布之前，已由一家獨立會計師事務所進行認證。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s10-121",
+    "number": 121,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Failure to disclose material financial risks can expose corporate officers to severe _______ liability.",
+    "options": ["regulatory", "regulate", "regulation", "regularly"],
+    "answerIndex": 0,
+    "translation": "未能揭露重大財務風險，可能會使公司高階主管面臨嚴重的監管法律責任。",
+    "explanation": "空格位於形容詞 severe 與名詞 liability（責任）之間，需要形容詞修飾 liability，因此選 (A) regulatory（監管的、法規的）。"
+  },
+  {
+    "id": "p5-s10-122",
+    "number": 122,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "Patients may request a copy of their diagnostic imaging records either online _______ in person at the medical records desk.",
+    "options": ["nor", "and", "or", "but"],
+    "answerIndex": 2,
+    "translation": "病患可以透過線上或親自前往病歷櫃檯申請診斷影像紀錄的副本。",
+    "explanation": "固定對等連接詞組 either A or B 表示「不是 A 就是 B；兩者擇一」，句中已有 either online，故空格應選 (C) or。",
+    "phrases": [
+      {
+        "id": "phr-s10-in-person",
+        "phrase": "in person",
+        "meaning": "親自、當面",
+        "example": "Patients may request a copy of their diagnostic imaging records either online or in person at the medical records desk.",
+        "exampleZh": "病患可以透過線上或親自前往病歷櫃檯申請診斷影像紀錄的副本。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s10-123",
+    "number": 123,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "The media conglomerate decided to _______ its print magazine division with its digital publishing unit to streamline editorial operations.",
+    "options": ["prohibit", "consolidate", "interrupt", "evacuate"],
+    "answerIndex": 1,
+    "translation": "這家媒體集團決定將平面雜誌部門與數位出版單位整併，以精簡編輯營運作業。",
+    "explanation": "consolidate 意為「整合、合併」，常與 with 連用表示「將……與……整併」，符合媒體集團精簡組織架構的語意。prohibit（禁止）、interrupt（中斷）、evacuate（撤離）皆不合句意。",
+    "vocabItems": [
+      { "word": "prohibit", "partOfSpeech": "v.", "meaning": "禁止、阻止" },
+      { "word": "consolidate", "partOfSpeech": "v.", "meaning": "整併、整合；鞏固" },
+      { "word": "interrupt", "partOfSpeech": "v.", "meaning": "打斷、中斷" },
+      { "word": "evacuate", "partOfSpeech": "v.", "meaning": "撤離、疏散" }
+    ]
+  },
+  {
+    "id": "p5-s10-124",
+    "number": 124,
+    "category": "pronoun",
+    "categoryLabel": "代名詞",
+    "sentence": "Of the two waste-reduction proposals presented at the committee meeting, _______ offered a realistic timeline for full implementation.",
+    "options": ["neither", "none", "both", "any"],
+    "answerIndex": 0,
+    "translation": "在委員會會議上提出的兩項減廢提案中，沒有任何一項提供切實可行的全面實施時程表。",
+    "explanation": "前文明確限定為兩項提案（Of the two waste-reduction proposals），且後方搭配單數概念上下文並表達「兩者皆非」的否定語意（若用 both 則與動詞單複數或常規單數指代差異須留意，此處 neither + 單數/過去式表示兩者皆未提供），而 none 用於三者以上，any 亦多用於三者以上疑問／否定，故選 (A) neither。",
+    "phrases": [
+      {
+        "id": "phr-s10-full-implementation",
+        "phrase": "full implementation",
+        "meaning": "全面實施、完整落實",
+        "example": "Of the two waste-reduction proposals presented at the committee meeting, neither offered a realistic timeline for full implementation.",
+        "exampleZh": "在委員會會議上提出的兩項減廢提案中，沒有任何一項提供切實可行的全面實施時程表。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s10-125",
+    "number": 125,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Because patient discharge instructions were written _______, follow-up phone inquiries to the nursing station declined sharply.",
+    "options": ["clear", "clarity", "clarify", "clearly"],
+    "answerIndex": 3,
+    "translation": "由於病患出院衛教指示寫得清楚明確，打往護理站的後續詢問電話大幅減少。",
+    "explanation": "空格修飾前面的被動動詞 written，說明撰寫的方式，因此需使用副詞 (D) clearly（清楚地）。"
+  },
+  {
+    "id": "p5-s10-126",
+    "number": 126,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Before renewing contracts with overseas textile suppliers, the compliance team checks whether factories _______ to fair labor standards.",
+    "options": ["devote", "entrust", "adhere", "inflict"],
+    "answerIndex": 2,
+    "translation": "在與海外紡織供應商續約之前，法遵團隊會檢查工廠是否遵守公平勞動標準。",
+    "explanation": "adhere to 為固定搭配動詞片語，意為「遵守、恪守（規定、標準）」。devote（奉獻，常配 oneself to）、entrust（委託）、inflict（施加痛苦／損害）皆不合語意。",
+    "vocabItems": [
+      { "word": "devote", "partOfSpeech": "v.", "meaning": "致力於、奉獻" },
+      { "word": "entrust", "partOfSpeech": "v.", "meaning": "委託、託付" },
+      { "word": "adhere", "partOfSpeech": "v.", "meaning": "遵守、恪守（常接 to）" },
+      { "word": "inflict", "partOfSpeech": "v.", "meaning": "施加、造成（傷害等）" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s10-adhere-to",
+        "phrase": "adhere to",
+        "meaning": "遵守、恪守（法規或標準）",
+        "example": "Before renewing contracts with overseas textile suppliers, the compliance team checks whether factories adhere to fair labor standards.",
+        "exampleZh": "在與海外紡織供應商續約之前，法遵團隊會檢查工廠是否遵守公平勞動標準。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s10-127",
+    "number": 127,
+    "category": "tense",
+    "categoryLabel": "時態語態",
+    "sentence": "The broadcast network _______ a live town hall on healthcare reform at 8:00 p.m. this Thursday.",
+    "options": ["aired", "will air", "was airing", "had aired"],
+    "answerIndex": 1,
+    "translation": "該廣播電視網將於本週四晚間八點現場直播一場關於醫療改革的市民論壇。",
+    "explanation": "句尾時間副詞片語 this Thursday（本週四晚間八點）表示尚未發生的未來行程，因此選未來簡單式 (B) will air（將播出）。"
+  },
+  {
+    "id": "p5-s10-128",
+    "number": 128,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Under the new ESG framework, suppliers must provide _______ documentation of their water recycling practices.",
+    "options": ["verifiable", "verify", "verification", "verifiably"],
+    "answerIndex": 0,
+    "translation": "在新的 ESG 架構下，供應商必須提供可核實的廢水回收作業書面證明文件。",
+    "explanation": "空格位於名詞 documentation（文件）之前，用來修飾名詞，因此需選形容詞 (A) verifiable（可驗證的、可核實的）。"
+  },
+  {
+    "id": "p5-s10-129",
+    "number": 129,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "The ethics committee postponed its final ruling _______ additional testimony from former board members could be reviewed.",
+    "options": ["in case of", "except for", "on behalf of", "so that"],
+    "answerIndex": 3,
+    "translation": "倫理委員會延後了最終裁決，以便審查前任董事會成員的補充證詞。",
+    "explanation": "空格後接完整子句 additional testimony ... could be reviewed，且表達延後裁決的「目的」（為了、以便），故選目的連接詞 (D) so that。其餘選項皆為介系詞片語，後接名詞。",
+    "phrases": [
+      {
+        "id": "phr-s10-ethics-committee",
+        "phrase": "ethics committee",
+        "meaning": "倫理委員會",
+        "example": "The ethics committee postponed its final ruling so that additional testimony from former board members could be reviewed.",
+        "exampleZh": "倫理委員會延後了最終裁決，以便審查前任董事會成員的補充證詞。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s10-130",
+    "number": 130,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Regional hospitals are collaborating to _______ diagnostic lab equipment purchases and reduce overall procurement costs.",
+    "options": ["disrupt", "pool", "forfeit", "exaggerate"],
+    "answerIndex": 1,
+    "translation": "各區域醫院正進行合作，以共同集中採購診斷實驗室設備並降低整體採購成本。",
+    "explanation": "pool 作動詞時意為「集中、匯集（資源、資金、採購需求等）」，pool ... purchases 表示聯合集中採購，以壓低採購成本。disrupt（擾亂）、forfeit（喪失／放棄）、exaggerate（誇大）皆不合句意。",
+    "vocabItems": [
+      { "word": "disrupt", "partOfSpeech": "v.", "meaning": "中斷、擾亂" },
+      { "word": "pool", "partOfSpeech": "v.", "meaning": "集中、匯集（資源或資金）" },
+      { "word": "forfeit", "partOfSpeech": "v.", "meaning": "喪失、被沒收" },
+      { "word": "exaggerate", "partOfSpeech": "v.", "meaning": "誇大、言過其實" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s10-procurement-costs",
+        "phrase": "procurement costs",
+        "meaning": "採購成本",
+        "example": "Regional hospitals are collaborating to pool diagnostic lab equipment purchases and reduce overall procurement costs.",
+        "exampleZh": "各區域醫院正進行合作，以共同集中採購診斷實驗室設備並降低整體採購成本。"
+      }
+    ]
+  }
+]

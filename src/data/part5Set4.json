@@ -1,0 +1,593 @@
+[
+  {
+    "id": "p5-s4-101",
+    "number": 101,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "The hospitality team greeted keynote speakers _______ upon their arrival at the convention center.",
+    "options": ["warm", "warmly", "warmth", "warmer"],
+    "answerIndex": 1,
+    "translation": "接待團隊在主題演講嘉賓抵達會議中心時，熱情地迎接他們。",
+    "explanation": "空格修飾前面的及物動詞片語 greeted keynote speakers（迎接主題演講嘉賓），因此需要副詞，選 (B) warmly（熱情地）。",
+    "phrases": [
+      {
+        "id": "phr-s4-keynote-speaker",
+        "phrase": "keynote speaker",
+        "meaning": "主題演講嘉賓、主講人",
+        "example": "The hospitality team greeted keynote speakers warmly upon their arrival at the convention center.",
+        "exampleZh": "接待團隊在主題演講嘉賓抵達會議中心時，熱情地迎接他們。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s4-102",
+    "number": 102,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "To boost brand awareness among younger consumers, the agency plans to _______ its digital campaign across major social platforms.",
+    "options": ["interrupt", "postpone", "expand", "hesitate"],
+    "answerIndex": 2,
+    "translation": "為了提升年輕消費者的品牌知名度，該行銷公司計畫在各大社群平台上擴大其數位廣告活動。",
+    "explanation": "expand 意為「擴大、擴展」，符合將數位行銷活動推展到各大平台的語意。interrupt（打斷）、postpone（延期）、hesitate（猶豫）皆不合句意。",
+    "vocabItems": [
+      { "word": "interrupt", "partOfSpeech": "v.", "meaning": "中斷、打岔" },
+      { "word": "postpone", "partOfSpeech": "v.", "meaning": "延後、推遲" },
+      { "word": "expand", "partOfSpeech": "v.", "meaning": "擴大、擴展" },
+      { "word": "hesitate", "partOfSpeech": "v.", "meaning": "猶豫、遲疑" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s4-brand-awareness",
+        "phrase": "brand awareness",
+        "meaning": "品牌知名度",
+        "example": "To boost brand awareness among younger consumers, the agency plans to expand its digital campaign across major social platforms.",
+        "exampleZh": "為了提升年輕消費者的品牌知名度，該行銷公司計畫在各大社群平台上擴大其數位廣告活動。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s4-103",
+    "number": 103,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "_______ heavy rainfall earlier in the afternoon, the outdoor product showcase drew more than 600 visitors.",
+    "options": ["Although", "Even if", "Because", "Despite"],
+    "answerIndex": 3,
+    "translation": "儘管下午早些時候下起大雨，這場戶外產品展示會仍吸引了超過六百名訪客。",
+    "explanation": "空格後接名詞片語 heavy rainfall earlier in the afternoon，而非完整子句，且前後語意呈讓步轉折，故選介系詞 (D) Despite（儘管）。",
+    "phrases": [
+      {
+        "id": "phr-s4-product-showcase",
+        "phrase": "product showcase",
+        "meaning": "產品展示會",
+        "example": "Despite heavy rainfall earlier in the afternoon, the outdoor product showcase drew more than 600 visitors.",
+        "exampleZh": "儘管下午早些時候下起大雨，這場戶外產品展示會仍吸引了超過六百名訪客。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s4-104",
+    "number": 104,
+    "category": "tense",
+    "categoryLabel": "時態語態",
+    "sentence": "Our customer support representatives _______ all pending refund inquiries by the end of this week.",
+    "options": ["will resolve", "resolved", "were resolving", "have been resolved"],
+    "answerIndex": 0,
+    "translation": "我們的客服代表將在本週末前處理完所有待辦的退款查詢。",
+    "explanation": "句尾有明確未來時間副詞片語 by the end of this week（本週末前），且主詞 Our customer support representatives 為主動發出動作，故選未來簡單式 (A) will resolve。",
+    "phrases": [
+      {
+        "id": "phr-s4-refund-inquiry",
+        "phrase": "refund inquiry",
+        "meaning": "退款查詢／申請",
+        "example": "Our customer support representatives will resolve all pending refund inquiries by the end of this week.",
+        "exampleZh": "我們的客服代表將在本週末前處理完所有待辦的退款查詢。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s4-105",
+    "number": 105,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Before approving the final magazine advertisement, the creative director asked the designer to _______ the headline font for better readability.",
+    "options": ["deliver", "adjust", "attend", "occupy"],
+    "answerIndex": 1,
+    "translation": "在核准最終雜誌廣告前，創意總監請設計師調整標題字體以提升易讀性。",
+    "explanation": "adjust 意為「調整、修改」，與 the headline font（標題字體）搭配最為自然。deliver（遞送）、attend（參加）、occupy（佔據）皆不合句意。",
+    "vocabItems": [
+      { "word": "deliver", "partOfSpeech": "v.", "meaning": "遞送；發表" },
+      { "word": "adjust", "partOfSpeech": "v.", "meaning": "調整、修改" },
+      { "word": "attend", "partOfSpeech": "v.", "meaning": "出席、參加" },
+      { "word": "occupy", "partOfSpeech": "v.", "meaning": "佔用、佔據" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s4-creative-director",
+        "phrase": "creative director",
+        "meaning": "創意總監",
+        "example": "Before approving the final magazine advertisement, the creative director asked the designer to adjust the headline font for better readability.",
+        "exampleZh": "在核准最終雜誌廣告前，創意總監請設計師調整標題字體以提升易讀性。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s4-106",
+    "number": 106,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "The new loyalty program offers _______ rewards to customers who refer friends to our online store.",
+    "options": ["generous", "generously", "generosity", "generousness"],
+    "answerIndex": 0,
+    "translation": "新的會員忠誠計畫為推薦朋友至我們網路商店的顧客提供豐厚獎勵。",
+    "explanation": "空格位於名詞 rewards 之前，需填入形容詞修飾名詞，因此選 (A) generous（豐厚的、慷慨的）。",
+    "phrases": [
+      {
+        "id": "phr-s4-loyalty-program",
+        "phrase": "loyalty program",
+        "meaning": "會員忠誠計畫／集點計畫",
+        "example": "The new loyalty program offers generous rewards to customers who refer friends to our online store.",
+        "exampleZh": "新的會員忠誠計畫為推薦朋友至我們網路商店的顧客提供豐厚獎勵。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s4-107",
+    "number": 107,
+    "category": "pronoun",
+    "categoryLabel": "代名詞",
+    "sentence": "Guests who registered early for the trade fair may pick up _______ welcome packets at the main lobby desk.",
+    "options": ["they", "them", "their", "themselves"],
+    "answerIndex": 2,
+    "translation": "提早報名參加商展的來賓可於主大廳服務台領取迎賓資料袋。",
+    "explanation": "空格位於名詞片語 welcome packets 之前，需要所有格代名詞來修飾名詞，因此選 (C) their。",
+    "phrases": [
+      {
+        "id": "phr-s4-trade-fair",
+        "phrase": "trade fair",
+        "meaning": "貿易展覽會、商展",
+        "example": "Guests who registered early for the trade fair may pick up their welcome packets at the main lobby desk.",
+        "exampleZh": "提早報名參加商展的來賓可於主大廳服務台領取迎賓資料袋。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s4-108",
+    "number": 108,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "The promotional voucher cannot be redeemed _______ the customer presents a valid membership card at checkout.",
+    "options": ["despite", "whereas", "except for", "unless"],
+    "answerIndex": 3,
+    "translation": "除非顧客在結帳時出示有效會員卡，否則無法兌換此促銷優惠券。",
+    "explanation": "空格後接完整子句 the customer presents a valid membership card at checkout，需用從屬連接詞，且句意表「除非⋯⋯否則不能」，故選 (D) unless。",
+    "phrases": [
+      {
+        "id": "phr-s4-promotional-voucher",
+        "phrase": "promotional voucher",
+        "meaning": "促銷優惠券、折價券",
+        "example": "The promotional voucher cannot be redeemed unless the customer presents a valid membership card at checkout.",
+        "exampleZh": "除非顧客在結帳時出示有效會員卡，否則無法兌換此促銷優惠券。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s4-109",
+    "number": 109,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Customer feedback from last month's survey was overwhelmingly _______, prompting the company to keep the new return policy.",
+    "options": ["favorable", "fragile", "reluctant", "temporary"],
+    "answerIndex": 0,
+    "translation": "上個月問卷調查中的顧客回饋壓倒性地正面，促使公司保留新的退貨政策。",
+    "explanation": "favorable 意為「正面的、有利的」，符合促使公司保留新政策的語境。fragile（易碎的）、reluctant（不情願的）、temporary（暫時的）皆不合句意。",
+    "vocabItems": [
+      { "word": "favorable", "partOfSpeech": "adj.", "meaning": "正面的、好評的；有利的" },
+      { "word": "fragile", "partOfSpeech": "adj.", "meaning": "易碎的、脆弱的" },
+      { "word": "reluctant", "partOfSpeech": "adj.", "meaning": "不情願的、勉強的" },
+      { "word": "temporary", "partOfSpeech": "adj.", "meaning": "暫時的、臨時的" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s4-return-policy",
+        "phrase": "return policy",
+        "meaning": "退貨政策",
+        "example": "Customer feedback from last month's survey was overwhelmingly favorable, prompting the company to keep the new return policy.",
+        "exampleZh": "上個月問卷調查中的顧客回饋壓倒性地正面，促使公司保留新的退貨政策。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s4-110",
+    "number": 110,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Every event coordinator must review the vendor contract with extreme _______ to avoid unexpected catering fees.",
+    "options": ["careful", "carefully", "care", "caring"],
+    "answerIndex": 2,
+    "translation": "每位活動統籌人員都必須極為謹慎地審閱廠商合約，以避免產生意外的餐飲費用。",
+    "explanation": "空格前有介系詞 with 及形容詞 extreme 修飾，需填入名詞作介系詞受詞，故選 (C) care（謹慎、小心）。",
+    "phrases": [
+      {
+        "id": "phr-s4-event-coordinator",
+        "phrase": "event coordinator",
+        "meaning": "活動統籌、活動協調員",
+        "example": "Every event coordinator must review the vendor contract with extreme care to avoid unexpected catering fees.",
+        "exampleZh": "每位活動統籌人員都必須極為謹慎地審閱廠商合約，以避免產生意外的餐飲費用。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s4-111",
+    "number": 111,
+    "category": "tense",
+    "categoryLabel": "時態語態",
+    "sentence": "Since launching its live-chat service in January, BrightWave Retail _______ average response times by nearly 40 percent.",
+    "options": ["reduces", "has reduced", "will reduce", "was reducing"],
+    "answerIndex": 1,
+    "translation": "自一月推出即時線上客服以來，BrightWave 零售已將平均回覆時間縮短了將近百分之四十。",
+    "explanation": "句首 Since launching...（自從推出⋯⋯以來）表示從過去持續到現在的動作，主要子句應使用現在完成式，故選 (B) has reduced。",
+    "phrases": [
+      {
+        "id": "phr-s4-response-time",
+        "phrase": "response time",
+        "meaning": "回覆時間、反應時間",
+        "example": "Since launching its live-chat service in January, BrightWave Retail has reduced average response times by nearly 40 percent.",
+        "exampleZh": "自一月推出即時線上客服以來，BrightWave 零售已將平均回覆時間縮短了將近百分之四十。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s4-112",
+    "number": 112,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "The marketing manager is seeking a _______ printing firm capable of producing 5,000 glossy brochures within three business days.",
+    "options": ["crowded", "nervous", "passive", "reliable"],
+    "answerIndex": 3,
+    "translation": "行銷經理正在尋找一家可靠的印刷公司，能夠在三個工作天內印製五千份亮面宣傳冊。",
+    "explanation": "reliable 意為「可靠的、值得信賴的」，符合在緊迫期限內交貨的廠商條件。crowded（擁擠的）、nervous（緊張的）、passive（被動的）皆不合句意。",
+    "vocabItems": [
+      { "word": "crowded", "partOfSpeech": "adj.", "meaning": "擁擠的" },
+      { "word": "nervous", "partOfSpeech": "adj.", "meaning": "緊張的、焦慮的" },
+      { "word": "passive", "partOfSpeech": "adj.", "meaning": "被動的、消極的" },
+      { "word": "reliable", "partOfSpeech": "adj.", "meaning": "可靠的、值得信賴的" }
+    ]
+  },
+  {
+    "id": "p5-s4-113",
+    "number": 113,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Ms. Takahashi gave a very _______ presentation on emerging consumer trends during the afternoon workshop.",
+    "options": ["persuade", "persuasion", "persuasively", "persuasive"],
+    "answerIndex": 3,
+    "translation": "高橋女士在下午的工作坊中，就新興消費趨勢發表了一場極具說服力的簡報。",
+    "explanation": "空格位於副詞 very 之後、名詞 presentation 之前，需使用形容詞修飾名詞，因此選 (D) persuasive（有說服力的）。"
+  },
+  {
+    "id": "p5-s4-114",
+    "number": 114,
+    "category": "pronoun",
+    "categoryLabel": "代名詞",
+    "sentence": "Because the technical support supervisor was in a client meeting, the associate handled the complaint _______.",
+    "options": ["her", "herself", "she", "hers"],
+    "answerIndex": 1,
+    "translation": "由於技術支援主管正在與客戶開會，該名專員便自行處理了這起客訴。",
+    "explanation": "空格置於句尾作同位語，用來強調主詞 the associate「親自、獨自」完成動作，應使用反身代名詞，故選 (B) herself。"
+  },
+  {
+    "id": "p5-s4-115",
+    "number": 115,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "_______ the keynote address concludes at 11:30 A.M., attendees are invited to join the networking luncheon in Ballroom B.",
+    "options": ["Once", "During", "Until", "Without"],
+    "answerIndex": 0,
+    "translation": "上午十一點三十分主題演講一結束，與會者即受邀前往 B 宴會廳參加交流午宴。",
+    "explanation": "空格後接完整時間子句 the keynote address concludes at 11:30 A.M.，需選用連接詞；(B) During 與 (D) Without 均為介系詞，(C) Until 語意不符「演講結束後即參加午宴」，故選 (A) Once（一旦、一⋯⋯就）。",
+    "phrases": [
+      {
+        "id": "phr-s4-networking-luncheon",
+        "phrase": "networking luncheon",
+        "meaning": "交流午宴、商務聯誼午餐會",
+        "example": "Once the keynote address concludes at 11:30 A.M., attendees are invited to join the networking luncheon in Ballroom B.",
+        "exampleZh": "上午十一點三十分主題演講一結束，與會者即受邀前往 B 宴會廳參加交流午宴。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s4-116",
+    "number": 116,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "All complaints submitted through the online portal are _______ to the appropriate regional manager within two hours.",
+    "options": ["decorated", "imagined", "forwarded", "harvested"],
+    "answerIndex": 2,
+    "translation": "所有透過線上入口網站提交的客訴，都會在兩小時內轉交給對應的區域經理。",
+    "explanation": "forwarded 為 forward（轉寄、轉交）的過去分詞，搭配介系詞 to 表示將客訴案件轉交主管處理。decorated（裝飾）、imagined（想像）、harvested（收割）皆不合句意。",
+    "vocabItems": [
+      { "word": "decorated", "partOfSpeech": "v.", "meaning": "裝飾、佈置（過去分詞）" },
+      { "word": "imagined", "partOfSpeech": "v.", "meaning": "想像（過去分詞）" },
+      { "word": "forwarded", "partOfSpeech": "v.", "meaning": "轉寄、轉交（過去分詞）" },
+      { "word": "harvested", "partOfSpeech": "v.", "meaning": "收割、採收（過去分詞）" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s4-regional-manager",
+        "phrase": "regional manager",
+        "meaning": "區域經理",
+        "example": "All complaints submitted through the online portal are forwarded to the appropriate regional manager within two hours.",
+        "exampleZh": "所有透過線上入口網站提交的客訴，都會在兩小時內轉交給對應的區域經理。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s4-117",
+    "number": 117,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "A _______ crafted press release can generate significant media coverage for a small startup's product launch.",
+    "options": ["skill", "skillfully", "skillful", "skillfulness"],
+    "answerIndex": 1,
+    "translation": "一份撰寫精巧的新聞稿能為小型新創公司的產品發表會帶來可觀的媒體報導。",
+    "explanation": "空格修飾後方的過去分詞形容詞 crafted（精心製作的），需使用副詞，因此選 (B) skillfully（熟練地、精巧地）。",
+    "phrases": [
+      {
+        "id": "phr-s4-press-release",
+        "phrase": "press release",
+        "meaning": "新聞稿",
+        "example": "A skillfully crafted press release can generate significant media coverage for a small startup's product launch.",
+        "exampleZh": "一份撰寫精巧的新聞稿能為小型新創公司的產品發表會帶來可觀的媒體報導。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s4-118",
+    "number": 118,
+    "category": "tense",
+    "categoryLabel": "時態語態",
+    "sentence": "Last Tuesday, the advertising team _______ three television commercials for the upcoming holiday campaign.",
+    "options": ["is filming", "will film", "filmed", "has filmed"],
+    "answerIndex": 2,
+    "translation": "上週二，廣告團隊為即將登場的節慶行銷活動拍攝了三支電視廣告。",
+    "explanation": "句首有明確的過去時間點 Last Tuesday（上週二），應使用過去簡單式，故選 (C) filmed。"
+  },
+  {
+    "id": "p5-s4-119",
+    "number": 119,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Event organizers decided to _______ the registration deadline by one week to accommodate late corporate sponsors.",
+    "options": ["extend", "reject", "vanish", "whisper"],
+    "answerIndex": 0,
+    "translation": "活動主辦方決定將報名截止日期延長一週，以配合較晚確認的企業贊助商。",
+    "explanation": "extend 意為「延長、展延」，與 the registration deadline（報名截止日期）搭配最為自然。reject（拒絕）、vanish（消失）、whisper（低語）皆不合句意。",
+    "vocabItems": [
+      { "word": "extend", "partOfSpeech": "v.", "meaning": "延長、展延；擴展" },
+      { "word": "reject", "partOfSpeech": "v.", "meaning": "拒絕、駁回" },
+      { "word": "vanish", "partOfSpeech": "v.", "meaning": "消失、不見" },
+      { "word": "whisper", "partOfSpeech": "v.", "meaning": "低語、耳語" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s4-registration-deadline",
+        "phrase": "registration deadline",
+        "meaning": "報名截止日期",
+        "example": "Event organizers decided to extend the registration deadline by one week to accommodate late corporate sponsors.",
+        "exampleZh": "活動主辦方決定將報名截止日期延長一週，以配合較晚確認的企業贊助商。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s4-120",
+    "number": 120,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Customers expressed high _______ with the complimentary gift-wrapping service offered throughout December.",
+    "options": ["satisfy", "satisfied", "satisfactory", "satisfaction"],
+    "answerIndex": 3,
+    "translation": "顧客對十二月全月提供的免費禮品包裝服務表達了高度滿意。",
+    "explanation": "空格位於及物動詞 expressed 之後且受形容詞 high 修飾，需要名詞作為受詞，因此選 (D) satisfaction（滿意）。",
+    "phrases": [
+      {
+        "id": "phr-s4-express-satisfaction",
+        "phrase": "express satisfaction with",
+        "meaning": "對⋯⋯表達滿意",
+        "example": "Customers expressed high satisfaction with the complimentary gift-wrapping service offered throughout December.",
+        "exampleZh": "顧客對十二月全月提供的免費禮品包裝服務表達了高度滿意。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s4-121",
+    "number": 121,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "_______ recent market research, video advertisements on mobile apps achieve higher engagement rates than static banners.",
+    "options": ["Instead of", "Apart from", "According to", "In spite of"],
+    "answerIndex": 2,
+    "translation": "根據近期的市場研究，行動應用程式上的影音廣告比靜態橫幅廣告獲得更高的互動率。",
+    "explanation": "句意說明資料來源「根據近期的市場研究」，應選介系詞片語 (C) According to。Instead of（代替）、Apart from（除了⋯⋯之外）、In spite of（儘管）皆不合語意。",
+    "phrases": [
+      {
+        "id": "phr-s4-engagement-rate",
+        "phrase": "engagement rate",
+        "meaning": "互動率、參與度",
+        "example": "According to recent market research, video advertisements on mobile apps achieve higher engagement rates than static banners.",
+        "exampleZh": "根據近期的市場研究，行動應用程式上的影音廣告比靜態橫幅廣告獲得更高的互動率。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s4-122",
+    "number": 122,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "To maintain a positive brand image, customer service agents should remain _______ even when dealing with frustrated callers.",
+    "options": ["abrupt", "courteous", "careless", "hostile"],
+    "answerIndex": 1,
+    "translation": "為了維持正面的品牌形象，客服人員即使面對情緒激動的來電者也應保持禮貌。",
+    "explanation": "courteous 意為「有禮貌的、客氣的」，符合客服應對態度與維持品牌形象的語境。abrupt（唐突的）、careless（粗心的）、hostile（敵對的）皆不合句意。",
+    "vocabItems": [
+      { "word": "abrupt", "partOfSpeech": "adj.", "meaning": "唐突的、生硬的；突然的" },
+      { "word": "courteous", "partOfSpeech": "adj.", "meaning": "有禮貌的、謙恭的" },
+      { "word": "careless", "partOfSpeech": "adj.", "meaning": "粗心的、草率的" },
+      { "word": "hostile", "partOfSpeech": "adj.", "meaning": "敵對的、不友善的" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s4-brand-image",
+        "phrase": "brand image",
+        "meaning": "品牌形象",
+        "example": "To maintain a positive brand image, customer service agents should remain courteous even when dealing with frustrated callers.",
+        "exampleZh": "為了維持正面的品牌形象，客服人員即使面對情緒激動的來電者也應保持禮貌。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s4-123",
+    "number": 123,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "The public relations department issued an immediate _______ after an incorrect discount code appeared in the newsletter.",
+    "options": ["apology", "apologize", "apologetic", "apologetically"],
+    "answerIndex": 0,
+    "translation": "在電子報出現錯誤的折扣碼後，公關部門立即發布了道歉聲明。",
+    "explanation": "空格位於不定冠詞 an 及形容詞 immediate 之後，需填入單數可數名詞，故選 (A) apology（道歉）。",
+    "phrases": [
+      {
+        "id": "phr-s4-public-relations",
+        "phrase": "public relations",
+        "meaning": "公共關係、公關",
+        "example": "The public relations department issued an immediate apology after an incorrect discount code appeared in the newsletter.",
+        "exampleZh": "在電子報出現錯誤的折扣碼後，公關部門立即發布了道歉聲明。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s4-124",
+    "number": 124,
+    "category": "pronoun",
+    "categoryLabel": "代名詞",
+    "sentence": "While a competitor's catalog features only thirty items, _______ offers over two hundred customizable gift sets.",
+    "options": ["we", "us", "our", "ours"],
+    "answerIndex": 3,
+    "translation": "相較於競爭對手的型錄僅列出三十項商品，我們的型錄則提供超過兩百種可客製化禮盒。",
+    "explanation": "空格為主要子句的主詞，用來指代「我們的型錄（our catalog）」，需使用獨立所有格代名詞，故選 (D) ours。"
+  },
+  {
+    "id": "p5-s4-125",
+    "number": 125,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Exhibitors at the annual culinary expo must _______ their booth decorations before 8:00 A.M. on opening day.",
+    "options": ["borrow", "criticize", "predict", "finalize"],
+    "answerIndex": 3,
+    "translation": "年度美食博覽會的參展商必須在開幕當天上午八點前完成攤位佈置。",
+    "explanation": "finalize 意為「完成、使定案」，符合開幕前完成攤位佈置的規定。borrow（借入）、criticize（批評）、predict（預測）皆不合句意。",
+    "vocabItems": [
+      { "word": "borrow", "partOfSpeech": "v.", "meaning": "借入、借用" },
+      { "word": "criticize", "partOfSpeech": "v.", "meaning": "批評、指責" },
+      { "word": "predict", "partOfSpeech": "v.", "meaning": "預測、預言" },
+      { "word": "finalize", "partOfSpeech": "v.", "meaning": "完成、最後定案" }
+    ]
+  },
+  {
+    "id": "p5-s4-126",
+    "number": 126,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Tickets for the charity gala sold out quickly, _______ exceeding the fundraising committee's initial projections.",
+    "options": ["dramatic", "drama", "dramatically", "dramatize"],
+    "answerIndex": 2,
+    "translation": "慈善晚宴的門票迅速售罄，大幅超越了募款委員會最初的預估。",
+    "explanation": "空格修飾後方的現在分詞 exceeding（超越），需要副詞來表示程度「大幅地、顯著地」，故選 (C) dramatically。",
+    "phrases": [
+      {
+        "id": "phr-s4-charity-gala",
+        "phrase": "charity gala",
+        "meaning": "慈善晚宴",
+        "example": "Tickets for the charity gala sold out quickly, dramatically exceeding the fundraising committee's initial projections.",
+        "exampleZh": "慈善晚宴的門票迅速售罄，大幅超越了募款委員會最初的預估。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s4-127",
+    "number": 127,
+    "category": "tense",
+    "categoryLabel": "時態語態",
+    "sentence": "All promotional banners for the summer clearance sale _______ in the storefront windows by the display crew yesterday.",
+    "options": ["installed", "will install", "are installing", "were installed"],
+    "answerIndex": 3,
+    "translation": "夏季清倉拍賣的所有促銷布條已於昨天由陳列人員安裝在店面櫥窗中。",
+    "explanation": "句中有過去時間標記 yesterday（昨天），且複數主詞 All promotional banners 為動作承受者（由陳列人員安裝），須使用過去簡單式被動語態，故選 (D) were installed。",
+    "phrases": [
+      {
+        "id": "phr-s4-clearance-sale",
+        "phrase": "clearance sale",
+        "meaning": "清倉拍賣",
+        "example": "All promotional banners for the summer clearance sale were installed in the storefront windows by the display crew yesterday.",
+        "exampleZh": "夏季清倉拍賣的所有促銷布條已於昨天由陳列人員安裝在店面櫥窗中。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s4-128",
+    "number": 128,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Because the conference auditorium has limited seating, attendees are encouraged to _______ their seats online in advance.",
+    "options": ["cancel", "reserve", "ignore", "exchange"],
+    "answerIndex": 1,
+    "translation": "由於會議禮堂座位有限，建議與會者提前於線上預訂座位。",
+    "explanation": "reserve 意為「預訂、保留」，與 their seats（座位）及 in advance（提前）搭配最為合理。cancel（取消）、ignore（忽略）、exchange（交換）皆不合句意。",
+    "vocabItems": [
+      { "word": "cancel", "partOfSpeech": "v.", "meaning": "取消" },
+      { "word": "reserve", "partOfSpeech": "v.", "meaning": "預訂、保留" },
+      { "word": "ignore", "partOfSpeech": "v.", "meaning": "忽略、忽視" },
+      { "word": "exchange", "partOfSpeech": "v.", "meaning": "交換、兌換" }
+    ]
+  },
+  {
+    "id": "p5-s4-129",
+    "number": 129,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "The hospitality staff received numerous _______ from guests regarding the seamless check-in process at the summit.",
+    "options": ["compliments", "compliment", "complimentary", "complimented"],
+    "answerIndex": 0,
+    "translation": "接待人員因高峰會順暢的報到流程，收到了許多賓客的讚美。",
+    "explanation": "空格前有修飾可數複數名詞的形容詞 numerous（許多的），因此需要複數名詞作為 received 的受詞，選 (A) compliments（讚美、稱讚）。",
+    "phrases": [
+      {
+        "id": "phr-s4-check-in-process",
+        "phrase": "check-in process",
+        "meaning": "報到流程、辦理入住手續",
+        "example": "The hospitality staff received numerous compliments from guests regarding the seamless check-in process at the summit.",
+        "exampleZh": "接待人員因高峰會順暢的報到流程，收到了許多賓客的讚美。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s4-130",
+    "number": 130,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "In addition to managing social media accounts, the marketing intern assists _______ organizing quarterly customer appreciation events.",
+    "options": ["of", "with", "over", "between"],
+    "answerIndex": 1,
+    "translation": "除了管理社群媒體帳號外，這位行銷實習生還協助籌辦每季的客戶答謝活動。",
+    "explanation": "動詞 assist 常與介系詞 with 搭配，構成 assist with + N./V-ing（協助某事），故選 (B) with。",
+    "phrases": [
+      {
+        "id": "phr-s4-customer-appreciation-event",
+        "phrase": "customer appreciation event",
+        "meaning": "客戶答謝活動",
+        "example": "In addition to managing social media accounts, the marketing intern assists with organizing quarterly customer appreciation events.",
+        "exampleZh": "除了管理社群媒體帳號外，這位行銷實習生還協助籌辦每季的客戶答謝活動。"
+      }
+    ]
+  }
+]

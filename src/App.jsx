@@ -1,0 +1,603 @@
+import { useState, useMemo } from 'react'
+import {
+  BookOpen,
+  Layers,
+  Zap,
+  List,
+  Check,
+  Flame,
+  Bookmark,
+  CheckCircle2,
+  SlidersHorizontal,
+  FileText,
+} from 'lucide-react'
+import {
+  VOCAB_DECKS,
+  VOCAB_SOURCE_META,
+  TOTAL_UNIQUE_WORDS,
+  ALL_PHRASE_ITEMS,
+  matchesDeckFilter,
+  getDeckUnits,
+} from './data/toeicWords'
+import { useStudyProgress } from './hooks/useStudyProgress'
+import { FlashcardStage } from './components/FlashcardStage'
+import { QuizStage } from './components/QuizStage'
+import { WordbookList } from './components/WordbookList'
+import { Part5Stage } from './components/Part5Stage'
+
+export default function App() {
+  const [mode, setMode] = useState('flashcards')
+  const [deckId, setDeckId] = useState('shuashuaguo')
+  const [category, setCategory] = useState('all')
+  const [unit, setUnit] = useState('all')
+  const [reviewOnly, setReviewOnly] = useState(false)
+  const [reviewTab, setReviewTab] = useState('words')
+  const [editingGoal, setEditingGoal] = useState(false)
+  const [goalDraft, setGoalDraft] = useState('')
+  const [phraseGoalDraft, setPhraseGoalDraft] = useState('')
+
+  const activeDeck = useMemo(
+    () => VOCAB_DECKS.find((d) => d.id === deckId) || VOCAB_DECKS[0],
+    [deckId]
+  )
+
+  const deckUnits = useMemo(
+    () => getDeckUnits(activeDeck.words),
+    [activeDeck]
+  )
+
+  const handleDeckChange = (nextDeckId) => {
+    setDeckId(nextDeckId)
+    setCategory('all')
+    setUnit('all')
+  }
+
+  const {
+    progress,
+    todayCount,
+    goalReached,
+    todayPhraseCount,
+    phraseGoalReached,
+    todayPart5SetsCount,
+    part5GoalReached,
+    recentSevenDays,
+    recordPractice,
+    recordPart5SetCompleted,
+    updateBestCombo,
+    setDailyGoal,
+    setDailyPhraseGoal,
+    setDailyPart5Goal,
+    toggleWordReview,
+    togglePhraseReview,
+    resetProgress,
+  } = useStudyProgress()
+
+  const allLibraryWords = useMemo(
+    () =>
+      VOCAB_DECKS.filter((d) => !d.isPhraseDeck).flatMap((d) => d.words),
+    []
+  )
+
+  const reviewWordsList = useMemo(() => {
+    const customList = (progress.customWords || []).filter(
+      (w) => progress.wordStatus[w.id] === 'review'
+    )
+    const libraryList = allLibraryWords.filter(
+      (w) => progress.wordStatus[w.id] === 'review'
+    )
+    return [...customList, ...libraryList]
+  }, [allLibraryWords, progress.customWords, progress.wordStatus])
+
+  const reviewPhrasesList = useMemo(() => {
+    const fromPart5 = (progress.reviewPhrases || []).filter(
+      (p) => progress.wordStatus[p.id] === 'review'
+    )
+    const fromDeck = ALL_PHRASE_ITEMS.filter(
+      (p) => progress.wordStatus[p.id] === 'review'
+    )
+    return [...fromPart5, ...fromDeck]
+  }, [progress.reviewPhrases, progress.wordStatus])
+
+  const totalReviewCount = reviewWordsList.length + reviewPhrasesList.length
+
+  const openGoalEditor = () => {
+    setGoalDraft(String(progress.dailyGoal))
+    setPhraseGoalDraft(String(progress.dailyPhraseGoal || 5))
+    setEditingGoal((prev) => !prev)
+  }
+
+  const applyCustomGoal = (e) => {
+    e.preventDefault()
+    setDailyGoal(goalDraft)
+  }
+
+  const applyCustomPhraseGoal = (e) => {
+    e.preventDefault()
+    setDailyPhraseGoal(phraseGoalDraft)
+  }
+
+  const deckMasteredCount = useMemo(
+    () =>
+      activeDeck.words.filter((w) => progress.wordStatus[w.id] === 'mastered')
+        .length,
+    [activeDeck, progress.wordStatus]
+  )
+
+  const deckReviewCount = useMemo(
+    () =>
+      activeDeck.words.filter((w) => progress.wordStatus[w.id] === 'review')
+        .length,
+    [activeDeck, progress.wordStatus]
+  )
+
+  const filteredWords = useMemo(() => {
+    if (reviewOnly) {
+      return reviewTab === 'phrases' ? reviewPhrasesList : reviewWordsList
+    }
+    return activeDeck.words.filter((item) => {
+      const matchFilter = matchesDeckFilter(activeDeck, item, category)
+      const matchUnit = unit === 'all' || item.unit === Number(unit)
+      return matchFilter && matchUnit
+    })
+  }, [
+    reviewOnly,
+    reviewTab,
+    reviewPhrasesList,
+    reviewWordsList,
+    activeDeck,
+    category,
+    unit,
+  ])
+
+  const progressRatio = Math.min(1, todayCount / progress.dailyGoal)
+  const phraseGoal = progress.dailyPhraseGoal || 5
+  const phraseProgressRatio = Math.min(1, todayPhraseCount / phraseGoal)
+  const part5Goal = progress.dailyPart5Goal || 1
+  const part5ProgressRatio = Math.min(1, todayPart5SetsCount / part5Goal)
+  const allGoalsReached = goalReached && phraseGoalReached && part5GoalReached
+
+  return (
+    <div className="app-shell">
+      <header className="top-header">
+        <div className="brand-group">
+          <div className="brand-mark" aria-hidden="true">
+            <BookOpen size={20} />
+          </div>
+          <div>
+            <h1 className="brand-title">Daily TOEIC</h1>
+            <p className="brand-sub">
+              {TOTAL_UNIQUE_WORDS.toLocaleString()} 單字 · {ALL_PHRASE_ITEMS.length} 片語 · Part 5 10 回
+            </p>
+          </div>
+        </div>
+
+        <nav className="mode-tabs" aria-label="練習模式切換">
+          <button
+            type="button"
+            className={`mode-tab ${mode === 'flashcards' ? 'is-active' : ''}`}
+            onClick={() => setMode('flashcards')}
+          >
+            <Layers size={16} />
+            單字/片語卡
+          </button>
+          <button
+            type="button"
+            className={`mode-tab ${mode === 'quiz' ? 'is-active' : ''}`}
+            onClick={() => setMode('quiz')}
+          >
+            <Zap size={16} />
+            四選一測驗
+          </button>
+          <button
+            type="button"
+            className={`mode-tab ${mode === 'wordbook' ? 'is-active' : ''}`}
+            onClick={() => setMode('wordbook')}
+          >
+            <List size={16} />
+            單字/片語表
+          </button>
+          <button
+            type="button"
+            className={`mode-tab ${mode === 'part5' ? 'is-active' : ''}`}
+            onClick={() => setMode('part5')}
+          >
+            <FileText size={16} />
+            Part 5 填空
+          </button>
+        </nav>
+      </header>
+
+      <section className="daily-strip" aria-label="今日學習進度與打卡">
+        <div className="daily-goal-block">
+          <div className="daily-goal-head">
+            <span className="daily-goal-label">
+              {allGoalsReached ? '今日三項目標已全部達成' : '今日學習目標'}
+            </span>
+            <button
+              type="button"
+              className={`goal-edit-btn ${editingGoal ? 'is-active' : ''}`}
+              onClick={openGoalEditor}
+              aria-expanded={editingGoal}
+            >
+              <SlidersHorizontal size={13} />
+              調整目標
+            </button>
+          </div>
+
+          <div className="dual-goals-grid">
+            <div className="goal-bar-item">
+              <div className="goal-bar-row">
+                <span className="goal-bar-name">單字</span>
+                <span className={`daily-goal-count ${goalReached ? 'is-done' : ''}`}>
+                  {todayCount}/{progress.dailyGoal} 字
+                </span>
+              </div>
+              <div
+                className="progress-track"
+                role="progressbar"
+                aria-label="今日單字目標進度"
+                aria-valuenow={todayCount}
+                aria-valuemin={0}
+                aria-valuemax={progress.dailyGoal}
+              >
+                <div
+                  className={`progress-fill ${goalReached ? 'is-done' : ''}`}
+                  style={{ transform: `scaleX(${progressRatio})` }}
+                />
+              </div>
+            </div>
+
+            <div className="goal-bar-item">
+              <div className="goal-bar-row">
+                <span className="goal-bar-name">片語</span>
+                <span
+                  className={`daily-goal-count ${phraseGoalReached ? 'is-done' : ''}`}
+                >
+                  {todayPhraseCount}/{phraseGoal} 組
+                </span>
+              </div>
+              <div
+                className="progress-track"
+                role="progressbar"
+                aria-label="今日片語目標進度"
+                aria-valuenow={todayPhraseCount}
+                aria-valuemin={0}
+                aria-valuemax={phraseGoal}
+              >
+                <div
+                  className={`progress-fill ${phraseGoalReached ? 'is-done' : ''}`}
+                  style={{ transform: `scaleX(${phraseProgressRatio})` }}
+                />
+              </div>
+            </div>
+
+            <div className="goal-bar-item">
+              <div className="goal-bar-row">
+                <span className="goal-bar-name">Part 5</span>
+                <span
+                  className={`daily-goal-count ${part5GoalReached ? 'is-done' : ''}`}
+                >
+                  {todayPart5SetsCount}/{part5Goal} 回
+                </span>
+              </div>
+              <div
+                className="progress-track"
+                role="progressbar"
+                aria-label="今日 Part 5 目標進度"
+                aria-valuenow={todayPart5SetsCount}
+                aria-valuemin={0}
+                aria-valuemax={part5Goal}
+              >
+                <div
+                  className={`progress-fill ${part5GoalReached ? 'is-done' : ''}`}
+                  style={{ transform: `scaleX(${part5ProgressRatio})` }}
+                />
+              </div>
+            </div>
+          </div>
+
+          {editingGoal && (
+            <div className="goal-editor" aria-label="設定每日目標">
+              <div className="goal-editor-row">
+                <span className="goal-editor-label">每日單字</span>
+                <div className="goal-presets">
+                  {[5, 10, 20, 30, 50].map((num) => (
+                    <button
+                      key={num}
+                      type="button"
+                      className={`goal-preset-btn ${
+                        progress.dailyGoal === num ? 'is-active' : ''
+                      }`}
+                      onClick={() => {
+                        setDailyGoal(num)
+                        setGoalDraft(String(num))
+                      }}
+                    >
+                      {num} 字
+                    </button>
+                  ))}
+                </div>
+                <form className="goal-custom-form" onSubmit={applyCustomGoal}>
+                  <input
+                    type="number"
+                    min={1}
+                    max={200}
+                    className="goal-input"
+                    value={goalDraft}
+                    onChange={(e) => setGoalDraft(e.target.value)}
+                    aria-label="自訂每日單字目標"
+                  />
+                  <button type="submit" className="goal-save-btn">
+                    套用
+                  </button>
+                </form>
+              </div>
+
+              <div className="goal-editor-row">
+                <span className="goal-editor-label">每日片語</span>
+                <div className="goal-presets">
+                  {[3, 5, 10, 15, 20].map((num) => (
+                    <button
+                      key={num}
+                      type="button"
+                      className={`goal-preset-btn ${
+                        phraseGoal === num ? 'is-active' : ''
+                      }`}
+                      onClick={() => {
+                        setDailyPhraseGoal(num)
+                        setPhraseGoalDraft(String(num))
+                      }}
+                    >
+                      {num} 組
+                    </button>
+                  ))}
+                </div>
+                <form
+                  className="goal-custom-form"
+                  onSubmit={applyCustomPhraseGoal}
+                >
+                  <input
+                    type="number"
+                    min={1}
+                    max={100}
+                    className="goal-input"
+                    value={phraseGoalDraft}
+                    onChange={(e) => setPhraseGoalDraft(e.target.value)}
+                    aria-label="自訂每日片語目標"
+                  />
+                  <button type="submit" className="goal-save-btn">
+                    套用
+                  </button>
+                </form>
+              </div>
+
+              <div className="goal-editor-row">
+                <span className="goal-editor-label">每日 Part 5</span>
+                <div className="goal-presets">
+                  {[1, 2, 3, 5].map((num) => (
+                    <button
+                      key={num}
+                      type="button"
+                      className={`goal-preset-btn ${
+                        part5Goal === num ? 'is-active' : ''
+                      }`}
+                      onClick={() => setDailyPart5Goal(num)}
+                    >
+                      {num} 回
+                    </button>
+                  ))}
+                </div>
+              </div>
+            </div>
+          )}
+
+          <div className="daily-stats-row">
+            <span className="stat-chip is-amber">
+              <Bookmark size={15} />
+              待複習 <strong>{reviewWordsList.length}</strong> 單字 /{' '}
+              <strong>{reviewPhrasesList.length}</strong> 片語
+            </span>
+          </div>
+        </div>
+
+        <div className="stamp-block">
+          <div className="stamp-head">
+            <span>近七日學習打卡</span>
+            <span className="streak-badge">
+              <Flame size={15} />
+              連續 {progress.streakDays} 天
+            </span>
+          </div>
+          <div className="stamp-row">
+            {recentSevenDays.map((day) => (
+              <div
+                key={day.key}
+                className={`stamp-day ${day.isToday ? 'is-today' : ''}`}
+              >
+                <div className={`stamp-circle ${day.done ? 'is-done' : ''}`}>
+                  {day.done ? <Check size={14} /> : null}
+                </div>
+                <span className="stamp-weekday">{day.label}</span>
+                <span className="stamp-date">{day.dateLabel}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {mode !== 'part5' && (
+        <>
+          <div className="deck-switcher" role="tablist" aria-label="單字與片語庫選擇">
+            {VOCAB_DECKS.map((deck) => {
+              const masteredInDeck = deck.words.filter(
+                (w) => progress.wordStatus[w.id] === 'mastered'
+              ).length
+              const ratio =
+                deck.words.length > 0 ? masteredInDeck / deck.words.length : 0
+              return (
+                <button
+                  key={deck.id}
+                  type="button"
+                  role="tab"
+                  aria-selected={deckId === deck.id}
+                  className={`deck-btn ${deckId === deck.id ? 'is-active' : ''}`}
+                  onClick={() => handleDeckChange(deck.id)}
+                >
+                  <div className="deck-btn-row">
+                    <span>{deck.label}</span>
+                    <span className="deck-count">
+                      <CheckCircle2 size={12} />
+                      {masteredInDeck}/{deck.words.length} {deck.unitNoun || '字'}
+                    </span>
+                  </div>
+                  <div className="deck-mini-track" aria-hidden="true">
+                    <div
+                      className="deck-mini-fill"
+                      style={{ transform: `scaleX(${ratio})` }}
+                    />
+                  </div>
+                </button>
+              )
+            })}
+          </div>
+
+          <div className="filter-bar">
+            <div className="category-pills" role="group" aria-label="分類篩選">
+              {activeDeck.filters.map((flt) => (
+                <button
+                  key={flt.id}
+                  type="button"
+                  className={`pill-btn ${category === flt.id ? 'is-active' : ''}`}
+                  onClick={() => setCategory(flt.id)}
+                >
+                  {flt.label}
+                </button>
+              ))}
+            </div>
+
+            <div className="filter-actions">
+              <select
+                className="unit-select"
+                aria-label="選擇學習單元"
+                value={unit}
+                onChange={(e) => setUnit(e.target.value)}
+              >
+                <option value="all">全部單元（{activeDeck.words.length} 字）</option>
+                {deckUnits.map((u) => (
+                  <option key={u.id} value={String(u.id)}>
+                    {u.label}
+                  </option>
+                ))}
+              </select>
+
+              <button
+                type="button"
+                className={`review-toggle ${reviewOnly ? 'is-active' : ''}`}
+                onClick={() => setReviewOnly((v) => !v)}
+              >
+                <Bookmark size={15} />
+                只看待複習 ({totalReviewCount})
+              </button>
+            </div>
+          </div>
+
+          {reviewOnly && (
+            <div
+              className="review-subtabs"
+              role="tablist"
+              aria-label="待複習分類"
+            >
+              <button
+                type="button"
+                role="tab"
+                aria-selected={reviewTab === 'words'}
+                className={`review-subtab ${reviewTab === 'words' ? 'is-active' : ''}`}
+                onClick={() => setReviewTab('words')}
+              >
+                <span>待複習單字</span>
+                <span className="deck-count">{reviewWordsList.length} 字</span>
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected={reviewTab === 'phrases'}
+                className={`review-subtab ${reviewTab === 'phrases' ? 'is-active' : ''}`}
+                onClick={() => setReviewTab('phrases')}
+              >
+                <span>待複習片語</span>
+                <span className="deck-count">{reviewPhrasesList.length} 組</span>
+              </button>
+            </div>
+          )}
+        </>
+      )}
+
+      <main>
+        {mode === 'flashcards' && (
+          <FlashcardStage
+            words={filteredWords}
+            filterKey={`${deckId}-${category}-${unit}-${reviewOnly}-${reviewTab}`}
+            wordStatus={progress.wordStatus}
+            onMarkStatus={recordPractice}
+          />
+        )}
+
+        {mode === 'quiz' && (
+          <QuizStage
+            words={filteredWords}
+            allWords={
+              reviewOnly && reviewTab === 'phrases'
+                ? [...reviewPhrasesList, ...activeDeck.words]
+                : [...(progress.customWords || []), ...activeDeck.words]
+            }
+            filterKey={`${deckId}-${category}-${unit}-${reviewOnly}-${reviewTab}`}
+            bestCombo={progress.bestCombo}
+            onRecordPractice={recordPractice}
+            onComboUpdate={updateBestCombo}
+          />
+        )}
+
+        {mode === 'wordbook' && (
+          <WordbookList
+            words={filteredWords}
+            wordStatus={progress.wordStatus}
+          />
+        )}
+
+        {mode === 'part5' && (
+          <Part5Stage
+            allLibraryWords={allLibraryWords}
+            wordStatus={progress.wordStatus}
+            reviewPhrases={progress.reviewPhrases}
+            onRecordPractice={recordPractice}
+            onSetCompleted={recordPart5SetCompleted}
+            onToggleWordReview={toggleWordReview}
+            onTogglePhraseReview={togglePhraseReview}
+          />
+        )}
+      </main>
+
+      <footer className="app-footer">
+        <span>
+          字庫來源：
+          <a
+            href={VOCAB_SOURCE_META.url}
+            target="_blank"
+            rel="noreferrer"
+            className="ghost-link"
+          >
+            {VOCAB_SOURCE_META.name}
+          </a>
+          （{VOCAB_SOURCE_META.authors} · {VOCAB_SOURCE_META.license}）· 進度自動儲存在本機瀏覽器
+        </span>
+        <button
+          type="button"
+          className="ghost-link"
+          onClick={resetProgress}
+        >
+          重設學習紀錄
+        </button>
+      </footer>
+    </div>
+  )
+}

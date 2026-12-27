@@ -1,0 +1,557 @@
+[
+  {
+    "id": "p5-s3-101",
+    "number": 101,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "The external audit team examined every ledger entry _______ to verify compliance with tax regulations.",
+    "options": ["thorough", "thoroughness", "thoroughly", "more thorough"],
+    "answerIndex": 2,
+    "translation": "外部稽核團隊徹底檢查了每一筆分類帳紀錄，以確認符合稅務法規。",
+    "explanation": "空格修飾前面的動詞片語 examined every ledger entry，需使用副詞形式，故選 (C) thoroughly（徹底地）。",
+    "phrases": [
+      {
+        "id": "phr-s3-compliance-with",
+        "phrase": "compliance with",
+        "meaning": "遵守、符合（法規／標準）",
+        "example": "The external audit team examined every ledger entry thoroughly to verify compliance with tax regulations.",
+        "exampleZh": "外部稽核團隊徹底檢查了每一筆分類帳紀錄，以確認符合稅務法規。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s3-102",
+    "number": 102,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Before signing the multi-year supply agreement, the procurement officer asked legal counsel to _______ the liability clause.",
+    "options": ["compile", "scrutinize", "delegate", "disperse"],
+    "answerIndex": 1,
+    "translation": "在簽署多年期供貨協議之前，採購專員請法務顧問仔細審查責任條款。",
+    "explanation": "scrutinize 意為「仔細審查、嚴格檢視」，符合法務審閱合約責任條款（liability clause）的語境。compile（編纂）、delegate（委派）、disperse（分散）皆不合句意，故選 (B)。",
+    "vocabItems": [
+      { "word": "compile", "partOfSpeech": "v.", "meaning": "編纂、彙整" },
+      { "word": "scrutinize", "partOfSpeech": "v.", "meaning": "仔細審查、嚴格檢視" },
+      { "word": "delegate", "partOfSpeech": "v.", "meaning": "委派、授權" },
+      { "word": "disperse", "partOfSpeech": "v.", "meaning": "分散、驅散" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s3-liability-clause",
+        "phrase": "liability clause",
+        "meaning": "責任條款",
+        "example": "Before signing the multi-year supply agreement, the procurement officer asked legal counsel to scrutinize the liability clause.",
+        "exampleZh": "在簽署多年期供貨協議之前，採購專員請法務顧問仔細審查責任條款。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s3-103",
+    "number": 103,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "_______ unforeseen fluctuations in raw material prices, the vendor agreed to honor the quoted rates through December.",
+    "options": ["Even though", "Whereas", "Provided that", "Notwithstanding"],
+    "answerIndex": 3,
+    "translation": "儘管原料價格出現未預期的波動，該供應商仍同意在十二月底前維持原報價。",
+    "explanation": "空格後接名詞片語 unforeseen fluctuations in raw material prices（非完整子句），且前後語意為讓步關係「儘管……仍……」，故選介系詞 (D) Notwithstanding。其餘三個選項皆為連接詞，後須接完整子句。",
+    "phrases": [
+      {
+        "id": "phr-s3-honor-quoted-rates",
+        "phrase": "honor the quoted rates",
+        "meaning": "維持／履行原報價費率",
+        "example": "Notwithstanding unforeseen fluctuations in raw material prices, the vendor agreed to honor the quoted rates through December.",
+        "exampleZh": "儘管原料價格出現未預期的波動，該供應商仍同意在十二月底前維持原報價。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s3-104",
+    "number": 104,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Discrepancies discovered during the internal _______ must be reported directly to the chief financial officer.",
+    "options": ["inspection", "inspect", "inspector", "inspected"],
+    "answerIndex": 0,
+    "translation": "在內部稽查期間發現的帳目差異，必須直接呈報給財務長。",
+    "explanation": "空格位於定冠詞 the 與形容詞 internal 之後，需填入表示事件或程序的名詞，故選 (A) inspection（稽查、檢驗）。(C) inspector 指「稽查員」，不合 during the internal ... 的語意。",
+    "phrases": [
+      {
+        "id": "phr-s3-report-directly-to",
+        "phrase": "report ... directly to",
+        "meaning": "直接向……呈報……",
+        "example": "Discrepancies discovered during the internal inspection must be reported directly to the chief financial officer.",
+        "exampleZh": "在內部稽查期間發現的帳目差異，必須直接呈報給財務長。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s3-105",
+    "number": 105,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "The board convened an emergency session to address the sudden _______ in third-quarter operating revenue.",
+    "options": ["surplus", "incentive", "shortfall", "endorsement"],
+    "answerIndex": 2,
+    "translation": "董事會召開緊急會議，以因應第三季營業收入突然出現的短缺。",
+    "explanation": "convened an emergency session（召開緊急會議）顯示面臨負面財務狀況，shortfall 意為「短缺、虧空、未達預期額」，最符合句意，故選 (C)。surplus（盈餘）、incentive（誘因）、endorsement（背書）皆不符。",
+    "vocabItems": [
+      { "word": "surplus", "partOfSpeech": "n.", "meaning": "盈餘、順差" },
+      { "word": "incentive", "partOfSpeech": "n.", "meaning": "誘因、獎勵" },
+      { "word": "shortfall", "partOfSpeech": "n.", "meaning": "短缺、虧空" },
+      { "word": "endorsement", "partOfSpeech": "n.", "meaning": "背書、認可" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s3-convene-session",
+        "phrase": "convene a session",
+        "meaning": "召開會議",
+        "example": "The board convened an emergency session to address the sudden shortfall in third-quarter operating revenue.",
+        "exampleZh": "董事會召開緊急會議，以因應第三季營業收入突然出現的短缺。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s3-106",
+    "number": 106,
+    "category": "tense",
+    "categoryLabel": "時態語態",
+    "sentence": "Had the finance committee _______ the risk assessment earlier, the firm could have avoided the currency loss.",
+    "options": ["conducts", "conducting", "to conduct", "conducted"],
+    "answerIndex": 3,
+    "translation": "倘若財務委員會早點進行風險評估，公司本來可以避免這筆匯兌損失。",
+    "explanation": "本句為與過去事實相反的假設語氣倒裝句（省略 If，將 Had 移至句首：Had + S + p.p., S + could have + p.p.），因此空格需填入過去分詞 (D) conducted。",
+    "phrases": [
+      {
+        "id": "phr-s3-risk-assessment",
+        "phrase": "conduct a risk assessment",
+        "meaning": "進行風險評估",
+        "example": "Had the finance committee conducted the risk assessment earlier, the firm could have avoided the currency loss.",
+        "exampleZh": "倘若財務委員會早點進行風險評估，公司本來可以避免這筆匯兌損失。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s3-107",
+    "number": 107,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "All capital expenditures exceeding $25,000 require formal authorization _______ the executive vice president.",
+    "options": ["among", "from", "onto", "toward"],
+    "answerIndex": 1,
+    "translation": "所有超過兩萬五千美元的資本支出，都必須取得執行副總裁的正式授權。",
+    "explanation": "authorization from + 授權者 表示「來自某人的授權／核准」，為多益高頻介系詞搭配，故選 (B) from。",
+    "phrases": [
+      {
+        "id": "phr-s3-capital-expenditures",
+        "phrase": "capital expenditures",
+        "meaning": "資本支出",
+        "example": "All capital expenditures exceeding $25,000 require formal authorization from the executive vice president.",
+        "exampleZh": "所有超過兩萬五千美元的資本支出，都必須取得執行副總裁的正式授權。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s3-108",
+    "number": 108,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "The newly ratified procurement policy establishes _______ guidelines for evaluating overseas subcontractors.",
+    "options": ["stringent", "stringently", "stringency", "more stringently"],
+    "answerIndex": 0,
+    "translation": "新批准的採購政策為評估海外分包商訂定了嚴格的準則。",
+    "explanation": "空格位於複數名詞 guidelines 之前，需使用形容詞修飾名詞，故選 (A) stringent（嚴格的、嚴密的）。"
+  },
+  {
+    "id": "p5-s3-109",
+    "number": 109,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Because several invoices lacked proper documentation, the accounting manager decided to _______ payment until verification was complete.",
+    "options": ["accelerate", "disclose", "reconcile", "withhold"],
+    "answerIndex": 3,
+    "translation": "由於幾張發票缺乏妥善的證明文件，會計經理決定在核實完成前暫緩付款。",
+    "explanation": "withhold payment 意為「暫緩付款、扣留款項」，符合發票文件不齊全而等待核實的情境，故選 (D)。accelerate（加速）、disclose（揭露）、reconcile（核對帳目）皆不合句意。",
+    "vocabItems": [
+      { "word": "accelerate", "partOfSpeech": "v.", "meaning": "加速、提前" },
+      { "word": "disclose", "partOfSpeech": "v.", "meaning": "揭露、公開" },
+      { "word": "reconcile", "partOfSpeech": "v.", "meaning": "核對（帳目）、調解" },
+      { "word": "withhold", "partOfSpeech": "v.", "meaning": "暫扣、保留不給" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s3-withhold-payment",
+        "phrase": "withhold payment",
+        "meaning": "暫緩付款、扣留款項",
+        "example": "Because several invoices lacked proper documentation, the accounting manager decided to withhold payment until verification was complete.",
+        "exampleZh": "由於幾張發票缺乏妥善的證明文件，會計經理決定在核實完成前暫緩付款。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s3-110",
+    "number": 110,
+    "category": "pronoun",
+    "categoryLabel": "代名詞",
+    "sentence": "The procurement team will award the annual maintenance contract to _______ submits the most cost-effective proposal.",
+    "options": ["whoever's", "whoever", "whomever", "whom"],
+    "answerIndex": 1,
+    "translation": "採購團隊將把年度維護合約授予提出最具成本效益方案的任何一方。",
+    "explanation": "介系詞 to 後方接一個名詞子句作受詞，該複合關係代名詞在子句中擔任動詞 submits 的主詞，因此需用主格 (B) whoever（無論誰）。",
+    "phrases": [
+      {
+        "id": "phr-s3-award-contract",
+        "phrase": "award a contract to",
+        "meaning": "將合約授予……",
+        "example": "The procurement team will award the annual maintenance contract to whoever submits the most cost-effective proposal.",
+        "exampleZh": "採購團隊將把年度維護合約授予提出最具成本效益方案的任何一方。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s3-111",
+    "number": 111,
+    "category": "tense",
+    "categoryLabel": "時態語態",
+    "sentence": "By the close of the fiscal year next month, all regional subsidiaries _______ to the unified accounting software.",
+    "options": ["have migrated", "are migrating", "will have been migrated", "were migrated"],
+    "answerIndex": 2,
+    "translation": "在下個月財年結束前，所有區域子公司都將已完成移轉至統一的會計軟體。",
+    "explanation": "By the close of the fiscal year next month 表示「到未來某時間點之前」，須搭配未來完成式；且子公司是「被移轉」至新軟體，需用被動語態，故選 (C) will have been migrated。"
+  },
+  {
+    "id": "p5-s3-112",
+    "number": 112,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Quarterly earnings exceeded analysts’ projections, _______ boosting investor confidence ahead of the annual summit.",
+    "options": ["consequently", "consequence", "consequent", "consequential"],
+    "answerIndex": 0,
+    "translation": "季度盈餘超出分析師預期，進而在年度高峰會前提升了投資人信心。",
+    "explanation": "空格修飾後方的分詞片語 boosting investor confidence，說明前面結果所帶來的影響，需使用副詞 (A) consequently（因此、隨之）。",
+    "phrases": [
+      {
+        "id": "phr-s3-exceed-projections",
+        "phrase": "exceed projections",
+        "meaning": "超出預期／預測",
+        "example": "Quarterly earnings exceeded analysts’ projections, consequently boosting investor confidence ahead of the annual summit.",
+        "exampleZh": "季度盈餘超出分析師預期，進而在年度高峰會前提升了投資人信心。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s3-113",
+    "number": 113,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Every participant in the executive briefing must sign a non-disclosure agreement to safeguard _______ financial data.",
+    "options": ["obsolete", "proprietary", "lenient", "tentative"],
+    "answerIndex": 1,
+    "translation": "高階主管簡報的每位與會者都必須簽署保密協議，以保護專有財務資料。",
+    "explanation": "proprietary 指「專有的、受專有權保護的（商業機密）」，常與 data、technology 或 information 搭配，符合簽署保密協議（non-disclosure agreement）的目的，故選 (B)。",
+    "vocabItems": [
+      { "word": "obsolete", "partOfSpeech": "adj.", "meaning": "過時的、淘汰的" },
+      { "word": "proprietary", "partOfSpeech": "adj.", "meaning": "專有的、專屬的" },
+      { "word": "lenient", "partOfSpeech": "adj.", "meaning": "寬鬆的、寬容的" },
+      { "word": "tentative", "partOfSpeech": "adj.", "meaning": "暫定的、試探性的" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s3-non-disclosure-agreement",
+        "phrase": "non-disclosure agreement",
+        "meaning": "保密協議（NDA）",
+        "example": "Every participant in the executive briefing must sign a non-disclosure agreement to safeguard proprietary financial data.",
+        "exampleZh": "高階主管簡報的每位與會者都必須簽署保密協議，以保護專有財務資料。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s3-114",
+    "number": 114,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "_______ the merger terms are finalized by Friday, the executive board will issue a joint press release on Monday morning.",
+    "options": ["Owing to", "Regardless of", "In case of", "Assuming that"],
+    "answerIndex": 3,
+    "translation": "假設合併條款能在週五前敲定，執行董事會將於週一上午發布聯合新聞稿。",
+    "explanation": "空格後接完整子句 the merger terms are finalized by Friday，表達假設條件「假設……」，故選從屬連接詞片語 (D) Assuming that。其餘三個皆為介系詞片語，後接名詞。",
+    "phrases": [
+      {
+        "id": "phr-s3-issue-press-release",
+        "phrase": "issue a press release",
+        "meaning": "發布新聞稿",
+        "example": "Assuming that the merger terms are finalized by Friday, the executive board will issue a joint press release on Monday morning.",
+        "exampleZh": "假設合併條款能在週五前敲定，執行董事會將於週一上午發布聯合新聞稿。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s3-115",
+    "number": 115,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Senior partners expressed strong _______ regarding the proposed restructuring of the European division.",
+    "options": ["reserve", "reserved", "reservations", "reservedly"],
+    "answerIndex": 2,
+    "translation": "資深合夥人對歐洲部門擬議的重組方案表達了強烈的保留意見。",
+    "explanation": "動詞 expressed 與形容詞 strong 後需接名詞作受詞，express reservations regarding ... 為固定搭配，意為「對……表達保留意見／疑慮」，故選 (C) reservations。",
+    "phrases": [
+      {
+        "id": "phr-s3-express-reservations",
+        "phrase": "express reservations regarding",
+        "meaning": "對……表達保留意見／疑慮",
+        "example": "Senior partners expressed strong reservations regarding the proposed restructuring of the European division.",
+        "exampleZh": "資深合夥人對歐洲部門擬議的重組方案表達了強烈的保留意見。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s3-116",
+    "number": 116,
+    "category": "pronoun",
+    "categoryLabel": "代名詞",
+    "sentence": "The revised vendor contract differs substantially from _______ negotiated during last year’s procurement cycle.",
+    "options": ["the one", "those", "it", "what"],
+    "answerIndex": 0,
+    "translation": "修訂後的供應商合約與去年採購週期中所談判的那一份有相當大的差異。",
+    "explanation": "空格用來代替前面提到的單數可數名詞 contract（並有後方分詞片語 negotiated ... 修飾），在比較結構中代替單數特定名詞時須用 (A) the one。it 不可後接修飾語，those 用於複數名詞。"
+  },
+  {
+    "id": "p5-s3-117",
+    "number": 117,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "During the budget review, department heads were asked to _______ unnecessary travel expenses for the upcoming quarter.",
+    "options": ["inflate", "subsidize", "curtail", "initiate"],
+    "answerIndex": 2,
+    "translation": "在預算審查期間，各部門主管被要求削減下一季不必要的差旅支出。",
+    "explanation": "curtail 意為「削減、縮減（開支或活動）」，與 unnecessary travel expenses 最搭配，故選 (C)。inflate（膨脹／抬高）、subsidize（補貼）、initiate（啟動）皆不合句意。",
+    "vocabItems": [
+      { "word": "inflate", "partOfSpeech": "v.", "meaning": "膨脹、抬高（價格／費用）" },
+      { "word": "subsidize", "partOfSpeech": "v.", "meaning": "補貼、資助" },
+      { "word": "curtail", "partOfSpeech": "v.", "meaning": "削減、縮減" },
+      { "word": "initiate", "partOfSpeech": "v.", "meaning": "啟動、發起" }
+    ]
+  },
+  {
+    "id": "p5-s3-118",
+    "number": 118,
+    "category": "tense",
+    "categoryLabel": "時態語態",
+    "sentence": "While the external auditors _______ the inventory ledger, the warehouse supervisor remained on site to answer questions.",
+    "options": ["inspect", "were inspecting", "have inspected", "will inspect"],
+    "answerIndex": 1,
+    "translation": "在外部稽核人員查核庫存分類帳期間，倉庫主管全程留在現場回答問題。",
+    "explanation": "主要子句為過去式 remained，While 引導「在過去某段時間正持續進行的動作」，因此需用過去進行式 (B) were inspecting。"
+  },
+  {
+    "id": "p5-s3-119",
+    "number": 119,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "To maintain _______ in public bidding, all sealed proposals are opened simultaneously before an oversight panel.",
+    "options": ["impartial", "impartially", "impart", "impartiality"],
+    "answerIndex": 3,
+    "translation": "為了在公開招標中維持公正性，所有密封標書都會在監督小組面前同時拆封。",
+    "explanation": "及物動詞 maintain 後需接名詞作受詞，表示「公正性、不偏不倚」，故選名詞 (D) impartiality。",
+    "phrases": [
+      {
+        "id": "phr-s3-public-bidding",
+        "phrase": "public bidding",
+        "meaning": "公開招標",
+        "example": "To maintain impartiality in public bidding, all sealed proposals are opened simultaneously before an oversight panel.",
+        "exampleZh": "為了在公開招標中維持公正性，所有密封標書都會在監督小組面前同時拆封。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s3-120",
+    "number": 120,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Failure to deliver the components by the stipulated deadline constitutes a material _______ of the purchasing contract.",
+    "options": ["breach", "remittance", "margin", "collateral"],
+    "answerIndex": 0,
+    "translation": "未能在約定截止日期前交付零組件，即構成採購合約的重大違約。",
+    "explanation": "a material breach of contract 為法律與採購合約常見術語，意為「重大違約」，故選 (A) breach。remittance（匯款）、margin（利潤率）、collateral（擔保品）皆不符。",
+    "vocabItems": [
+      { "word": "breach", "partOfSpeech": "n.", "meaning": "違約、違反" },
+      { "word": "remittance", "partOfSpeech": "n.", "meaning": "匯款、匯寄款項" },
+      { "word": "margin", "partOfSpeech": "n.", "meaning": "利潤率、邊際空間" },
+      { "word": "collateral", "partOfSpeech": "n.", "meaning": "抵押品、擔保品" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s3-breach-of-contract",
+        "phrase": "breach of contract",
+        "meaning": "違約",
+        "example": "Failure to deliver the components by the stipulated deadline constitutes a material breach of the purchasing contract.",
+        "exampleZh": "未能在約定截止日期前交付零組件，即構成採購合約的重大違約。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s3-121",
+    "number": 121,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "_______ the board’s approval of the acquisition, the legal department will begin drafting the definitive merger agreement.",
+    "options": ["Except for", "Contrary to", "Pending", "Unlike"],
+    "answerIndex": 2,
+    "translation": "在等待董事會核准收購案期間，法務部門將著手草擬最終合併協議。",
+    "explanation": "Pending 作介系詞時意為「在等待……期間、直到……為止」，常用於商務與法律情境（Pending approval），故選 (C)。"
+  },
+  {
+    "id": "p5-s3-122",
+    "number": 122,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "A _______ review of last year’s tax filings revealed several deductible expenses that had been overlooked.",
+    "options": ["retrospect", "retrospective", "retrospectively", "retrospection"],
+    "answerIndex": 1,
+    "translation": "對去年報稅資料的回顧性審查，發現了數筆先前被忽略的可扣抵費用。",
+    "explanation": "空格位於冠詞 A 與名詞 review 之間，需用形容詞修飾名詞，故選 (B) retrospective（回顧性的、追溯的）。"
+  },
+  {
+    "id": "p5-s3-123",
+    "number": 123,
+    "category": "pronoun",
+    "categoryLabel": "代名詞",
+    "sentence": "The chief operating officer insisted on reviewing every line item of the procurement budget _______.",
+    "options": ["she", "her", "hers", "herself"],
+    "answerIndex": 3,
+    "translation": "營運長堅持親自審閱採購預算中的每一個細項。",
+    "explanation": "句尾用反身代名詞作同位語強調主詞「親自、本人」，營運長為單數，此處選項對應女性反身代名詞 (D) herself。"
+  },
+  {
+    "id": "p5-s3-124",
+    "number": 124,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "The consulting firm was hired to _______ redundant workflows and eliminate bottlenecks in invoice processing.",
+    "options": ["streamline", "forfeit", "stipulate", "liquidate"],
+    "answerIndex": 0,
+    "translation": "這家顧問公司受聘前來精簡冗餘的工作流程，並消除發票處理中的瓶頸。",
+    "explanation": "streamline 意為「精簡、使效率化」，常搭配 workflows、operations 或 processes，最符合消除瓶頸的句意，故選 (A)。forfeit（喪失）、stipulate（規定）、liquidate（清算）皆不合句意。",
+    "vocabItems": [
+      { "word": "streamline", "partOfSpeech": "v.", "meaning": "精簡、使效率化" },
+      { "word": "forfeit", "partOfSpeech": "v.", "meaning": "喪失、被沒收" },
+      { "word": "stipulate", "partOfSpeech": "v.", "meaning": "明文規定、約定" },
+      { "word": "liquidate", "partOfSpeech": "v.", "meaning": "清算、變現" }
+    ]
+  },
+  {
+    "id": "p5-s3-125",
+    "number": 125,
+    "category": "tense",
+    "categoryLabel": "時態語態",
+    "sentence": "The updated compliance policy requires that all corporate credit card receipts _______ within five business days.",
+    "options": ["are submitted", "be submitted", "will be submitted", "have been submitted"],
+    "answerIndex": 1,
+    "translation": "更新後的合規政策規定，所有公司信用卡收據都必須在五個工作日內提交。",
+    "explanation": "requires（要求）後的 that 子句使用假設語氣（省略 should + 原形動詞），且收據為「被提交」，因此需用被動原形 (B) be submitted。"
+  },
+  {
+    "id": "p5-s3-126",
+    "number": 126,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Without accurate sales forecasts, the purchasing department cannot make _______ decisions about bulk raw material orders.",
+    "options": ["inform", "information", "informatively", "informed"],
+    "answerIndex": 3,
+    "translation": "如果沒有準確的銷售預測，採購部門就無法針對大宗原料訂單做出明智的決策。",
+    "explanation": "空格修飾名詞 decisions，形容詞 informed（有根據的、明智的）與 decisions 構成常見商務搭配 make informed decisions，故選 (D)。",
+    "phrases": [
+      {
+        "id": "phr-s3-informed-decisions",
+        "phrase": "make informed decisions",
+        "meaning": "做出明智／有根據的決策",
+        "example": "Without accurate sales forecasts, the purchasing department cannot make informed decisions about bulk raw material orders.",
+        "exampleZh": "如果沒有準確的銷售預測，採購部門就無法針對大宗原料訂單做出明智的決策。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s3-127",
+    "number": 127,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "The quarterly dividend payout will be distributed _______ the terms outlined in the revised shareholder charter.",
+    "options": ["in accordance with", "in addition to", "on behalf of", "as opposed to"],
+    "answerIndex": 0,
+    "translation": "季度股利發放將依照修訂後股東章程所載明的條款進行分配。",
+    "explanation": "in accordance with 意為「依照、根據（規定、條款、法規）」，與 the terms outlined in ... 最搭配，故選 (A)。",
+    "phrases": [
+      {
+        "id": "phr-s3-in-accordance-with",
+        "phrase": "in accordance with",
+        "meaning": "依照、根據（條款／規定）",
+        "example": "The quarterly dividend payout will be distributed in accordance with the terms outlined in the revised shareholder charter.",
+        "exampleZh": "季度股利發放將依照修訂後股東章程所載明的條款進行分配。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s3-128",
+    "number": 128,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Because the supplier failed to meet quality benchmarks twice, the procurement director decided to _______ the contract.",
+    "options": ["amortize", "convene", "terminate", "underwrite"],
+    "answerIndex": 2,
+    "translation": "由於該供應商兩度未能達到品質基準，採購總監決定終止合約。",
+    "explanation": "terminate the contract 表示「終止／解除合約」，符合供應商屢次未達標後的處置方式，故選 (C)。amortize（攤銷）、convene（召開）、underwrite（承保／承銷）皆不合句意。",
+    "vocabItems": [
+      { "word": "amortize", "partOfSpeech": "v.", "meaning": "攤銷、分期償還" },
+      { "word": "convene", "partOfSpeech": "v.", "meaning": "召開、召集" },
+      { "word": "terminate", "partOfSpeech": "v.", "meaning": "終止、結束" },
+      { "word": "underwrite", "partOfSpeech": "v.", "meaning": "承保、承銷" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s3-terminate-contract",
+        "phrase": "terminate the contract",
+        "meaning": "終止合約",
+        "example": "Because the supplier failed to meet quality benchmarks twice, the procurement director decided to terminate the contract.",
+        "exampleZh": "由於該供應商兩度未能達到品質基準，採購總監決定終止合約。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s3-129",
+    "number": 129,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "New procurement guidelines were introduced to strengthen financial _______ across all regional offices.",
+    "options": ["accountable", "accountability", "accountably", "accountant"],
+    "answerIndex": 1,
+    "translation": "新的採購準則旨在強化所有區域辦公室的財務問責機制。",
+    "explanation": "形容詞 financial 後需接名詞作 strengthen 的受詞，表示「問責性、責任歸屬」，故選 (B) accountability。(D) accountant 指「會計師」，不合 financial ... across all regional offices 的語意。",
+    "phrases": [
+      {
+        "id": "phr-s3-financial-accountability",
+        "phrase": "financial accountability",
+        "meaning": "財務問責／財務責任歸屬",
+        "example": "New procurement guidelines were introduced to strengthen financial accountability across all regional offices.",
+        "exampleZh": "新的採購準則旨在強化所有區域辦公室的財務問責機制。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s3-130",
+    "number": 130,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "At the executive retreat, the CEO presented a comprehensive _______ outlining the company’s five-year expansion goals.",
+    "options": ["deduction", "inventory", "grievance", "blueprint"],
+    "answerIndex": 3,
+    "translation": "在高階主管策略會議上，執行長提出了一份詳盡的發展藍圖，概述公司未來五年的擴張目標。",
+    "explanation": "blueprint 在企業策略語境中指「藍圖、長期發展規劃」，最符合 presented ... outlining the company's five-year expansion goals，故選 (D)。deduction（扣除額）、inventory（庫存）、grievance（申訴、不滿）皆不合句意。",
+    "vocabItems": [
+      { "word": "deduction", "partOfSpeech": "n.", "meaning": "扣除額、減免" },
+      { "word": "inventory", "partOfSpeech": "n.", "meaning": "庫存、盤點清單" },
+      { "word": "grievance", "partOfSpeech": "n.", "meaning": "申訴、不滿" },
+      { "word": "blueprint", "partOfSpeech": "n.", "meaning": "藍圖、詳細規劃" }
+    ]
+  }
+]

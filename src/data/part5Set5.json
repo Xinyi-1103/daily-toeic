@@ -1,0 +1,575 @@
+[
+  {
+    "id": "p5-s5-101",
+    "number": 101,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Technicians on the night shift must calibrate the optical sensors _______ before restarting the automated assembly line.",
+    "options": ["precise", "precisely", "precision", "preciseness"],
+    "answerIndex": 1,
+    "translation": "夜班技術人員在重新啟動自動化裝配線之前，必須精確地校準光學感測器。",
+    "explanation": "空格修飾前面的及物動詞片語 calibrate the optical sensors（校準光學感測器），需要副詞形式，因此選 (B) precisely（精確地）。",
+    "phrases": [
+      {
+        "id": "phr-s5-assembly-line",
+        "phrase": "assembly line",
+        "meaning": "裝配線、生產線",
+        "example": "Technicians on the night shift must calibrate the optical sensors precisely before restarting the automated assembly line.",
+        "exampleZh": "夜班技術人員在重新啟動自動化裝配線之前，必須精確地校準光學感測器。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s5-102",
+    "number": 102,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "The IT infrastructure team plans to _______ all legacy customer databases to a secure cloud platform over the upcoming holiday weekend.",
+    "options": ["fabricate", "enclose", "migrate", "withhold"],
+    "answerIndex": 2,
+    "translation": "資訊基礎設施團隊計畫在即將到來的假日週末期間，將所有舊版客戶資料庫遷移至安全的雲端平台。",
+    "explanation": "migrate 意為「（系統、資料）遷移、轉移」，搭配資料庫與 cloud platform 最符合 IT 語境。fabricate（製造、編造）、enclose（隨函附上）、withhold（扣留）皆不合句意。",
+    "vocabItems": [
+      { "word": "fabricate", "partOfSpeech": "v.", "meaning": "製造、偽造、編造" },
+      { "word": "enclose", "partOfSpeech": "v.", "meaning": "隨函附上；圍住" },
+      { "word": "migrate", "partOfSpeech": "v.", "meaning": "遷移、轉移（系統或資料）" },
+      { "word": "withhold", "partOfSpeech": "v.", "meaning": "扣留、隱瞞" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s5-cloud-platform",
+        "phrase": "cloud platform",
+        "meaning": "雲端平台",
+        "example": "The IT infrastructure team plans to migrate all legacy customer databases to a secure cloud platform over the upcoming holiday weekend.",
+        "exampleZh": "資訊基礎設施團隊計畫在即將到來的假日週末期間，將所有舊版客戶資料庫遷移至安全的雲端平台。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s5-103",
+    "number": 103,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "_______ a minor power fluctuation in Building B, all quality assurance tests proceeded without interruption.",
+    "options": ["Although", "Whereas", "Even if", "Despite"],
+    "answerIndex": 3,
+    "translation": "儘管 B 棟出現輕微的電力波動，所有品質保證測試仍不間斷地順利進行。",
+    "explanation": "空格後接名詞片語 a minor power fluctuation in Building B，而非完整子句，且句意表達讓步轉折「儘管」，因此需選介系詞 (D) Despite。其餘三個選項皆為連接詞，後須接完整子句。",
+    "phrases": [
+      {
+        "id": "phr-s5-without-interruption",
+        "phrase": "without interruption",
+        "meaning": "不間斷地、未受干擾地",
+        "example": "Despite a minor power fluctuation in Building B, all quality assurance tests proceeded without interruption.",
+        "exampleZh": "儘管 B 棟出現輕微的電力波動，所有品質保證測試仍不間斷地順利進行。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s5-104",
+    "number": 104,
+    "category": "tense",
+    "categoryLabel": "時態語態",
+    "sentence": "Our research and development division _______ a working prototype of the solid-state battery at next month's industry expo.",
+    "options": ["will unveil", "unveiled", "was unveiling", "has been unveiled"],
+    "answerIndex": 0,
+    "translation": "我們的研發部門將於下個月的產業博覽會上公開展示固態電池的可運作原型機。",
+    "explanation": "句尾有明確未來時間標記 next month's industry expo，且主詞 Our research and development division 主動執行公開動作，故選未來簡單式 (A) will unveil。",
+    "phrases": [
+      {
+        "id": "phr-s5-working-prototype",
+        "phrase": "working prototype",
+        "meaning": "可運作的原型機",
+        "example": "Our research and development division will unveil a working prototype of the solid-state battery at next month's industry expo.",
+        "exampleZh": "我們的研發部門將於下個月的產業博覽會上公開展示固態電池的可運作原型機。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s5-105",
+    "number": 105,
+    "category": "pronoun",
+    "categoryLabel": "代名詞",
+    "sentence": "Every software engineer assigned to the cybersecurity audit must update _______ access credentials prior to logging into the staging server.",
+    "options": ["they", "them", "their", "theirs"],
+    "answerIndex": 2,
+    "translation": "每位被指派參與資安稽核的軟體工程師，在登入預備伺服器前都必須更新自己的存取憑證。",
+    "explanation": "空格位於名詞片語 access credentials 之前，需使用所有格代名詞修飾名詞，故選 (C) their（現代商務英語常以中性單數 their 搭配 Every... 等不指定性別的單數主詞）。",
+    "phrases": [
+      {
+        "id": "phr-s5-access-credentials",
+        "phrase": "access credentials",
+        "meaning": "存取憑證、登入權限資訊",
+        "example": "Every software engineer assigned to the cybersecurity audit must update their access credentials prior to logging into the staging server.",
+        "exampleZh": "每位被指派參與資安稽核的軟體工程師，在登入預備伺服器前都必須更新自己的存取憑證。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s5-106",
+    "number": 106,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "The semiconductor plant earned international recognition for its _______ in reducing wafer defects during high-volume production.",
+    "options": ["consistent", "consistently", "consistencies", "consistency"],
+    "answerIndex": 3,
+    "translation": "該半導體廠因在大批量生產期間穩定降低晶圓瑕疵而獲得國際肯定。",
+    "explanation": "所有格代名詞 its 之後需接名詞；表示「穩定性、一致性」的抽象特質時，使用不可數單數名詞最為自然，故選 (D) consistency。",
+    "phrases": [
+      {
+        "id": "phr-s5-high-volume-production",
+        "phrase": "high-volume production",
+        "meaning": "大批量生產",
+        "example": "The semiconductor plant earned international recognition for its consistency in reducing wafer defects during high-volume production.",
+        "exampleZh": "該半導體廠因在大批量生產期間穩定降低晶圓瑕疵而獲得國際肯定。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s5-107",
+    "number": 107,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Please verify that the newly ordered barcode scanners are fully _______ with our existing inventory management software.",
+    "options": ["courteous", "compatible", "lenient", "tentative"],
+    "answerIndex": 1,
+    "translation": "請確認新訂購的條碼掃描器與我們現有的庫存管理軟體完全相容。",
+    "explanation": "be compatible with 為 IT 與硬體採購高頻搭配詞，表示「與……相容」。courteous（有禮貌的）、lenient（寬鬆的）、tentative（暫定的）皆不合語意。",
+    "vocabItems": [
+      { "word": "courteous", "partOfSpeech": "adj.", "meaning": "有禮貌的、客氣的" },
+      { "word": "compatible", "partOfSpeech": "adj.", "meaning": "相容的（常接 with）" },
+      { "word": "lenient", "partOfSpeech": "adj.", "meaning": "寬容的、寬鬆的" },
+      { "word": "tentative", "partOfSpeech": "adj.", "meaning": "暫定的、試探性的" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s5-compatible-with",
+        "phrase": "be compatible with",
+        "meaning": "與……相容",
+        "example": "Please verify that the newly ordered barcode scanners are fully compatible with our existing inventory management software.",
+        "exampleZh": "請確認新訂購的條碼掃描器與我們現有的庫存管理軟體完全相容。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s5-108",
+    "number": 108,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "All precision-machined steel brackets must measure _______ the strict dimensional tolerances specified by the client.",
+    "options": ["within", "among", "beside", "until"],
+    "answerIndex": 0,
+    "translation": "所有精密加工的鋼製支架都必須符合客戶所規定的嚴格尺寸公差範圍內。",
+    "explanation": "固定搭配 within ... tolerances 表示「在……容許誤差（公差）範圍內」，符合製造業品管語意，故選 (A) within。",
+    "phrases": [
+      {
+        "id": "phr-s5-within-tolerances",
+        "phrase": "within tolerances",
+        "meaning": "在容許誤差（公差）範圍內",
+        "example": "All precision-machined steel brackets must measure within the strict dimensional tolerances specified by the client.",
+        "exampleZh": "所有精密加工的鋼製支架都必須符合客戶所規定的嚴格尺寸公差範圍內。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s5-109",
+    "number": 109,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Quality control inspectors immediately quarantined the _______ circuit boards to prevent them from reaching the packaging stage.",
+    "options": ["defective", "defect", "defectively", "defects"],
+    "answerIndex": 0,
+    "translation": "品管檢驗員立即隔離了有瑕疵的電路板，以防止它們進入包裝階段。",
+    "explanation": "空格位於定冠詞 the 與名詞片語 circuit boards 之間，需填入形容詞修飾 circuit boards，故選 (A) defective（有瑕疵的）。",
+    "phrases": [
+      {
+        "id": "phr-s5-quality-control",
+        "phrase": "quality control",
+        "meaning": "品質管制、品管",
+        "example": "Quality control inspectors immediately quarantined the defective circuit boards to prevent them from reaching the packaging stage.",
+        "exampleZh": "品管檢驗員立即隔離了有瑕疵的電路板，以防止它們進入包裝階段。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s5-110",
+    "number": 110,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "An unexpected _______ in the cooling unit forced the manufacturing facility to halt operations for nearly three hours.",
+    "options": ["credential", "endorsement", "itinerary", "malfunction"],
+    "answerIndex": 3,
+    "translation": "冷卻裝置發生突發故障，迫使該製造工廠暫停作業近三個小時。",
+    "explanation": "malfunction 意為「（機器或系統）故障、失靈」，與 cooling unit 及 halt operations 最為吻合。credential（憑證）、endorsement（認可）、itinerary（行程表）皆不符句意。",
+    "vocabItems": [
+      { "word": "credential", "partOfSpeech": "n.", "meaning": "憑證、資歷證明" },
+      { "word": "endorsement", "partOfSpeech": "n.", "meaning": "背書、認可" },
+      { "word": "itinerary", "partOfSpeech": "n.", "meaning": "行程表" },
+      { "word": "malfunction", "partOfSpeech": "n.", "meaning": "故障、失靈" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s5-halt-operations",
+        "phrase": "halt operations",
+        "meaning": "暫停作業／營運",
+        "example": "An unexpected malfunction in the cooling unit forced the manufacturing facility to halt operations for nearly three hours.",
+        "exampleZh": "冷卻裝置發生突發故障，迫使該製造工廠暫停作業近三個小時。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s5-111",
+    "number": 111,
+    "category": "tense",
+    "categoryLabel": "時態語態",
+    "sentence": "At the end of each production cycle, random samples from every batch _______ by laboratory specialists for tensile strength.",
+    "options": ["examine", "are examining", "are examined", "have examined"],
+    "answerIndex": 2,
+    "translation": "在每個生產週期結束時，實驗室專家都會對每批隨機抽取的樣本進行抗拉強度檢測。",
+    "explanation": "時間副詞片語 At the end of each production cycle 表示例行性動作，應用現在簡單式；且主詞 random samples 為被檢測的對象，需用被動語態，故選 (C) are examined。"
+  },
+  {
+    "id": "p5-s5-112",
+    "number": 112,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "The systems architect documented the network configuration _______ so that future engineers could troubleshoot issues without delay.",
+    "options": ["system", "systematically", "systematic", "systematize"],
+    "answerIndex": 1,
+    "translation": "系統架構師有系統地記錄了網路組態，以便日後的工程師能立即排除問題。",
+    "explanation": "空格修飾前面的動詞片語 documented the network configuration，需填入副詞，故選 (B) systematically（有系統地）。",
+    "phrases": [
+      {
+        "id": "phr-s5-without-delay",
+        "phrase": "without delay",
+        "meaning": "立即、毫不拖延地",
+        "example": "The systems architect documented the network configuration systematically so that future engineers could troubleshoot issues without delay.",
+        "exampleZh": "系統架構師有系統地記錄了網路組態，以便日後的工程師能立即排除問題。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s5-113",
+    "number": 113,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "The automated diagnostic tool can _______ minor fluctuations in voltage long before they damage sensitive laboratory instruments.",
+    "options": ["detect", "persuade", "renovate", "resign"],
+    "answerIndex": 0,
+    "translation": "這套自動化診斷工具能在電壓出現輕微波動並損壞精密實驗室儀器之前，就先行偵測出來。",
+    "explanation": "detect 意為「偵測、察覺」，符合診斷工具偵測電壓波動的語意。persuade（說服）、renovate（翻新）、resign（辭職）皆不合句意。",
+    "vocabItems": [
+      { "word": "detect", "partOfSpeech": "v.", "meaning": "偵測、察覺" },
+      { "word": "persuade", "partOfSpeech": "v.", "meaning": "說服" },
+      { "word": "renovate", "partOfSpeech": "v.", "meaning": "翻新、整修" },
+      { "word": "resign", "partOfSpeech": "v.", "meaning": "辭職" }
+    ]
+  },
+  {
+    "id": "p5-s5-114",
+    "number": 114,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "Production on the upgraded smart thermostat cannot begin _______ the materials engineering team signs off on the thermal safety report.",
+    "options": ["because of", "except for", "until", "during"],
+    "answerIndex": 2,
+    "translation": "在材料工程團隊核准熱安全報告之前，升級版智慧恆溫器的生產作業無法展開。",
+    "explanation": "空格後接完整子句 the materials engineering team signs off on the thermal safety report，且前面有否定詞 cannot，構成 not ... until（直到……才……）的句型，故選連接詞 (C) until。其餘三個選項皆為介系詞（片語），不可接子句。",
+    "phrases": [
+      {
+        "id": "phr-s5-sign-off-on",
+        "phrase": "sign off on",
+        "meaning": "核准、簽字同意",
+        "example": "Production on the upgraded smart thermostat cannot begin until the materials engineering team signs off on the thermal safety report.",
+        "exampleZh": "在材料工程團隊核准熱安全報告之前，升級版智慧恆溫器的生產作業無法展開。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s5-115",
+    "number": 115,
+    "category": "pronoun",
+    "categoryLabel": "代名詞",
+    "sentence": "The enterprise backup server is programmed to run a complete diagnostic check on _______ every Sunday at midnight.",
+    "options": ["it", "itself", "its", "them"],
+    "answerIndex": 1,
+    "translation": "這台企業備份伺服器經程式設定，會在每週日午夜對自身執行一次完整的診斷檢查。",
+    "explanation": "介系詞 on 的受詞與主詞 The enterprise backup server 為同一事物，需使用反身代名詞，故選 (B) itself。"
+  },
+  {
+    "id": "p5-s5-116",
+    "number": 116,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Before launching the wearable medical device, the R&D department must obtain regulatory _______ from the national health authority.",
+    "options": ["certify", "certified", "certification", "certifiably"],
+    "answerIndex": 2,
+    "translation": "在推出這款穿戴式醫療裝置前，研發部門必須取得國家衛生主管機關的法規認證。",
+    "explanation": "空格位於及物動詞 obtain 的受詞位置，且前方有形容詞 regulatory 修飾，需填入名詞，故選 (C) certification（認證）。",
+    "phrases": [
+      {
+        "id": "phr-s5-regulatory-certification",
+        "phrase": "regulatory certification",
+        "meaning": "法規認證",
+        "example": "Before launching the wearable medical device, the R&D department must obtain regulatory certification from the national health authority.",
+        "exampleZh": "在推出這款穿戴式醫療裝置前，研發部門必須取得國家衛生主管機關的法規認證。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s5-117",
+    "number": 117,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Full _______ with international cybersecurity standards is mandatory for all third-party vendors handling our proprietary firmware.",
+    "options": ["compliance", "hesitation", "hospitality", "gratitude"],
+    "answerIndex": 0,
+    "translation": "所有處理我們專有韌體的第三方供應商，都必須完全遵守國際網路安全標準。",
+    "explanation": "compliance with 為多益高頻搭配詞，意為「遵守、符合（規範或標準）」。hesitation（猶豫）、hospitality（款待）、gratitude（感激）皆不合句意。",
+    "vocabItems": [
+      { "word": "compliance", "partOfSpeech": "n.", "meaning": "遵守、合規（常接 with）" },
+      { "word": "hesitation", "partOfSpeech": "n.", "meaning": "猶豫、遲疑" },
+      { "word": "hospitality", "partOfSpeech": "n.", "meaning": "款待、好客" },
+      { "word": "gratitude", "partOfSpeech": "n.", "meaning": "感激、謝意" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s5-compliance-with",
+        "phrase": "compliance with",
+        "meaning": "遵守、符合……",
+        "example": "Full compliance with international cybersecurity standards is mandatory for all third-party vendors handling our proprietary firmware.",
+        "exampleZh": "所有處理我們專有韌體的第三方供應商，都必須完全遵守國際網路安全標準。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s5-118",
+    "number": 118,
+    "category": "tense",
+    "categoryLabel": "時態語態",
+    "sentence": "Since adopting automated optical inspection equipment in January, the factory _______ its defect rate by more than forty percent.",
+    "options": ["reduces", "will reduce", "was reducing", "has reduced"],
+    "answerIndex": 3,
+    "translation": "自一月導入自動光學檢測設備以來，該工廠已將不良率降低了百分之四十以上。",
+    "explanation": "句首 Since adopting... 表示「自從過去某時點至今」，主要子句需使用現在完成式以表達持續至今的成果，故選 (D) has reduced。"
+  },
+  {
+    "id": "p5-s5-119",
+    "number": 119,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Installing an _______ inventory tracking system has eliminated manual data entry errors across all three regional plants.",
+    "options": ["automate", "automation", "automatically", "automated"],
+    "answerIndex": 3,
+    "translation": "安裝一套自動化的庫存追蹤系統，已經消除了所有三座區域工廠的人工資料輸入錯誤。",
+    "explanation": "空格位於不定冠詞 an 與名詞片語 inventory tracking system 之間，需要形容詞修飾該系統，故選過去分詞形容詞 (D) automated（自動化的）。",
+    "phrases": [
+      {
+        "id": "phr-s5-data-entry",
+        "phrase": "data entry",
+        "meaning": "資料輸入",
+        "example": "Installing an automated inventory tracking system has eliminated manual data entry errors across all three regional plants.",
+        "exampleZh": "安裝一套自動化的庫存追蹤系統，已經消除了所有三座區域工廠的人工資料輸入錯誤。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s5-120",
+    "number": 120,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Several workstations in the testing lab rely on _______ operating systems that no longer receive security patches from the vendor.",
+    "options": ["generous", "obsolete", "fragrant", "portable"],
+    "answerIndex": 1,
+    "translation": "測試實驗室中有數台工作站仍仰賴已過時的作業系統，這些系統已不再獲得供應商提供的安全性修補程式。",
+    "explanation": "obsolete 意為「過時的、已淘汰的」，符合後面不再收到安全更新的描述。generous（慷慨的）、fragrant（芳香的）、portable（便攜式的）皆不合句意。",
+    "vocabItems": [
+      { "word": "generous", "partOfSpeech": "adj.", "meaning": "慷慨的；充裕的" },
+      { "word": "obsolete", "partOfSpeech": "adj.", "meaning": "過時的、已淘汰的" },
+      { "word": "fragrant", "partOfSpeech": "adj.", "meaning": "芳香的" },
+      { "word": "portable", "partOfSpeech": "adj.", "meaning": "便攜式的、手提的" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s5-security-patch",
+        "phrase": "security patch",
+        "meaning": "安全性修補程式",
+        "example": "Several workstations in the testing lab rely on obsolete operating systems that no longer receive security patches from the vendor.",
+        "exampleZh": "測試實驗室中有數台工作站仍仰賴已過時的作業系統，這些系統已不再獲得供應商提供的安全性修補程式。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s5-121",
+    "number": 121,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "All cleanroom manufacturing protocols must be followed strictly _______ the entire assembly process to prevent particulate contamination.",
+    "options": ["among", "throughout", "between", "onto"],
+    "answerIndex": 1,
+    "translation": "在整個組裝過程中都必須嚴格遵守所有無塵室製造規範，以防止微粒污染。",
+    "explanation": "空格後接時間／過程名詞片語 the entire assembly process，表示「貫穿整個過程、自始至終」，故選介系詞 (B) throughout。"
+  },
+  {
+    "id": "p5-s5-122",
+    "number": 122,
+    "category": "pronoun",
+    "categoryLabel": "代名詞",
+    "sentence": "_______ discovers a critical flaw in the beta software release should log a high-priority ticket in the issue tracker immediately.",
+    "options": ["Whoever", "Whomever", "Whose", "Which"],
+    "answerIndex": 0,
+    "translation": "任何在測試版軟體中發現重大缺陷的人，都應立即在問題追蹤系統中登錄高優先級工單。",
+    "explanation": "空格引導名詞子句作為整句的主詞（動詞為 should log），且在名詞子句內部擔任動詞 discovers 的主詞，因此應選主格複合關係代名詞 (A) Whoever。"
+  },
+  {
+    "id": "p5-s5-123",
+    "number": 123,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "The robotics division introduced an _______ robotic arm capable of handling fragile glass substrates with sub-millimeter accuracy.",
+    "options": ["innovative", "innovate", "innovation", "innovatively"],
+    "answerIndex": 0,
+    "translation": "機器人部門推出了一款創新的機械手臂，能夠以亞毫米級精準度搬運脆弱的玻璃基板。",
+    "explanation": "空格位於不定冠詞 an 與名詞片語 robotic arm 之間，需填入形容詞修飾 robotic arm，故選 (A) innovative（創新的）。"
+  },
+  {
+    "id": "p5-s5-124",
+    "number": 124,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "By upgrading the factory's compressed air network, management managed to lower annual energy consumption _______.",
+    "options": ["reluctantly", "vaguely", "substantially", "cordially"],
+    "answerIndex": 2,
+    "translation": "透過升級工廠的壓縮空氣管網，管理層成功大幅降低了年度能源消耗。",
+    "explanation": "substantially 意為「大幅地、顯著地」，常與 increase、reduce、lower 等動詞搭配。reluctantly（不情願地）、vaguely（模糊地）、cordially（誠摯地）皆不合句意。",
+    "vocabItems": [
+      { "word": "reluctantly", "partOfSpeech": "adv.", "meaning": "不情願地、勉強地" },
+      { "word": "vaguely", "partOfSpeech": "adv.", "meaning": "模糊地、隱約地" },
+      { "word": "substantially", "partOfSpeech": "adv.", "meaning": "大幅地、顯著地" },
+      { "word": "cordially", "partOfSpeech": "adv.", "meaning": "親切地、誠摯地" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s5-energy-consumption",
+        "phrase": "energy consumption",
+        "meaning": "能源消耗",
+        "example": "By upgrading the factory's compressed air network, management managed to lower annual energy consumption substantially.",
+        "exampleZh": "透過升級工廠的壓縮空氣管網，管理層成功大幅降低了年度能源消耗。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s5-125",
+    "number": 125,
+    "category": "tense",
+    "categoryLabel": "時態語態",
+    "sentence": "Before the new enterprise resource planning module went live, all staff members _______ thorough hands-on training by the IT consultants.",
+    "options": ["had given", "had been given", "are giving", "will be giving"],
+    "answerIndex": 1,
+    "translation": "在新的企業資源規劃模組上線之前，所有員工都已由 IT 顧問提供了徹底的實務操作訓練。",
+    "explanation": "時間子句 Before ... went live 為過去式，表示發生在過去某時間點「之前」的動作需用過去完成式；且主詞 all staff members 為接受訓練的對象（by the IT consultants 提示被動語態），故選 (B) had been given。",
+    "phrases": [
+      {
+        "id": "phr-s5-hands-on-training",
+        "phrase": "hands-on training",
+        "meaning": "實務操作訓練",
+        "example": "Before the new enterprise resource planning module went live, all staff members had been given thorough hands-on training by the IT consultants.",
+        "exampleZh": "在新的企業資源規劃模組上線之前，所有員工都已由 IT 顧問提供了徹底的實務操作訓練。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s5-126",
+    "number": 126,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "The external penetration test revealed a minor _______ in the authentication API that was patched within two hours.",
+    "options": ["vulnerable", "vulnerably", "vulnerability", "vulnerabilities"],
+    "answerIndex": 2,
+    "translation": "外部滲透測試揭露了身分驗證 API 中的一處輕微弱點，該弱點在兩小時內便已完成修補。",
+    "explanation": "前方有不定冠詞 a 及形容詞 minor，因此空格需填入單數可數名詞，故選 (C) vulnerability（弱點、漏洞）。"
+  },
+  {
+    "id": "p5-s5-127",
+    "number": 127,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "To _______ product testing for the next-generation microchip, the company invested in three additional thermal simulation chambers.",
+    "options": ["postpone", "overlook", "prohibit", "expedite"],
+    "answerIndex": 3,
+    "translation": "為了加速次世代微晶片的產品測試，公司增購了三座熱模擬測試艙。",
+    "explanation": "expedite 意為「加速、促進（進度）」，與增購測試設備的目的相符。postpone（延後）、overlook（忽略）、prohibit（禁止）皆不合句意。",
+    "vocabItems": [
+      { "word": "postpone", "partOfSpeech": "v.", "meaning": "延後、推遲" },
+      { "word": "overlook", "partOfSpeech": "v.", "meaning": "忽略；俯瞰" },
+      { "word": "prohibit", "partOfSpeech": "v.", "meaning": "禁止" },
+      { "word": "expedite", "partOfSpeech": "v.", "meaning": "加速、促進" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s5-next-generation",
+        "phrase": "next-generation",
+        "meaning": "新一代的、次世代的",
+        "example": "To expedite product testing for the next-generation microchip, the company invested in three additional thermal simulation chambers.",
+        "exampleZh": "為了加速次世代微晶片的產品測試，公司增購了三座熱模擬測試艙。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s5-128",
+    "number": 128,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "_______ the firmware update passes all automated regression tests tonight, it will be pushed to customer devices tomorrow morning.",
+    "options": ["Regardless of", "In addition to", "Contrary to", "Provided that"],
+    "answerIndex": 3,
+    "translation": "只要這項韌體更新今晚通過所有自動化回歸測試，明天上午就會推送至客戶裝置上。",
+    "explanation": "空格後接完整子句 the firmware update passes all automated regression tests tonight，需選用連接詞；(D) Provided that 意為「倘若、只要」，符合條件句意。其餘三個選項皆為介系詞片語，後只能接名詞或動名詞。",
+    "phrases": [
+      {
+        "id": "phr-s5-provided-that",
+        "phrase": "provided that",
+        "meaning": "倘若、只要（後接完整子句）",
+        "example": "Provided that the firmware update passes all automated regression tests tonight, it will be pushed to customer devices tomorrow morning.",
+        "exampleZh": "只要這項韌體更新今晚通過所有自動化回歸測試，明天上午就會推送至客戶裝置上。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s5-129",
+    "number": 129,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Composite carbon-fiber housings proved significantly _______ than the aluminum casings used in earlier prototypes.",
+    "options": ["durable", "more durable", "durability", "durably"],
+    "answerIndex": 1,
+    "translation": "複合碳纖維外殼經證實比早期原型機所使用的鋁製外殼顯著更加耐用。",
+    "explanation": "連綴動詞 proved 之後需接形容詞作主詞補語，且後方有比較級連接詞 than 與程度副詞 significantly 修飾，故選比較級形容詞 (B) more durable。"
+  },
+  {
+    "id": "p5-s5-130",
+    "number": 130,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "During the quarterly quality audit, the lead engineer flagged a slight _______ between the CAD blueprint and the finished metal casting.",
+    "options": ["incentive", "hospitality", "discrepancy", "agenda"],
+    "answerIndex": 2,
+    "translation": "在季度品質稽核期間，首席工程師標記出 CAD 設計藍圖與金屬鑄件成品之間的一處細微差異。",
+    "explanation": "discrepancy 意為「差異、不一致」，常與 between A and B 搭配，非常符合品管稽核語境。incentive（誘因）、hospitality（款待）、agenda（議程）皆不合句意。",
+    "vocabItems": [
+      { "word": "incentive", "partOfSpeech": "n.", "meaning": "誘因、獎勵" },
+      { "word": "hospitality", "partOfSpeech": "n.", "meaning": "好客、款待" },
+      { "word": "discrepancy", "partOfSpeech": "n.", "meaning": "差異、不一致" },
+      { "word": "agenda", "partOfSpeech": "n.", "meaning": "議程、待辦事項" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s5-quality-audit",
+        "phrase": "quality audit",
+        "meaning": "品質稽核",
+        "example": "During the quarterly quality audit, the lead engineer flagged a slight discrepancy between the CAD blueprint and the finished metal casting.",
+        "exampleZh": "在季度品質稽核期間，首席工程師標記出 CAD 設計藍圖與金屬鑄件成品之間的一處細微差異。"
+      }
+    ]
+  }
+]

@@ -1,0 +1,548 @@
+[
+  {
+    "id": "p5-s2-101",
+    "number": 101,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "All delivery drivers must inspect their vehicles _______ before departing the distribution hub.",
+    "options": ["thorough", "thoroughly", "thoroughness", "more thorough"],
+    "answerIndex": 1,
+    "translation": "所有送貨司機在離開物流中心前，都必須徹底檢查車輛。",
+    "explanation": "空格修飾前面的及物動詞片語 inspect their vehicles（檢查車輛），需要副詞，因此選 (B) thoroughly（徹底地）。",
+    "phrases": [
+      {
+        "id": "phr-s2-distribution-hub",
+        "phrase": "distribution hub",
+        "meaning": "物流中心、集散中心",
+        "example": "All delivery drivers must inspect their vehicles thoroughly before departing the distribution hub.",
+        "exampleZh": "所有送貨司機在離開物流中心前，都必須徹底檢查車輛。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s2-102",
+    "number": 102,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Passengers traveling on international routes are advised to _______ their flight status online prior to heading to the airport.",
+    "options": ["compensate", "decorate", "verify", "assemble"],
+    "answerIndex": 2,
+    "translation": "建議搭乘國際航線的旅客在前往機場前，先於線上確認航班狀態。",
+    "explanation": "verify 意為「核實、確認」，與 flight status（航班狀態）搭配最為自然。compensate（補償）、decorate（裝飾）、assemble（組裝／集合）皆不合句意。",
+    "vocabItems": [
+      { "word": "compensate", "partOfSpeech": "v.", "meaning": "補償、賠償" },
+      { "word": "decorate", "partOfSpeech": "v.", "meaning": "裝飾、佈置" },
+      { "word": "verify", "partOfSpeech": "v.", "meaning": "確認、核實" },
+      { "word": "assemble", "partOfSpeech": "v.", "meaning": "組裝；集合" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s2-flight-status",
+        "phrase": "flight status",
+        "meaning": "航班狀態、班機動態",
+        "example": "Passengers traveling on international routes are advised to verify their flight status online prior to heading to the airport.",
+        "exampleZh": "建議搭乘國際航線的旅客在前往機場前，先於線上確認航班狀態。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s2-103",
+    "number": 103,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "_______ unforeseen customs delays at the port, the seasonal merchandise arrived two days later than expected.",
+    "options": ["Even though", "Whereas", "Provided that", "Owing to"],
+    "answerIndex": 3,
+    "translation": "由於港口發生無法預見的海關延誤，這批季節性商品比預期晚了兩天抵達。",
+    "explanation": "空格後接名詞片語 unforeseen customs delays at the port，而非完整子句，且句意表原因「因為、由於」，故選介系詞片語 (D) Owing to。",
+    "phrases": [
+      {
+        "id": "phr-s2-owing-to",
+        "phrase": "owing to",
+        "meaning": "由於、因為（後接名詞片語）",
+        "example": "Owing to unforeseen customs delays at the port, the seasonal merchandise arrived two days later than expected.",
+        "exampleZh": "由於港口發生無法預見的海關延誤，這批季節性商品比預期晚了兩天抵達。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s2-104",
+    "number": 104,
+    "category": "tense",
+    "categoryLabel": "時態語態",
+    "sentence": "The human resources director _______ a revised onboarding schedule to all department heads tomorrow morning.",
+    "options": ["will distribute", "distributed", "was distributing", "has been distributed"],
+    "answerIndex": 0,
+    "translation": "人資總監將於明天上午向所有部門主管發送修訂後的新人報到時程表。",
+    "explanation": "句尾有明確未來時間標記 tomorrow morning，且主詞 The human resources director 為主動發出動作，故選未來簡單式 (A) will distribute。",
+    "phrases": [
+      {
+        "id": "phr-s2-department-head",
+        "phrase": "department head",
+        "meaning": "部門主管",
+        "example": "The human resources director will distribute a revised onboarding schedule to all department heads tomorrow morning.",
+        "exampleZh": "人資總監將於明天上午向所有部門主管發送修訂後的新人報到時程表。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s2-105",
+    "number": 105,
+    "category": "pronoun",
+    "categoryLabel": "代名詞",
+    "sentence": "Neither Ms. Cho nor her assistant has received _______ copy of the updated travel policy yet.",
+    "options": ["they", "them", "their", "theirs"],
+    "answerIndex": 2,
+    "translation": "趙女士和她的助理都還沒有收到更新版差旅政策的副本。",
+    "explanation": "空格位於名詞 copy 之前，需使用所有格代名詞來修飾名詞，因此選 (C) their（現代商務英語常以 singular their 泛指不確定性別或雙方的單數主詞）。"
+  },
+  {
+    "id": "p5-s2-106",
+    "number": 106,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "The logistics supervisor praised the team for its _______ in resolving the warehouse bottleneck.",
+    "options": ["efficient", "efficiently", "efficiencies", "efficiency"],
+    "answerIndex": 3,
+    "translation": "物流主管讚許團隊在解決倉庫瓶頸方面展現出的效率。",
+    "explanation": "所有格代名詞 its 之後需接名詞；efficiency（效率）作為抽象能力時為不可數名詞，搭配單數概念最自然，故選 (D) efficiency。"
+  },
+  {
+    "id": "p5-s2-107",
+    "number": 107,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "After six months of strong performance, newly recruited staff become _______ for the company’s tuition assistance program.",
+    "options": ["crowded", "eligible", "reluctant", "manual"],
+    "answerIndex": 1,
+    "translation": "在表現優異滿六個月後，新進員工便具備申請公司學費補助計畫的資格。",
+    "explanation": "be eligible for 為多益高頻人資搭配詞，表示「有資格獲得……」。crowded（擁擠的）、reluctant（不情願的）、manual（手動的）皆不符語意。",
+    "vocabItems": [
+      { "word": "crowded", "partOfSpeech": "adj.", "meaning": "擁擠的" },
+      { "word": "eligible", "partOfSpeech": "adj.", "meaning": "符合資格的（常接 for）" },
+      { "word": "reluctant", "partOfSpeech": "adj.", "meaning": "不情願的、勉強的" },
+      { "word": "manual", "partOfSpeech": "adj.", "meaning": "手動的、體力的" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s2-eligible-for",
+        "phrase": "be eligible for",
+        "meaning": "具備……的資格",
+        "example": "After six months of strong performance, newly recruited staff become eligible for the company’s tuition assistance program.",
+        "exampleZh": "在表現優異滿六個月後，新進員工便具備申請公司學費補助計畫的資格。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s2-108",
+    "number": 108,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "Employees who wish to request paid leave must submit a form _______ least ten business days in advance.",
+    "options": ["at", "on", "by", "with"],
+    "answerIndex": 0,
+    "translation": "欲申請帶薪休假的員工必須至少提前十個工作天提交申請表。",
+    "explanation": "固定片語 at least 表示「至少」，修飾後方的數量詞 ten business days，故選 (A) at。",
+    "phrases": [
+      {
+        "id": "phr-s2-in-advance",
+        "phrase": "in advance",
+        "meaning": "提前、預先",
+        "example": "Employees who wish to request paid leave must submit a form at least ten business days in advance.",
+        "exampleZh": "欲申請帶薪休假的員工必須至少提前十個工作天提交申請表。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s2-109",
+    "number": 109,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "The airline offered _______ meal vouchers to passengers whose connecting flight was delayed overnight.",
+    "options": ["compliment", "compliments", "complimentary", "complimenting"],
+    "answerIndex": 2,
+    "translation": "航空公司向轉機班機延誤至隔夜的旅客提供了免費餐券。",
+    "explanation": "空格位於名詞片語 meal vouchers 之前，需填入形容詞來修飾「餐券」，complimentary 意為「免費贈送的、招待的」，因此選 (C) complimentary（注意勿與 compliment「讚美」混淆）。"
+  },
+  {
+    "id": "p5-s2-110",
+    "number": 110,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "To prevent unauthorized access, the IT department plans to _______ two-factor authentication across all employee laptops.",
+    "options": ["hesitate", "interrupt", "speculate", "implement"],
+    "answerIndex": 3,
+    "translation": "為防止未經授權的存取，資訊部門計畫在所有員工筆電上全面實施雙重驗證。",
+    "explanation": "implement 意為「實施、執行（制度或政策）」，與 two-factor authentication（雙重驗證）搭配最恰當。",
+    "vocabItems": [
+      { "word": "hesitate", "partOfSpeech": "v.", "meaning": "猶豫、遲疑" },
+      { "word": "interrupt", "partOfSpeech": "v.", "meaning": "打斷、中斷" },
+      { "word": "speculate", "partOfSpeech": "v.", "meaning": "推測、投機" },
+      { "word": "implement", "partOfSpeech": "v.", "meaning": "實施、落實、推行" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s2-unauthorized-access",
+        "phrase": "unauthorized access",
+        "meaning": "未經授權的存取",
+        "example": "To prevent unauthorized access, the IT department plans to implement two-factor authentication across all employee laptops.",
+        "exampleZh": "為防止未經授權的存取，資訊部門計畫在所有員工筆電上全面實施雙重驗證。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s2-111",
+    "number": 111,
+    "category": "tense",
+    "categoryLabel": "時態語態",
+    "sentence": "Before the regional courier service merged with Apex Freight, it _______ primarily in coastal cities.",
+    "options": ["operates", "had operated", "is operating", "will operate"],
+    "answerIndex": 1,
+    "translation": "在這家區域快遞公司與 Apex 貨運合併之前，它原本主要在沿海城市營運。",
+    "explanation": "Before 引導的時間子句使用過去式 merged，表示「在過去某時間點之前已經持續發生的動作」，主要子句應使用過去完成式 (B) had operated。"
+  },
+  {
+    "id": "p5-s2-112",
+    "number": 112,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Final _______ of the annual workplace safety report rests with the chief operations officer.",
+    "options": ["approval", "approve", "approved", "approving"],
+    "answerIndex": 0,
+    "translation": "年度職場安全報告的最終核准權由營運長掌握。",
+    "explanation": "形容詞 Final 之後、介系詞 of 之前需填入名詞作為句子的主詞核心，故選 (A) approval（核准、批准）。",
+    "phrases": [
+      {
+        "id": "phr-s2-rest-with",
+        "phrase": "rest with",
+        "meaning": "由……決定／掌握（權責）",
+        "example": "Final approval of the annual workplace safety report rests with the chief operations officer.",
+        "exampleZh": "年度職場安全報告的最終核准權由營運長掌握。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s2-113",
+    "number": 113,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Because the freight container was damaged during transit, the supplier agreed to send a _______ shipment at no extra charge.",
+    "options": ["mutual", "replacement", "vacant", "skeptical"],
+    "answerIndex": 1,
+    "translation": "由於貨櫃在運送途中受損，供應商同意免費寄送一批替換貨品。",
+    "explanation": "replacement 作名詞定語修飾 shipment，表示「替換用的貨物、補寄品」，最符合貨物受損後的情境。",
+    "vocabItems": [
+      { "word": "mutual", "partOfSpeech": "adj.", "meaning": "相互的、共同的" },
+      { "word": "replacement", "partOfSpeech": "n./adj.", "meaning": "替換品、替代的" },
+      { "word": "vacant", "partOfSpeech": "adj.", "meaning": "空缺的、無人居住的" },
+      { "word": "skeptical", "partOfSpeech": "adj.", "meaning": "懷疑的、抱持疑慮的" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s2-in-transit",
+        "phrase": "during transit / in transit",
+        "meaning": "在運送途中",
+        "example": "Because the freight container was damaged during transit, the supplier agreed to send a replacement shipment at no extra charge.",
+        "exampleZh": "由於貨櫃在運送途中受損，供應商同意免費寄送一批替換貨品。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s2-114",
+    "number": 114,
+    "category": "pronoun",
+    "categoryLabel": "代名詞",
+    "sentence": "The procurement specialists _______ the plant manager consulted recommended switching to a local packaging vendor.",
+    "options": ["which", "whose", "what", "whom"],
+    "answerIndex": 3,
+    "translation": "廠長所諮詢的幾位採購專員建議改用本地的包裝供應商。",
+    "explanation": "先行詞為人（The procurement specialists），且空格在關係子句中擔任動詞 consulted 的受詞（consulted whom），故選受格關係代名詞 (D) whom。"
+  },
+  {
+    "id": "p5-s2-115",
+    "number": 115,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "All visitors must wear high-visibility vests _______ inside the automated assembly area.",
+    "options": ["until", "during", "while", "since"],
+    "answerIndex": 2,
+    "translation": "所有訪客在自動化組裝區內時，都必須穿著高能見度反光背心。",
+    "explanation": "while + 介系詞片語（inside the automated assembly area）為從屬子句「while they are inside ...」的省略結構，表示「當在……期間」，故選 (C) while。during 後須接名詞。",
+    "phrases": [
+      {
+        "id": "phr-s2-high-visibility",
+        "phrase": "high-visibility",
+        "meaning": "高能見度的、醒目的（安全裝備）",
+        "example": "All visitors must wear high-visibility vests while inside the automated assembly area.",
+        "exampleZh": "所有訪客在自動化組裝區內時，都必須穿著高能見度反光背心。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s2-116",
+    "number": 116,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "With fuel prices rising steadily, our fleet management strategy needs to become far more _______.",
+    "options": ["adapt", "adaptable", "adaptability", "adaptably"],
+    "answerIndex": 1,
+    "translation": "隨著燃料價格穩定上漲，我們的車隊管理策略必須變得更具應變彈性。",
+    "explanation": "連綴動詞 become 與程度副詞 far more 之後需接形容詞作為補語，故選 (B) adaptable（能適應的、具彈性的）。"
+  },
+  {
+    "id": "p5-s2-117",
+    "number": 117,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Applicants are asked to provide three professional _______ who can attest to their leadership experience.",
+    "options": ["itineraries", "warehouses", "references", "allowances"],
+    "answerIndex": 2,
+    "translation": "應徵者須提供三位能證明其領導經驗的職場推薦人。",
+    "explanation": "professional references 指「職場推薦人／推薦信」，在招募與人資情境極為常見。itinerary（行程）、warehouse（倉庫）、allowance（津貼）皆不合句意。",
+    "vocabItems": [
+      { "word": "itineraries", "partOfSpeech": "n.", "meaning": "行程表（複數）" },
+      { "word": "warehouses", "partOfSpeech": "n.", "meaning": "倉庫（複數）" },
+      { "word": "references", "partOfSpeech": "n.", "meaning": "推薦人；參考資料（複數）" },
+      { "word": "allowances", "partOfSpeech": "n.", "meaning": "津貼、補助（複數）" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s2-attest-to",
+        "phrase": "attest to",
+        "meaning": "證明、證實",
+        "example": "Applicants are asked to provide three professional references who can attest to their leadership experience.",
+        "exampleZh": "應徵者須提供三位能證明其領導經驗的職場推薦人。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s2-118",
+    "number": 118,
+    "category": "tense",
+    "categoryLabel": "時態語態",
+    "sentence": "_______ the shipment arrive before noon, our warehouse crew will unload it immediately.",
+    "options": ["If", "Were", "Had", "Should"],
+    "answerIndex": 3,
+    "translation": "萬一這批貨在中午前抵達，我們的倉庫人員將立即卸貨。",
+    "explanation": "本題考第一條件句的倒裝省略 If 結構：If the shipment should arrive... 省略 If 後將 Should 移至句首，後方動詞維持原形 arrive，故選 (D) Should。"
+  },
+  {
+    "id": "p5-s2-119",
+    "number": 119,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "A sharp _______ in domestic airfare prompted several branch offices to hold video conferences instead.",
+    "options": ["increase", "increasing", "increasingly", "increased"],
+    "answerIndex": 0,
+    "translation": "國內機票價格急劇上漲，促使多間分公司改採視訊會議。",
+    "explanation": "不定冠詞 A 與形容詞 sharp 之後需要單數名詞作為主詞，increase 作名詞意為「上升、增加」，故選 (A) increase。",
+    "phrases": [
+      {
+        "id": "phr-s2-sharp-increase",
+        "phrase": "a sharp increase in",
+        "meaning": "……的急劇增加／上漲",
+        "example": "A sharp increase in domestic airfare prompted several branch offices to hold video conferences instead.",
+        "exampleZh": "國內機票價格急劇上漲，促使多間分公司改採視訊會議。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s2-120",
+    "number": 120,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "Not only did the new scheduling app reduce overtime hours, _______ it also improved shift coverage across departments.",
+    "options": ["and", "but", "yet", "nor"],
+    "answerIndex": 1,
+    "translation": "這款新的排班應用程式不僅減少了加班時數，還改善了跨部門的班表覆蓋率。",
+    "explanation": "對等連接詞固定搭配 Not only ... but (also) ... 表示「不僅……而且……」，故選 (B) but。"
+  },
+  {
+    "id": "p5-s2-121",
+    "number": 121,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "During peak holiday travel, the concierge desk will _______ extra shuttle buses between the terminal and the hotel.",
+    "options": ["dispatch", "overlook", "criticize", "postpone"],
+    "answerIndex": 0,
+    "translation": "在假期旅遊尖峰時段，禮賓櫃檯將在航廈與飯店之間加派接駁巴士。",
+    "explanation": "dispatch 意為「派遣、調度（車輛、人員或貨物）」，非常符合交通與物流調度情境。",
+    "vocabItems": [
+      { "word": "dispatch", "partOfSpeech": "v.", "meaning": "派遣、調度、發送" },
+      { "word": "overlook", "partOfSpeech": "v.", "meaning": "忽略；俯瞰" },
+      { "word": "criticize", "partOfSpeech": "v.", "meaning": "批評、指責" },
+      { "word": "postpone", "partOfSpeech": "v.", "meaning": "延後、推遲" }
+    ]
+  },
+  {
+    "id": "p5-s2-122",
+    "number": 122,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Ms. Patel’s _______ knowledge of customs regulations helped the firm expand into Southeast Asia.",
+    "options": ["extend", "extent", "extensively", "extensive"],
+    "answerIndex": 3,
+    "translation": "帕特爾女士對海關法規的淵博知識，協助公司順利拓展東南亞市場。",
+    "explanation": "空格修飾後方的不可數名詞 knowledge（知識），需使用形容詞 (D) extensive（廣泛的、淵博的）。"
+  },
+  {
+    "id": "p5-s2-123",
+    "number": 123,
+    "category": "pronoun",
+    "categoryLabel": "代名詞",
+    "sentence": "The company offers a relocation stipend to _______ accepts a managerial transfer to the Osaka branch.",
+    "options": ["who", "whoever", "whomever", "whose"],
+    "answerIndex": 1,
+    "translation": "無論是誰接受調派前往大阪分公司擔任管理職，公司都會提供搬遷津貼。",
+    "explanation": "介系詞 to 後方需要一個完整的名詞子句作受詞，且該詞在子句中同時作為動詞 accepts 的主詞（「任何接受……的人」），故選複合關係代名詞 (B) whoever。"
+  },
+  {
+    "id": "p5-s2-124",
+    "number": 124,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Senior executives are currently reviewing the _______ proposal to determine whether the new automation software is worth the cost.",
+    "options": ["fragile", "obsolete", "impatient", "tentative"],
+    "answerIndex": 3,
+    "translation": "高階主管目前正審閱這份初步提案，以評估新的自動化軟體是否符合成本效益。",
+    "explanation": "tentative 意為「暫定的、初步的」，常搭配 proposal、schedule、agreement 使用。fragile（易碎的）、obsolete（過時的）、impatient（沒耐心的）皆不合語意。",
+    "vocabItems": [
+      { "word": "fragile", "partOfSpeech": "adj.", "meaning": "易碎的、脆弱的" },
+      { "word": "obsolete", "partOfSpeech": "adj.", "meaning": "過時的、已淘汰的" },
+      { "word": "impatient", "partOfSpeech": "adj.", "meaning": "沒有耐心的" },
+      { "word": "tentative", "partOfSpeech": "adj.", "meaning": "暫定的、初步的" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s2-worth-the-cost",
+        "phrase": "worth the cost",
+        "meaning": "值得這個花費／符合成本效益",
+        "example": "Senior executives are currently reviewing the tentative proposal to determine whether the new automation software is worth the cost.",
+        "exampleZh": "高階主管目前正審閱這份初步提案，以評估新的自動化軟體是否符合成本效益。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s2-125",
+    "number": 125,
+    "category": "tense",
+    "categoryLabel": "時態語態",
+    "sentence": "By next quarter, all outdated barcode scanners at the central depot _______ with wireless models.",
+    "options": ["are replacing", "replaced", "will have been replaced", "have replaced"],
+    "answerIndex": 2,
+    "translation": "到下一季為止，中央倉庫所有老舊的條碼掃描器都將被更換為無線機型。",
+    "explanation": "By + 未來時間點（next quarter）常搭配未來完成式，且主詞 scanners 為「被更換」，需使用未來完成被動語態 (C) will have been replaced。"
+  },
+  {
+    "id": "p5-s2-126",
+    "number": 126,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "The operations team worked _______ with airport customs officials to clear the perishable cargo.",
+    "options": ["collaborate", "collaboration", "collaboratively", "collaborative"],
+    "answerIndex": 2,
+    "translation": "營運團隊與機場海關官員密切合作，讓易腐壞貨物順利通關。",
+    "explanation": "空格修飾前面的過去式動詞 worked，說明「合作地、共同地」工作，需填入副詞 (C) collaboratively。",
+    "phrases": [
+      {
+        "id": "phr-s2-perishable-cargo",
+        "phrase": "perishable cargo",
+        "meaning": "易腐壞貨物（生鮮／冷鏈貨物）",
+        "example": "The operations team worked collaboratively with airport customs officials to clear the perishable cargo.",
+        "exampleZh": "營運團隊與機場海關官員密切合作，讓易腐壞貨物順利通關。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s2-127",
+    "number": 127,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "_______ the updated workplace wellness initiative, employees receive an annual reimbursement for gym memberships.",
+    "options": ["Under", "Among", "Against", "Across"],
+    "answerIndex": 0,
+    "translation": "根據更新後的職場健康計畫，員工每年可獲得健身房會費補助。",
+    "explanation": "介系詞 Under 後接政策、法規、計畫或合約名稱時，表示「在……的規範下／根據……（計畫或規定）」，是多益常見用法，故選 (A) Under。",
+    "phrases": [
+      {
+        "id": "phr-s2-wellness-initiative",
+        "phrase": "workplace wellness initiative",
+        "meaning": "職場健康促進計畫",
+        "example": "Under the updated workplace wellness initiative, employees receive an annual reimbursement for gym memberships.",
+        "exampleZh": "根據更新後的職場健康計畫，員工每年可獲得健身房會費補助。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s2-128",
+    "number": 128,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Frequent travelers enrolled in our loyalty program enjoy _______ check-in at all major international hubs.",
+    "options": ["redundant", "priority", "hostile", "accidental"],
+    "answerIndex": 1,
+    "translation": "加入我們會員忠誠計畫的常客，在所有主要國際樞紐機場皆可享有優先報到服務。",
+    "explanation": "priority check-in 為航空與旅運高頻搭配，指「優先報到／優先辦理登機手續」。redundant（多餘的）、hostile（敵對的）、accidental（意外的）皆不符。",
+    "vocabItems": [
+      { "word": "redundant", "partOfSpeech": "adj.", "meaning": "多餘的、冗贅的" },
+      { "word": "priority", "partOfSpeech": "n./adj.", "meaning": "優先權、優先的" },
+      { "word": "hostile", "partOfSpeech": "adj.", "meaning": "敵對的、不友善的" },
+      { "word": "accidental", "partOfSpeech": "adj.", "meaning": "意外的、偶然的" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s2-loyalty-program",
+        "phrase": "loyalty program",
+        "meaning": "會員忠誠／酬賓計畫",
+        "example": "Frequent travelers enrolled in our loyalty program enjoy priority check-in at all major international hubs.",
+        "exampleZh": "加入我們會員忠誠計畫的常客，在所有主要國際樞紐機場皆可享有優先報到服務。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s2-129",
+    "number": 129,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Candidates should tailor their cover letters to highlight skills _______ relevant to the logistics analyst role.",
+    "options": ["directly", "direct", "direction", "directness"],
+    "answerIndex": 0,
+    "translation": "應徵者應量身調整求職信，凸顯與物流分析師職位直接相關的技能。",
+    "explanation": "空格修飾後方的形容詞片語 relevant to...，修飾形容詞需使用副詞，故選 (A) directly（直接地）。",
+    "phrases": [
+      {
+        "id": "phr-s2-relevant-to",
+        "phrase": "relevant to",
+        "meaning": "與……相關的",
+        "example": "Candidates should tailor their cover letters to highlight skills directly relevant to the logistics analyst role.",
+        "exampleZh": "應徵者應量身調整求職信，凸顯與物流分析師職位直接相關的技能。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s2-130",
+    "number": 130,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "When a sudden blizzard grounded regional flights, the travel coordinator quickly arranged alternative _______ for the visiting engineers.",
+    "options": ["qualifications", "penalties", "accommodations", "transactions"],
+    "answerIndex": 2,
+    "translation": "當突如其來的暴風雪導致區域航班停飛時，差旅協調員迅速為來訪工程師安排了替代住宿。",
+    "explanation": "accommodations 指「住宿安排」（商務旅遊常用複數形），最符合班機停飛後安排食宿的情境。qualification（資格）、penalty（罰款）、transaction（交易）皆不合。",
+    "vocabItems": [
+      { "word": "qualifications", "partOfSpeech": "n.", "meaning": "資格、條件（複數）" },
+      { "word": "penalties", "partOfSpeech": "n.", "meaning": "罰款、處罰（複數）" },
+      { "word": "accommodations", "partOfSpeech": "n.", "meaning": "住宿、膳宿安排（複數）" },
+      { "word": "transactions", "partOfSpeech": "n.", "meaning": "交易、業務往來（複數）" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s2-arrange-accommodations",
+        "phrase": "arrange accommodations",
+        "meaning": "安排住宿",
+        "example": "When a sudden blizzard grounded regional flights, the travel coordinator quickly arranged alternative accommodations for the visiting engineers.",
+        "exampleZh": "當突如其來的暴風雪導致區域航班停飛時，差旅協調員迅速為來訪工程師安排了替代住宿。"
+      }
+    ]
+  }
+]

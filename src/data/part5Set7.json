@@ -1,0 +1,566 @@
+[
+  {
+    "id": "p5-s7-101",
+    "number": 101,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Applicants who submit incomplete portfolios will not be _______ for the senior graphic designer position.",
+    "options": ["consider", "considered", "consideration", "considerable"],
+    "answerIndex": 1,
+    "translation": "繳交不完整作品集的應徵者，將不會被納入資深平面設計師職缺的考慮名單。",
+    "explanation": "主詞 Applicants（應徵者）與動詞 consider（考慮）之間為被動關係，助動詞片語 will not be 後需接過去分詞構成被動語態，因此選 (B) considered。"
+  },
+  {
+    "id": "p5-s7-102",
+    "number": 102,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "All newly hired associates are required to complete a two-week _______ program before handling client accounts independently.",
+    "options": ["expiration", "donation", "orientation", "hesitation"],
+    "answerIndex": 2,
+    "translation": "所有新進專員在獨立處理客戶帳戶之前，都必須完成為期兩週的職前訓練課程。",
+    "explanation": "orientation 意為「職前訓練、迎新說明」，orientation program 為常見商務搭配詞，指「新人訓練課程」。其餘選項 expiration（到期）、donation（捐贈）、hesitation（猶豫）皆不合句意。",
+    "vocabItems": [
+      { "word": "expiration", "partOfSpeech": "n.", "meaning": "期滿、到期" },
+      { "word": "donation", "partOfSpeech": "n.", "meaning": "捐贈、捐款" },
+      { "word": "orientation", "partOfSpeech": "n.", "meaning": "職前培訓、迎新" },
+      { "word": "hesitation", "partOfSpeech": "n.", "meaning": "猶豫、遲疑" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s7-orientation-program",
+        "phrase": "orientation program",
+        "meaning": "職前訓練課程、新人培訓計畫",
+        "example": "All newly hired associates are required to complete a two-week orientation program before handling client accounts independently.",
+        "exampleZh": "所有新進專員在獨立處理客戶帳戶之前，都必須完成為期兩週的職前訓練課程。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s7-103",
+    "number": 103,
+    "category": "pronoun",
+    "categoryLabel": "代名詞",
+    "sentence": "Ms. Takahashi prepared the quarterly promotion recommendations _______ rather than delegating the task to an assistant.",
+    "options": ["herself", "her", "hers", "she"],
+    "answerIndex": 0,
+    "translation": "高橋女士親自準備了本季的升遷建議名單，而不是把這項工作交辦給助理。",
+    "explanation": "空格置於受詞之後，用來強調主詞 Ms. Takahashi「親自」完成該任務，應使用反身代名詞，因此選 (A) herself。"
+  },
+  {
+    "id": "p5-s7-104",
+    "number": 104,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "_______ holding an advanced degree in finance, Mr. Alvarez completed three professional certification courses last year.",
+    "options": ["Whereas", "Because", "Even if", "In addition to"],
+    "answerIndex": 3,
+    "translation": "除了擁有財務高階學位之外，阿爾瓦雷斯先生去年還完成了三門專業認證課程。",
+    "explanation": "空格後接動名詞片語 holding an advanced degree in finance，需要介系詞或介系詞片語，且句意表達「除了……之外（還有）」，因此選 (D) In addition to。Whereas、Because、Even if 皆為連接詞，後須接完整子句。",
+    "phrases": [
+      {
+        "id": "phr-s7-in-addition-to",
+        "phrase": "in addition to",
+        "meaning": "除了……之外（還有）",
+        "example": "In addition to holding an advanced degree in finance, Mr. Alvarez completed three professional certification courses last year.",
+        "exampleZh": "除了擁有財務高階學位之外，阿爾瓦雷斯先生去年還完成了三門專業認證課程。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s7-105",
+    "number": 105,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "The human resources director spoke _______ about the updated parental leave policy during yesterday's town hall meeting.",
+    "options": ["enthusiastically", "enthusiasm", "enthusiast", "enthusiastic"],
+    "answerIndex": 0,
+    "translation": "人力資源總監在昨天的全員大會上，熱情地談論了更新後的育嬰假政策。",
+    "explanation": "空格用來修飾前面的不及物動詞 spoke（談論），需要副詞形式，因此選 (A) enthusiastically（熱情地）。",
+    "phrases": [
+      {
+        "id": "phr-s7-parental-leave",
+        "phrase": "parental leave",
+        "meaning": "育嬰假",
+        "example": "The human resources director spoke enthusiastically about the updated parental leave policy during yesterday's town hall meeting.",
+        "exampleZh": "人力資源總監在昨天的全員大會上，熱情地談論了更新後的育嬰假政策。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s7-106",
+    "number": 106,
+    "category": "tense",
+    "categoryLabel": "時態語態",
+    "sentence": "Since joining the marketing department five years ago, Evelyn Cho _______ three cross-functional teams to record-breaking results.",
+    "options": ["leads", "is leading", "has led", "will lead"],
+    "answerIndex": 2,
+    "translation": "自五年前加入行銷部門以來，Evelyn Cho 已帶領三個跨部門團隊創下破紀錄的成績。",
+    "explanation": "句首的 Since joining... five years ago（自五年前加入以來）表示從過去持續至今的時間區間，主句應使用現在完成式，因此選 (C) has led。",
+    "phrases": [
+      {
+        "id": "phr-s7-cross-functional",
+        "phrase": "cross-functional team",
+        "meaning": "跨部門團隊、跨職能團隊",
+        "example": "Since joining the marketing department five years ago, Evelyn Cho has led three cross-functional teams to record-breaking results.",
+        "exampleZh": "自五年前加入行銷部門以來，Evelyn Cho 已帶領三個跨部門團隊創下破紀錄的成績。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s7-107",
+    "number": 107,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "To attract top engineering talent, the company offers a _______ benefits package that includes tuition reimbursement and stock options.",
+    "options": ["fragile", "comprehensive", "hesitant", "obsolete"],
+    "answerIndex": 1,
+    "translation": "為了吸引頂尖工程人才，該公司提供包含學費補助與股票選擇權在內的完善福利方案。",
+    "explanation": "comprehensive 意為「全面的、完善的」，用來形容涵蓋多項福利的 benefits package 最為貼切。fragile（脆弱的）、hesitant（猶豫的）、obsolete（過時的）皆不符語意。",
+    "vocabItems": [
+      { "word": "fragile", "partOfSpeech": "adj.", "meaning": "易碎的、脆弱的" },
+      { "word": "comprehensive", "partOfSpeech": "adj.", "meaning": "全面的、完善的" },
+      { "word": "hesitant", "partOfSpeech": "adj.", "meaning": "猶豫的、遲疑的" },
+      { "word": "obsolete", "partOfSpeech": "adj.", "meaning": "過時的、淘汰的" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s7-tuition-reimbursement",
+        "phrase": "tuition reimbursement",
+        "meaning": "學費補助、進修費用報銷",
+        "example": "To attract top engineering talent, the company offers a comprehensive benefits package that includes tuition reimbursement and stock options.",
+        "exampleZh": "為了吸引頂尖工程人才，該公司提供包含學費補助與股票選擇權在內的完善福利方案。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s7-108",
+    "number": 108,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Candidates must demonstrate strong _______ skills to qualify for the regional operations manager opening.",
+    "options": ["lead", "leader", "leading", "leadership"],
+    "answerIndex": 3,
+    "translation": "應徵者必須展現出強大的領導能力，才有資格勝任區域營運經理的職缺。",
+    "explanation": "空格位於形容詞 strong 與複數名詞 skills 之間，形成複合名詞 leadership skills（領導能力），因此選 (D) leadership。"
+  },
+  {
+    "id": "p5-s7-109",
+    "number": 109,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "_______ the final interviews conclude on Friday, the hiring committee will notify all shortlisted candidates by Monday afternoon.",
+    "options": ["During", "Once", "Despite", "Except for"],
+    "answerIndex": 1,
+    "translation": "一旦週五的最終面試結束，招募委員會將於週一下午之前通知所有進入決選的應徵者。",
+    "explanation": "空格後接完整子句 the final interviews conclude on Friday，需要從屬連接詞，且句意表時間條件「一旦……」，因此選 (B) Once。During、Despite 與 Except for 皆為介系詞。",
+    "phrases": [
+      {
+        "id": "phr-s7-shortlisted-candidates",
+        "phrase": "shortlisted candidates",
+        "meaning": "進入決選／複選名單的應徵者",
+        "example": "Once the final interviews conclude on Friday, the hiring committee will notify all shortlisted candidates by Monday afternoon.",
+        "exampleZh": "一旦週五的最終面試結束，招募委員會將於週一下午之前通知所有進入決選的應徵者。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s7-110",
+    "number": 110,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Employees wishing to enroll in the leadership seminar must obtain written _______ from their immediate supervisor.",
+    "options": ["approval", "appliance", "altitude", "absence"],
+    "answerIndex": 0,
+    "translation": "想要報名領導力研討會的員工，必須取得直屬主管的書面核准。",
+    "explanation": "approval 意為「核准、批准」，written approval（書面核准）為辦公室常用片語。appliance（電器）、altitude（高度）、absence（缺席）皆不合句意。",
+    "vocabItems": [
+      { "word": "approval", "partOfSpeech": "n.", "meaning": "核准、同意" },
+      { "word": "appliance", "partOfSpeech": "n.", "meaning": "電器、器具" },
+      { "word": "altitude", "partOfSpeech": "n.", "meaning": "海拔、高度" },
+      { "word": "absence", "partOfSpeech": "n.", "meaning": "缺席、缺乏" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s7-immediate-supervisor",
+        "phrase": "immediate supervisor",
+        "meaning": "直屬主管",
+        "example": "Employees wishing to enroll in the leadership seminar must obtain written approval from their immediate supervisor.",
+        "exampleZh": "想要報名領導力研討會的員工，必須取得直屬主管的書面核准。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s7-111",
+    "number": 111,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "The new onboarding portal has made benefits registration significantly more _______ for remote staff members.",
+    "options": ["access", "accesses", "accessible", "accessibly"],
+    "answerIndex": 2,
+    "translation": "新的入職入口網站讓遠端員工辦理福利登記變得更加便利易用。",
+    "explanation": "本句結構為 make + 受詞 (benefits registration) + 受詞補語，前面有副詞 more 修飾，需填入形容詞作為受詞補語，因此選 (C) accessible（易於使用的、可取得的）。"
+  },
+  {
+    "id": "p5-s7-112",
+    "number": 112,
+    "category": "tense",
+    "categoryLabel": "時態語態",
+    "sentence": "By the time the annual performance reviews begin next month, all department heads _______ the updated evaluation rubric.",
+    "options": ["have received", "are receiving", "received", "will have received"],
+    "answerIndex": 3,
+    "translation": "到下個月年度績效評估開始時，所有部門主管都將會收到更新後的評分標準。",
+    "explanation": "By the time + 現在式子句 (begin next month) 表示「到未來某個時間點為止（動作已完成）」，主句應搭配未來完成式，因此選 (D) will have received。",
+    "phrases": [
+      {
+        "id": "phr-s7-performance-review",
+        "phrase": "performance review",
+        "meaning": "績效評估、考績面談",
+        "example": "By the time the annual performance reviews begin next month, all department heads will have received the updated evaluation rubric.",
+        "exampleZh": "到下個月年度績效評估開始時，所有部門主管都將會收到更新後的評分標準。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s7-113",
+    "number": 113,
+    "category": "pronoun",
+    "categoryLabel": "代名詞",
+    "sentence": "The mentorship workshop provides junior analysts with practical tools to advance _______ careers within the firm.",
+    "options": ["they", "them", "their", "theirs"],
+    "answerIndex": 2,
+    "translation": "導師培訓工作坊為初階分析師提供實用工具，以推進他們在公司內部的職涯發展。",
+    "explanation": "空格後接名詞 careers，須使用所有格代名詞（所有格形容詞）來指代前面的複數名詞 junior analysts，因此選 (C) their。"
+  },
+  {
+    "id": "p5-s7-114",
+    "number": 114,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "After serving as an interim supervisor for six months, David Park was officially _______ to director of logistics.",
+    "options": ["hesitated", "postponed", "estimated", "promoted"],
+    "answerIndex": 3,
+    "translation": "在擔任代理主管六個月後，David Park 正式晉升為物流總監。",
+    "explanation": "be promoted to + 職稱 表示「晉升為……」，符合上下文升遷語境。hesitated（猶豫）、postponed（延後）、estimated（估計）皆不合句意。",
+    "vocabItems": [
+      { "word": "hesitate", "partOfSpeech": "v.", "meaning": "猶豫、遲疑" },
+      { "word": "postpone", "partOfSpeech": "v.", "meaning": "延後、推遲" },
+      { "word": "estimate", "partOfSpeech": "v.", "meaning": "估計、預估" },
+      { "word": "promote", "partOfSpeech": "v.", "meaning": "晉升；推廣" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s7-interim-supervisor",
+        "phrase": "interim supervisor",
+        "meaning": "代理主管、臨時主管",
+        "example": "After serving as an interim supervisor for six months, David Park was officially promoted to director of logistics.",
+        "exampleZh": "在擔任代理主管六個月後，David Park 正式晉升為物流總監。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s7-115",
+    "number": 115,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "Full-time employees are eligible for dental and vision coverage _______ ninety days of continuous employment.",
+    "options": ["following", "although", "unless", "whereas"],
+    "answerIndex": 0,
+    "translation": "正職員工在連續任職滿九十天後，即符合牙科與視力保險的資格。",
+    "explanation": "空格後接名詞片語 ninety days of continuous employment，需使用介系詞；following 當介系詞時意為「在……之後」，符合句意，因此選 (A) following。其餘選項皆為連接詞。",
+    "phrases": [
+      {
+        "id": "phr-s7-eligible-for",
+        "phrase": "eligible for",
+        "meaning": "有資格獲得……、符合……條件",
+        "example": "Full-time employees are eligible for dental and vision coverage following ninety days of continuous employment.",
+        "exampleZh": "正職員工在連續任職滿九十天後，即符合牙科與視力保險的資格。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s7-116",
+    "number": 116,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Regular safety drills ensure that warehouse personnel respond _______ in the event of an equipment malfunction.",
+    "options": ["calm", "calmly", "calmness", "calmer"],
+    "answerIndex": 1,
+    "translation": "定期安全演練可確保倉儲人員在設備故障時冷靜應對。",
+    "explanation": "空格用來修飾動詞 respond（回應、應對），需要副詞形式，因此選 (B) calmly（冷靜地）。",
+    "phrases": [
+      {
+        "id": "phr-s7-in-the-event-of",
+        "phrase": "in the event of",
+        "meaning": "萬一發生……、倘若發生……",
+        "example": "Regular safety drills ensure that warehouse personnel respond calmly in the event of an equipment malfunction.",
+        "exampleZh": "定期安全演練可確保倉儲人員在設備故障時冷靜應對。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s7-117",
+    "number": 117,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "The HR team revised the employee handbook to _______ recent changes in flexible scheduling guidelines.",
+    "options": ["occupy", "convince", "reflect", "exceed"],
+    "answerIndex": 2,
+    "translation": "人資團隊修訂了員工手冊，以反映彈性排班規範的最新變動。",
+    "explanation": "reflect 意為「反映、體現」，reflect recent changes（反映近期變動）為常見商務搭配。occupy（佔據）、convince（說服）、exceed（超過）皆不符句意。",
+    "vocabItems": [
+      { "word": "occupy", "partOfSpeech": "v.", "meaning": "佔據、佔用" },
+      { "word": "convince", "partOfSpeech": "v.", "meaning": "說服、使確信" },
+      { "word": "reflect", "partOfSpeech": "v.", "meaning": "反映、體現" },
+      { "word": "exceed", "partOfSpeech": "v.", "meaning": "超過、超越" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s7-flexible-scheduling",
+        "phrase": "flexible scheduling",
+        "meaning": "彈性排班、彈性工時安排",
+        "example": "The HR team revised the employee handbook to reflect recent changes in flexible scheduling guidelines.",
+        "exampleZh": "人資團隊修訂了員工手冊，以反映彈性排班規範的最新變動。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s7-118",
+    "number": 118,
+    "category": "tense",
+    "categoryLabel": "時態語態",
+    "sentence": "The workplace compliance training module _______ last quarter to incorporate updated data-privacy regulations.",
+    "options": ["was redesigned", "redesigned", "has redesigned", "will redesign"],
+    "answerIndex": 0,
+    "translation": "職場法遵培訓模組於上一季經過重新設計，以納入更新後的資料隱私法規。",
+    "explanation": "主詞 training module（培訓模組）是「被重新設計」，且時間副詞為過去時間 last quarter（上一季），故應使用過去簡單被動語態，選 (A) was redesigned。"
+  },
+  {
+    "id": "p5-s7-119",
+    "number": 119,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "With over a decade of recruiting experience, Ms. Patel is _______ qualified to lead the talent acquisition team.",
+    "options": ["exception", "exceptional", "except", "exceptionally"],
+    "answerIndex": 3,
+    "translation": "憑藉超過十年的招募經驗，Patel 女士非常適任帶領人才招募團隊。",
+    "explanation": "空格位於 be 動詞 is 與形容詞 qualified（具備資格的）之間，需填入副詞來修飾形容詞，因此選 (D) exceptionally（格外地、非常）。",
+    "phrases": [
+      {
+        "id": "phr-s7-talent-acquisition",
+        "phrase": "talent acquisition",
+        "meaning": "人才招募、人才延攬",
+        "example": "With over a decade of recruiting experience, Ms. Patel is exceptionally qualified to lead the talent acquisition team.",
+        "exampleZh": "憑藉超過十年的招募經驗，Patel 女士非常適任帶領人才招募團隊。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s7-120",
+    "number": 120,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "_______ the high volume of applications received for the internship, the review process may take up to three weeks.",
+    "options": ["Provided that", "Even though", "Because of", "In case"],
+    "answerIndex": 2,
+    "translation": "由於實習計畫收到的申請件數眾多，審核流程可能需要長達三週的時間。",
+    "explanation": "空格後接名詞片語 the high volume of applications...，且句意表原因「因為、由於」，因此選介系詞片語 (C) Because of。其餘選項皆為連接詞，後須接子句。"
+  },
+  {
+    "id": "p5-s7-121",
+    "number": 121,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "As part of its retention strategy, the firm conducts annual salary surveys to ensure compensation remains _______.",
+    "options": ["reluctant", "competitive", "temporary", "hazardous"],
+    "answerIndex": 1,
+    "translation": "作為留才策略的一環，該公司每年進行薪資調查，以確保薪酬維持競爭力。",
+    "explanation": "competitive 意為「具競爭力的」，常與 salary、compensation 或 pricing 搭配使用。reluctant（不情願的）、temporary（暫時的）、hazardous（危險的）皆不符語意。",
+    "vocabItems": [
+      { "word": "reluctant", "partOfSpeech": "adj.", "meaning": "不情願的、勉強的" },
+      { "word": "competitive", "partOfSpeech": "adj.", "meaning": "具競爭力的" },
+      { "word": "temporary", "partOfSpeech": "adj.", "meaning": "暫時的、臨時的" },
+      { "word": "hazardous", "partOfSpeech": "adj.", "meaning": "危險的、有害的" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s7-retention-strategy",
+        "phrase": "retention strategy",
+        "meaning": "留才策略、員工留任計畫",
+        "example": "As part of its retention strategy, the firm conducts annual salary surveys to ensure compensation remains competitive.",
+        "exampleZh": "作為留才策略的一環，該公司每年進行薪資調查，以確保薪酬維持競爭力。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s7-122",
+    "number": 122,
+    "category": "pronoun",
+    "categoryLabel": "代名詞",
+    "sentence": "Any employee whose badge has expired must visit the security desk to have _______ replaced immediately.",
+    "options": ["its", "it", "itself", "they"],
+    "answerIndex": 1,
+    "translation": "任何識別證已過期的員工，都必須前往警衛室立即更換新證。",
+    "explanation": "空格為使役動詞 have 的受詞，指代前面單數名詞 badge（識別證），構成 have + 物 + 過去分詞 (replaced) 的結構，因此選受格代名詞 (B) it。"
+  },
+  {
+    "id": "p5-s7-123",
+    "number": 123,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "The career development stipend covers conference registration fees as well as _______ travel expenses.",
+    "options": ["associated", "associate", "association", "associating"],
+    "answerIndex": 0,
+    "translation": "職涯發展津貼涵蓋研討會報名費以及相關的差旅費用。",
+    "explanation": "空格位於名詞片語 travel expenses 之前，需填入分詞形容詞來修飾「相關的、附帶的」費用，因此選 (A) associated（相關的）。",
+    "phrases": [
+      {
+        "id": "phr-s7-career-development",
+        "phrase": "career development",
+        "meaning": "職涯發展",
+        "example": "The career development stipend covers conference registration fees as well as associated travel expenses.",
+        "exampleZh": "職涯發展津貼涵蓋研討會報名費以及相關的差旅費用。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s7-124",
+    "number": 124,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "During the exit interview, the departing specialist offered _______ feedback on how the training curriculum could be improved.",
+    "options": ["repetitive", "doubtful", "crowded", "constructive"],
+    "answerIndex": 3,
+    "translation": "在離職面談期間，即將離任的專員針對如何改善培訓課程提出了具建設性的回饋。",
+    "explanation": "constructive 意為「具建設性的」，constructive feedback（建設性意見／回饋）為高頻商務搭配詞。repetitive（重複的）、doubtful（懷疑的）、crowded（擁擠的）皆不符句意。",
+    "vocabItems": [
+      { "word": "repetitive", "partOfSpeech": "adj.", "meaning": "重複的、單調的" },
+      { "word": "doubtful", "partOfSpeech": "adj.", "meaning": "懷疑的、不確定的" },
+      { "word": "crowded", "partOfSpeech": "adj.", "meaning": "擁擠的" },
+      { "word": "constructive", "partOfSpeech": "adj.", "meaning": "具建設性的" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s7-constructive-feedback",
+        "phrase": "constructive feedback",
+        "meaning": "建設性回饋、有益的建議",
+        "example": "During the exit interview, the departing specialist offered constructive feedback on how the training curriculum could be improved.",
+        "exampleZh": "在離職面談期間，即將離任的專員針對如何改善培訓課程提出了具建設性的回饋。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s7-125",
+    "number": 125,
+    "category": "tense",
+    "categoryLabel": "時態語態",
+    "sentence": "Currently, the human resources department _______ interviews for two newly created cybersecurity specialist positions.",
+    "options": ["conducted", "is conducting", "had conducted", "will have conducted"],
+    "answerIndex": 1,
+    "translation": "目前人力資源部門正在為兩個新設的資安專員職缺進行面試。",
+    "explanation": "句首副詞 Currently（目前）表示說話當下或現階段正在進行的動作，應搭配現在進行式，且主詞 department 為單數，因此選 (B) is conducting。"
+  },
+  {
+    "id": "p5-s7-126",
+    "number": 126,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Consistent _______ in leadership workshops is strongly factored into annual promotion decisions.",
+    "options": ["participate", "participant", "participation", "participatory"],
+    "answerIndex": 2,
+    "translation": "持續參與領導力工作坊是年度升遷決策的重要考量因素。",
+    "explanation": "空格前有形容詞 Consistent（持續的），後接介系詞 in 與單數動詞 is，需填入抽象名詞作為主詞，因此選 (C) participation（參與）。participant（參與者）為可數名詞單數，此處前無冠詞且語意指「參與行為」，故不選。",
+    "phrases": [
+      {
+        "id": "phr-s7-factor-into",
+        "phrase": "factor into",
+        "meaning": "將……納入考量、計入……之中",
+        "example": "Consistent participation in leadership workshops is strongly factored into annual promotion decisions.",
+        "exampleZh": "持續參與領導力工作坊是年度升遷決策的重要考量因素。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s7-127",
+    "number": 127,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "To qualify for internal transfer opportunities, employees must maintain a satisfactory _______ record for at least twelve months.",
+    "options": ["attendance", "appliance", "entrance", "allowance"],
+    "answerIndex": 0,
+    "translation": "為了符合內部轉調機會的資格，員工必須維持至少十二個月的良好出勤紀錄。",
+    "explanation": "attendance 意為「出勤、出席」，attendance record 為「出勤紀錄」。appliance（電器）、entrance（入口）、allowance（津貼、補助）皆不合句意。",
+    "vocabItems": [
+      { "word": "attendance", "partOfSpeech": "n.", "meaning": "出勤、出席" },
+      { "word": "appliance", "partOfSpeech": "n.", "meaning": "電器設備" },
+      { "word": "entrance", "partOfSpeech": "n.", "meaning": "入口；進入" },
+      { "word": "allowance", "partOfSpeech": "n.", "meaning": "津貼、零用金" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s7-internal-transfer",
+        "phrase": "internal transfer",
+        "meaning": "內部轉調、內部調職",
+        "example": "To qualify for internal transfer opportunities, employees must maintain a satisfactory attendance record for at least twelve months.",
+        "exampleZh": "為了符合內部轉調機會的資格，員工必須維持至少十二個月的良好出勤紀錄。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s7-128",
+    "number": 128,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "Employees may carry over up to five unused vacation days into the new fiscal year, _______ all remaining leave is approved by December 15.",
+    "options": ["despite", "regardless of", "except", "provided that"],
+    "answerIndex": 3,
+    "translation": "員工最多可將五天未使用的年假結轉至新會計年度，前提是所有剩餘休假須於十二月十五日前獲得核准。",
+    "explanation": "空格後接完整子句 all remaining leave is approved by December 15，表達條件「只要、前提是」，因此選從屬連接詞片語 (D) provided that。despite、regardless of 與 except 後方通常不直接接完整子句。",
+    "phrases": [
+      {
+        "id": "phr-s7-carry-over",
+        "phrase": "carry over",
+        "meaning": "結轉（假期／預算）、延續至下一期",
+        "example": "Employees may carry over up to five unused vacation days into the new fiscal year, provided that all remaining leave is approved by December 15.",
+        "exampleZh": "員工最多可將五天未使用的年假結轉至新會計年度，前提是所有剩餘休假須於十二月十五日前獲得核准。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s7-129",
+    "number": 129,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "The technical certification course is designed to _______ experienced technicians with advanced diagnostic techniques.",
+    "options": ["resign", "postpone", "equip", "submit"],
+    "answerIndex": 2,
+    "translation": "這門技術認證課程旨在讓資深技術人員掌握進階的診斷技術。",
+    "explanation": "equip ... with ... 意為「使……具備（技能、裝備等）」，為培訓情境中常見用法。resign（辭職）、postpone（延後）、submit（提交）皆不合結構與句意。",
+    "vocabItems": [
+      { "word": "resign", "partOfSpeech": "v.", "meaning": "辭職" },
+      { "word": "postpone", "partOfSpeech": "v.", "meaning": "延後、延期" },
+      { "word": "equip", "partOfSpeech": "v.", "meaning": "配備、使具備（能力）" },
+      { "word": "submit", "partOfSpeech": "v.", "meaning": "提交、呈遞" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s7-equip-with",
+        "phrase": "equip ... with",
+        "meaning": "使……具備……（技能／裝備）",
+        "example": "The technical certification course is designed to equip experienced technicians with advanced diagnostic techniques.",
+        "exampleZh": "這門技術認證課程旨在讓資深技術人員掌握進階的診斷技術。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s7-130",
+    "number": 130,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "A thorough _______ of each candidate's work history helped the hiring panel select the best fit for the team.",
+    "options": ["evaluate", "evaluation", "evaluative", "evaluated"],
+    "answerIndex": 1,
+    "translation": "對每位應徵者工作經歷的徹底評估，幫助徵才小組挑選出最適合團隊的人選。",
+    "explanation": "空格位於不定冠詞與形容詞 A thorough 之後、介系詞 of 之前，須填入單數名詞作為句子的主詞核心，因此選 (B) evaluation（評估）。"
+  }
+]

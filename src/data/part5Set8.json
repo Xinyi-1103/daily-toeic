@@ -1,0 +1,566 @@
+[
+  {
+    "id": "p5-s8-101",
+    "number": 101,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "The commercial lending officer reviewed the applicant's credit history _______ before approving the small-business loan.",
+    "options": ["carefully", "careful", "carefulness", "care"],
+    "answerIndex": 0,
+    "translation": "商業貸款專員在核准這筆中小企業貸款前，仔細審閱了申請人的信用紀錄。",
+    "explanation": "空格修飾前面的及物動詞片語 reviewed the applicant's credit history，需填入副詞，故選 (A) carefully（仔細地）。",
+    "phrases": [
+      {
+        "id": "phr-s8-credit-history",
+        "phrase": "credit history",
+        "meaning": "信用紀錄",
+        "example": "The commercial lending officer reviewed the applicant's credit history carefully before approving the small-business loan.",
+        "exampleZh": "商業貸款專員在核准這筆中小企業貸款前，仔細審閱了申請人的信用紀錄。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s8-102",
+    "number": 102,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "To lower overall portfolio risk, wealth advisors often recommend that clients _______ their investments across multiple asset classes.",
+    "options": ["hesitate", "diversify", "occupy", "postpone"],
+    "answerIndex": 1,
+    "translation": "為了降低整體投資組合的風險，理財顧問通常建議客戶將投資分散到多種資產類別。",
+    "explanation": "diversify 意為「使多樣化、分散（投資）」，與 across multiple asset classes（跨多種資產類別）及降低風險的語境最相符。",
+    "vocabItems": [
+      { "word": "hesitate", "partOfSpeech": "v.", "meaning": "猶豫、遲疑" },
+      { "word": "diversify", "partOfSpeech": "v.", "meaning": "使多樣化、分散投資" },
+      { "word": "occupy", "partOfSpeech": "v.", "meaning": "佔用；擔任" },
+      { "word": "postpone", "partOfSpeech": "v.", "meaning": "延期、延後" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s8-asset-class",
+        "phrase": "asset class",
+        "meaning": "資產類別",
+        "example": "Wealth advisors often recommend that clients diversify their investments across multiple asset classes.",
+        "exampleZh": "理財顧問通常建議客戶將投資分散到多種資產類別。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s8-103",
+    "number": 103,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "_______ the recent increase in central bank interest rates, corporate borrowing costs have risen noticeably this quarter.",
+    "options": ["Because", "Although", "Due to", "While"],
+    "answerIndex": 2,
+    "translation": "由於央行近期調升利率，本季企業借貸成本明顯上升。",
+    "explanation": "空格後接名詞片語 the recent increase in central bank interest rates，而非完整子句，且語意表示原因，故選介系詞片語 (C) Due to（由於）。",
+    "phrases": [
+      {
+        "id": "phr-s8-interest-rate",
+        "phrase": "interest rate",
+        "meaning": "利率",
+        "example": "Due to the recent increase in central bank interest rates, corporate borrowing costs have risen noticeably this quarter.",
+        "exampleZh": "由於央行近期調升利率，本季企業借貸成本明顯上升。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s8-104",
+    "number": 104,
+    "category": "tense",
+    "categoryLabel": "時態語態",
+    "sentence": "All quarterly corporate tax filings _______ by the external accounting firm before next Friday's statutory deadline.",
+    "options": ["will audit", "have audited", "are auditing", "will be audited"],
+    "answerIndex": 3,
+    "translation": "所有季度企業稅務申報資料將在下週五法定截止日前，由外部會計師事務所完成稽核。",
+    "explanation": "主詞 All quarterly corporate tax filings（企業稅務申報資料）為動作接受者，且有明確未來時間 before next Friday's statutory deadline，故選未來被動語態 (D) will be audited。",
+    "phrases": [
+      {
+        "id": "phr-s8-tax-filing",
+        "phrase": "tax filing",
+        "meaning": "稅務申報",
+        "example": "All quarterly corporate tax filings will be audited by the external accounting firm before next Friday's statutory deadline.",
+        "exampleZh": "所有季度企業稅務申報資料將在下週五法定截止日前，由外部會計師事務所完成稽核。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s8-105",
+    "number": 105,
+    "category": "pronoun",
+    "categoryLabel": "代名詞",
+    "sentence": "Policyholders can update _______ beneficiary designations anytime through the insurance portal.",
+    "options": ["their", "theirs", "them", "themselves"],
+    "answerIndex": 0,
+    "translation": "保單持有人可隨時透過保險入口網站更新其受益人指定資料。",
+    "explanation": "空格後接名詞片語 beneficiary designations，需要所有格形容詞修飾名詞，故選 (A) their。",
+    "phrases": [
+      {
+        "id": "phr-s8-beneficiary-designation",
+        "phrase": "beneficiary designation",
+        "meaning": "受益人指定",
+        "example": "Policyholders can update their beneficiary designations anytime through the insurance portal.",
+        "exampleZh": "保單持有人可隨時透過保險入口網站更新其受益人指定資料。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s8-106",
+    "number": 106,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Harbor Trust Bank offers _______ mortgage terms to first-time homebuyers with verified income.",
+    "options": ["attract", "attractive", "attractively", "attraction"],
+    "answerIndex": 1,
+    "translation": "海港信託銀行為具備經核實收入的首購族提供具吸引力的房貸條件。",
+    "explanation": "空格位於名詞片語 mortgage terms 之前，需使用形容詞修飾名詞，故選 (B) attractive（具吸引力的）。",
+    "phrases": [
+      {
+        "id": "phr-s8-mortgage-terms",
+        "phrase": "mortgage terms",
+        "meaning": "房貸條件、抵押貸款條款",
+        "example": "Harbor Trust Bank offers attractive mortgage terms to first-time homebuyers with verified income.",
+        "exampleZh": "海港信託銀行為具備經核實收入的首購族提供具吸引力的房貸條件。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s8-107",
+    "number": 107,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Because the storm damaged several insured warehouses, the claims adjuster will _______ the total repair expenses this week.",
+    "options": ["imitate", "decorate", "assess", "persuade"],
+    "answerIndex": 2,
+    "translation": "由於暴風雨損毀了數間投保倉庫，理賠公證人本週將評估總維修費用。",
+    "explanation": "assess 意為「評估、核定」，符合理賠人員評估損失或維修費用的職責；其餘選項 imitate（模仿）、decorate（裝飾）、persuade（說服）皆不合句意。",
+    "vocabItems": [
+      { "word": "imitate", "partOfSpeech": "v.", "meaning": "模仿、仿效" },
+      { "word": "decorate", "partOfSpeech": "v.", "meaning": "裝飾、佈置" },
+      { "word": "assess", "partOfSpeech": "v.", "meaning": "評估、核定" },
+      { "word": "persuade", "partOfSpeech": "v.", "meaning": "說服、勸說" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s8-claims-adjuster",
+        "phrase": "claims adjuster",
+        "meaning": "理賠公證人、理賠調查員",
+        "example": "The claims adjuster will assess the total repair expenses this week.",
+        "exampleZh": "理賠公證人本週將評估總維修費用。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s8-108",
+    "number": 108,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "_______ the company qualifies for research and development tax credits, its effective tax rate will fall below twenty percent.",
+    "options": ["Despite", "Without", "Except for", "Provided that"],
+    "answerIndex": 3,
+    "translation": "只要該公司符合研發稅務抵減資格，其實質稅率就會降至百分之二十以下。",
+    "explanation": "空格後接完整子句，且語意為條件「只要、假如」，故選從屬連接詞片語 (D) Provided that。Despite、Without、Except for 皆為介系詞，後不可直接接完整子句。",
+    "phrases": [
+      {
+        "id": "phr-s8-tax-credit",
+        "phrase": "tax credit",
+        "meaning": "稅務抵減、稅額扣抵",
+        "example": "Provided that the company qualifies for research and development tax credits, its effective tax rate will fall below twenty percent.",
+        "exampleZh": "只要該公司符合研發稅務抵減資格，其實質稅率就會降至百分之二十以下。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s8-109",
+    "number": 109,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Accurate _______ of capital gains is essential for institutional investors preparing annual financial statements.",
+    "options": ["calculation", "calculate", "calculated", "calculatingly"],
+    "answerIndex": 0,
+    "translation": "精確計算資本利得對正在編製年度財務報表的機構投資人至關重要。",
+    "explanation": "空格位於形容詞 Accurate 與介系詞 of 之間，在句中作主詞核心，需填入名詞，故選 (A) calculation（計算）。",
+    "phrases": [
+      {
+        "id": "phr-s8-capital-gains",
+        "phrase": "capital gains",
+        "meaning": "資本利得",
+        "example": "Accurate calculation of capital gains is essential for institutional investors.",
+        "exampleZh": "精確計算資本利得對機構投資人至關重要。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s8-110",
+    "number": 110,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "The municipal bond issue was heavily oversubscribed because investors sought a _______ source of fixed income.",
+    "options": ["fragile", "reliable", "crowded", "temporary"],
+    "answerIndex": 1,
+    "translation": "這批市政債券發行出現大幅超額認購，因為投資人尋求可靠的固定收益來源。",
+    "explanation": "reliable 意為「可靠的、穩健的」，與 fixed income（固定收益）及債券受歡迎的原因相符。fragile（脆弱的）、crowded（擁擠的）、temporary（暫時的）皆不符。",
+    "vocabItems": [
+      { "word": "fragile", "partOfSpeech": "adj.", "meaning": "脆弱的、易損的" },
+      { "word": "reliable", "partOfSpeech": "adj.", "meaning": "可靠的、值得信賴的" },
+      { "word": "crowded", "partOfSpeech": "adj.", "meaning": "擁擠的" },
+      { "word": "temporary", "partOfSpeech": "adj.", "meaning": "暫時的、臨時的" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s8-fixed-income",
+        "phrase": "fixed income",
+        "meaning": "固定收益",
+        "example": "Investors sought a reliable source of fixed income during periods of market volatility.",
+        "exampleZh": "投資人在市場波動期間尋求可靠的固定收益來源。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s8-111",
+    "number": 111,
+    "category": "tense",
+    "categoryLabel": "時態語態",
+    "sentence": "Since launching its digital checking account two years ago, Meridian Bank _______ more than 400,000 new retail customers.",
+    "options": ["attracts", "will attract", "has attracted", "is attracting"],
+    "answerIndex": 2,
+    "translation": "自兩年前推出數位支票帳戶以來，子午線銀行已吸引了超過四十萬名新零售客戶。",
+    "explanation": "句首有 Since + 過去時間點（two years ago），表示動作從過去持續至今的累積成果，主要子句應使用現在完成式，故選 (C) has attracted。"
+  },
+  {
+    "id": "p5-s8-112",
+    "number": 112,
+    "category": "pronoun",
+    "categoryLabel": "代名詞",
+    "sentence": "After completing the wire transfer form, the corporate treasurer signed _______ and sent a confirmation copy to the vendor.",
+    "options": ["they", "them", "its", "it"],
+    "answerIndex": 3,
+    "translation": "填寫完電匯申請表後，公司財務主管在表格上簽名，並將確認副本寄給供應商。",
+    "explanation": "空格作及物動詞 signed 的受詞，指代前面單數名詞片語 the wire transfer form，故選受格單數代名詞 (D) it。"
+  },
+  {
+    "id": "p5-s8-113",
+    "number": 113,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Shareholders expressed strong _______ with the board's decision to raise the quarterly dividend by eight percent.",
+    "options": ["satisfaction", "satisfy", "satisfactory", "satisfyingly"],
+    "answerIndex": 0,
+    "translation": "股東對董事會將季度股息調高百分之八的決定表達高度滿意。",
+    "explanation": "空格位於及物動詞 expressed 與形容詞 strong 之後，作為受詞核心，需填入名詞，故選 (A) satisfaction（滿意）。",
+    "phrases": [
+      {
+        "id": "phr-s8-quarterly-dividend",
+        "phrase": "quarterly dividend",
+        "meaning": "季度股息、季配息",
+        "example": "Shareholders expressed strong satisfaction with the board's decision to raise the quarterly dividend.",
+        "exampleZh": "股東對董事會調高季度股息的決定表達高度滿意。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s8-114",
+    "number": 114,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Under the new health plan, employees must pay an annual _______ of $500 before insurance coverage pays for routine outpatient visits.",
+    "options": ["receipt", "deductible", "signature", "brochure"],
+    "answerIndex": 1,
+    "translation": "依據新健保方案，員工每年必須先自行負擔五百美元的自負額，保險才會給付一般門診費用。",
+    "explanation": "deductible 作名詞時在保險用語中指「自負額、免賠額」，與 pay an annual ... before insurance coverage pays 語意完全吻合。",
+    "vocabItems": [
+      { "word": "receipt", "partOfSpeech": "n.", "meaning": "收據" },
+      { "word": "deductible", "partOfSpeech": "n.", "meaning": "（保險）自負額、免賠額" },
+      { "word": "signature", "partOfSpeech": "n.", "meaning": "簽名" },
+      { "word": "brochure", "partOfSpeech": "n.", "meaning": "手冊、摺頁簡介" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s8-insurance-coverage",
+        "phrase": "insurance coverage",
+        "meaning": "保險保障範圍、承保範圍",
+        "example": "Employees should review their insurance coverage details before scheduling specialist appointments.",
+        "exampleZh": "員工在預約專科門診前應先查看保險承保範圍細節。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s8-115",
+    "number": 115,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "_______ equity markets experienced sharp swings earlier this month, long-term pension funds maintained steady allocations.",
+    "options": ["During", "Unless", "Although", "Regardless of"],
+    "answerIndex": 2,
+    "translation": "儘管股市本月初經歷劇烈震盪，長期退休基金仍維持穩定的資產配置。",
+    "explanation": "空格後接完整子句 equity markets experienced sharp swings...，且前後句意呈轉折讓步關係，故選連接詞 (C) Although（雖然、儘管）。During 與 Regardless of 為介系詞；Unless（除非）語意不合。"
+  },
+  {
+    "id": "p5-s8-116",
+    "number": 116,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Each subsidiary must maintain _______ tax documentation for at least seven years in case of a government audit.",
+    "options": ["comprehend", "comprehension", "comprehensively", "comprehensive"],
+    "answerIndex": 3,
+    "translation": "每家子公司都必須保存完整的稅務文件至少七年，以備政府查帳。",
+    "explanation": "空格修飾後方的名詞片語 tax documentation，需填入形容詞，故選 (D) comprehensive（全面的、詳盡的）。",
+    "phrases": [
+      {
+        "id": "phr-s8-tax-documentation",
+        "phrase": "tax documentation",
+        "meaning": "稅務憑證、報稅文件",
+        "example": "Each subsidiary must maintain comprehensive tax documentation for at least seven years.",
+        "exampleZh": "每家子公司都必須保存完整的稅務文件至少七年。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s8-117",
+    "number": 117,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "The compliance department issued an internal memo reminding staff not to _______ confidential client account balances with unauthorized parties.",
+    "options": ["disclose", "renovate", "manufacture", "enroll"],
+    "answerIndex": 0,
+    "translation": "法遵部門發布內部備忘錄，提醒員工切勿向未經授權的第三方揭露客戶機密帳戶餘額。",
+    "explanation": "disclose 意為「揭露、洩漏」，與 confidential client account balances（機密客戶帳戶餘額）及 unauthorized parties 搭配最自然。",
+    "vocabItems": [
+      { "word": "disclose", "partOfSpeech": "v.", "meaning": "揭露、公開" },
+      { "word": "renovate", "partOfSpeech": "v.", "meaning": "翻新、整修" },
+      { "word": "manufacture", "partOfSpeech": "v.", "meaning": "製造、生產" },
+      { "word": "enroll", "partOfSpeech": "v.", "meaning": "註冊、加入" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s8-account-balance",
+        "phrase": "account balance",
+        "meaning": "帳戶餘額",
+        "example": "Staff must not disclose confidential client account balances with unauthorized parties.",
+        "exampleZh": "員工切勿向未經授權的第三方揭露客戶機密帳戶餘額。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s8-118",
+    "number": 118,
+    "category": "tense",
+    "categoryLabel": "時態語態",
+    "sentence": "Last year, the brokerage firm _______ automated fraud-detection software across all online trading platforms.",
+    "options": ["implements", "implemented", "will implement", "was implemented"],
+    "answerIndex": 1,
+    "translation": "去年，該證券經紀公司在所有線上交易平台上導入了自動化詐欺偵測軟體。",
+    "explanation": "句首有明確過去時間副詞 Last year，且主詞 the brokerage firm 為主動執行「導入軟體」的動作，後接直接受詞 automated fraud-detection software，故選過去簡單式主動語態 (B) implemented。"
+  },
+  {
+    "id": "p5-s8-119",
+    "number": 119,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Analysts expect corporate profit margins to improve _______ once overseas supply costs stabilize.",
+    "options": ["gradual", "graduality", "gradually", "more gradual"],
+    "answerIndex": 2,
+    "translation": "分析師預期一旦海外供應成本回穩，企業利潤率將會逐步改善。",
+    "explanation": "空格修飾前面的不及物動詞 improve，需要副詞，故選 (C) gradually（逐步地、漸進地）。",
+    "phrases": [
+      {
+        "id": "phr-s8-profit-margin",
+        "phrase": "profit margin",
+        "meaning": "利潤率",
+        "example": "Analysts expect corporate profit margins to improve gradually once overseas supply costs stabilize.",
+        "exampleZh": "分析師預期一旦海外供應成本回穩，企業利潤率將會逐步改善。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s8-120",
+    "number": 120,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Corporations that fail to remit payroll withholding taxes on time may incur substantial _______ from the revenue agency.",
+    "options": ["discounts", "compliments", "invitations", "penalties"],
+    "answerIndex": 3,
+    "translation": "未能按時匯繳薪資扣繳稅款的企業，可能會面臨稅務機關高額的罰鍰。",
+    "explanation": "penalties 意為「罰款、罰鍰」，常與動詞 incur（招致、蒙受）搭配使用，符合未準時繳稅的後果。",
+    "vocabItems": [
+      { "word": "discounts", "partOfSpeech": "n.", "meaning": "折扣" },
+      { "word": "compliments", "partOfSpeech": "n.", "meaning": "讚美、恭維" },
+      { "word": "invitations", "partOfSpeech": "n.", "meaning": "邀請函" },
+      { "word": "penalties", "partOfSpeech": "n.", "meaning": "罰款、處罰" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s8-withholding-tax",
+        "phrase": "withholding tax",
+        "meaning": "扣繳稅款、預扣稅",
+        "example": "Corporations that fail to remit payroll withholding taxes on time may incur substantial penalties.",
+        "exampleZh": "未能按時匯繳薪資扣繳稅款的企業，可能會面臨高額罰鍰。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s8-121",
+    "number": 121,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "_______ submitting a claim for property damage, insured business owners should photograph the affected area and retain all repair invoices.",
+    "options": ["Prior to", "In addition", "Because of", "Even if"],
+    "answerIndex": 0,
+    "translation": "在提交財產損失理賠申請之前，投保的企業主應拍攝受損區域並保留所有維修發票。",
+    "explanation": "空格後接動名詞片語 submitting a claim...，語意表示「在……之前」，故選介系詞片語 (A) Prior to。(B) In addition 為副詞片語，不可直接接動名詞；(D) Even if 後須接子句；(C) Because of 語意不合。"
+  },
+  {
+    "id": "p5-s8-122",
+    "number": 122,
+    "category": "pronoun",
+    "categoryLabel": "代名詞",
+    "sentence": "The senior tax partner reviewed the complex merger structure _______ rather than delegating the task to a junior associate.",
+    "options": ["her", "herself", "hers", "she"],
+    "answerIndex": 1,
+    "translation": "資深稅務合夥人親自審閱了這項複雜的併購架構，而未將工作交辦給初階律師／專員。",
+    "explanation": "空格位於受詞之後用來強調主詞 The senior tax partner（女性）親自執行動作，應使用反身代名詞，故選 (B) herself。"
+  },
+  {
+    "id": "p5-s8-123",
+    "number": 123,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Property insurance premiums vary significantly depending on the building's location and its _______ to severe weather events.",
+    "options": ["expose", "exposed", "exposure", "exposing"],
+    "answerIndex": 2,
+    "translation": "財產保險費率會因建築物所在地及其暴露於極端天氣事件的風險程度而有顯著差異。",
+    "explanation": "空格位於所有格代名詞 its 之後，且作介系詞 on 的並列受詞，需要名詞，故選 (C) exposure（暴露、風險敞口）。",
+    "phrases": [
+      {
+        "id": "phr-s8-insurance-premium",
+        "phrase": "insurance premium",
+        "meaning": "保險費、保費",
+        "example": "Property insurance premiums vary significantly depending on the building's location.",
+        "exampleZh": "財產保險費率會因建築物所在地而有顯著差異。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s8-124",
+    "number": 124,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Before extending a multi-million-dollar credit line, the underwriting team must _______ that the borrower's collateral meets valuation standards.",
+    "options": ["postpone", "neglect", "withdraw", "verify"],
+    "answerIndex": 3,
+    "translation": "在核發數百萬美元的信用額度之前，授信團隊必須核實借款人的擔保品符合估價標準。",
+    "explanation": "verify 意為「核實、查證」，與後接 that 子句確認擔保品估值標準相符。postpone（延後）、neglect（忽略）、withdraw（撤回／提領）皆不合句意。",
+    "vocabItems": [
+      { "word": "postpone", "partOfSpeech": "v.", "meaning": "延後、推遲" },
+      { "word": "neglect", "partOfSpeech": "v.", "meaning": "忽視、疏忽" },
+      { "word": "withdraw", "partOfSpeech": "v.", "meaning": "撤回；提款" },
+      { "word": "verify", "partOfSpeech": "v.", "meaning": "核實、查證" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s8-credit-line",
+        "phrase": "credit line",
+        "meaning": "信用額度、授信額度",
+        "example": "Before extending a credit line, the bank evaluates the borrower's financial statements.",
+        "exampleZh": "在核發信用額度前，銀行會評估借款人的財務報表。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s8-125",
+    "number": 125,
+    "category": "tense",
+    "categoryLabel": "時態語態",
+    "sentence": "By the time the fiscal year closes on December 31, the finance team _______ all intercompany tax reconciliations.",
+    "options": ["will have completed", "completes", "had completed", "is completing"],
+    "answerIndex": 0,
+    "translation": "到十二月三十一日會計年度結束時，財務團隊將已完成所有集團內部稅務對帳工作。",
+    "explanation": "時間副詞子句 By the time + 現在簡單式（closes）表示未來的某一截止時間點，主要子句應使用未來完成式以強調屆時已完成的動作，故選 (A) will have completed。"
+  },
+  {
+    "id": "p5-s8-126",
+    "number": 126,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Eligible small enterprises may claim a tax _______ for equipment upgrades purchased during the current fiscal year.",
+    "options": ["deduct", "deduction", "deductible", "deductively"],
+    "answerIndex": 1,
+    "translation": "符合資格的小型企業可就本會計年度購買的設備升級申報稅務扣除額。",
+    "explanation": "空格位於不定冠詞 a 與名詞修飾語 tax 之後，作動詞 claim 的受詞，需填入可數名詞，故選 (B) deduction（扣除額）。",
+    "phrases": [
+      {
+        "id": "phr-s8-fiscal-year",
+        "phrase": "fiscal year",
+        "meaning": "會計年度、財政年度",
+        "example": "Eligible small enterprises may claim a tax deduction for equipment upgrades purchased during the current fiscal year.",
+        "exampleZh": "符合資格的小型企業可就本會計年度購買的設備升級申報稅務扣除額。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s8-127",
+    "number": 127,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "To protect savers from inflation, the central bank governor pledged to maintain price _______ throughout the economic recovery.",
+    "options": ["curiosity", "hospitality", "stability", "scarcity"],
+    "answerIndex": 2,
+    "translation": "為保護儲戶免受通膨衝擊，央行總裁承諾在經濟復甦期間維持物價穩定。",
+    "explanation": "stability 意為「穩定性」，price stability（物價穩定）為財經及銀行領域固定搭配詞。",
+    "vocabItems": [
+      { "word": "curiosity", "partOfSpeech": "n.", "meaning": "好奇心" },
+      { "word": "hospitality", "partOfSpeech": "n.", "meaning": "款待、餐旅業" },
+      { "word": "stability", "partOfSpeech": "n.", "meaning": "穩定、穩固" },
+      { "word": "scarcity", "partOfSpeech": "n.", "meaning": "缺乏、稀缺" }
+    ]
+  },
+  {
+    "id": "p5-s8-128",
+    "number": 128,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "_______ standard savings accounts, high-yield certificates of deposit typically restrict early withdrawals without a fee.",
+    "options": ["Whereas", "Except that", "Despite of", "Unlike"],
+    "answerIndex": 3,
+    "translation": "與一般儲蓄帳戶不同，高收益定存單通常會限制提前解約，否則須收取手續費。",
+    "explanation": "空格後接名詞片語 standard savings accounts，表達兩者對比「與……不同」，故選介系詞 (D) Unlike。(A) Whereas 為連接詞；(B) Except that 後接子句；(C) Despite of 為錯誤用法（應為 Despite 或 In spite of）。"
+  },
+  {
+    "id": "p5-s8-129",
+    "number": 129,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Fund managers must adhere _______ to fiduciary standards when executing trades on behalf of pension clients.",
+    "options": ["strictly", "strict", "strictness", "stricter"],
+    "answerIndex": 0,
+    "translation": "基金經理人在代表退休金客戶執行交易時，必須嚴格遵守受託人標準。",
+    "explanation": "空格位於不及物動詞 adhere 與介系詞 to 之間，用來修飾動詞 adhere，需填入副詞，故選 (A) strictly（嚴格地）。"
+  },
+  {
+    "id": "p5-s8-130",
+    "number": 130,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Because the insurer is licensed across twelve jurisdictions, its legal team continuously monitors _______ changes affecting policy disclosures.",
+    "options": ["decorative", "regulatory", "recreational", "voluntary"],
+    "answerIndex": 1,
+    "translation": "由於該保險公司在十二個司法管轄區持有執照，其法務團隊持續關注影響保單揭露規定的法規變動。",
+    "explanation": "regulatory 意為「法規的、監管的」，與 legal team（法務團隊）及 policy disclosures（保單揭露）搭配最貼切。",
+    "vocabItems": [
+      { "word": "decorative", "partOfSpeech": "adj.", "meaning": "裝飾性的" },
+      { "word": "regulatory", "partOfSpeech": "adj.", "meaning": "法規的、監管的" },
+      { "word": "recreational", "partOfSpeech": "adj.", "meaning": "娛樂的、休閒的" },
+      { "word": "voluntary", "partOfSpeech": "adj.", "meaning": "自願的、志願的" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s8-regulatory-changes",
+        "phrase": "regulatory changes",
+        "meaning": "法規變動、監管規定調整",
+        "example": "The bank's legal team continuously monitors regulatory changes affecting consumer lending.",
+        "exampleZh": "銀行的法務團隊持續關注影響消費貸款的法規變動。"
+      }
+    ]
+  }
+]

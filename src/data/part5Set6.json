@@ -1,0 +1,539 @@
+[
+  {
+    "id": "p5-s6-101",
+    "number": 101,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "The boutique hotel's concierge desk is _______ staffed around the clock to assist international guests with restaurant bookings.",
+    "options": ["continuous", "continuously", "continue", "continuation"],
+    "answerIndex": 1,
+    "translation": "這家精品飯店的禮賓服務台全天候持續安排人員駐守，協助國際旅客預訂餐廳。",
+    "explanation": "空格位於助動詞 is 與過去分詞 staffed 之間，用來修飾被動語態動詞 staffed，需填入副詞，故選 (B) continuously（持續地）。",
+    "phrases": [
+      {
+        "id": "phr-s6-around-the-clock",
+        "phrase": "around the clock",
+        "meaning": "全天候、日以繼夜地",
+        "example": "The boutique hotel's concierge desk is continuously staffed around the clock to assist international guests with restaurant bookings.",
+        "exampleZh": "這家精品飯店的禮賓服務台全天候持續安排人員駐守，協助國際旅客預訂餐廳。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s6-102",
+    "number": 102,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Before signing the five-year commercial lease, the tenant's legal counsel carefully reviewed every _______ regarding maintenance responsibilities.",
+    "options": ["appetite", "luggage", "clause", "balcony"],
+    "answerIndex": 2,
+    "translation": "在簽署五年期商業租約前，承租方的法律顧問仔細審閱了每一項關於維修責任的條款。",
+    "explanation": "clause 意為「（合約或法律文件的）條款」，符合 commercial lease（商業租約）與 reviewed（審閱）的語境。appetite（食慾）、luggage（行李）、balcony（陽台）皆不合句意。",
+    "vocabItems": [
+      { "word": "appetite", "partOfSpeech": "n.", "meaning": "食慾、胃口" },
+      { "word": "luggage", "partOfSpeech": "n.", "meaning": "行李" },
+      { "word": "clause", "partOfSpeech": "n.", "meaning": "（合約、法律）條款" },
+      { "word": "balcony", "partOfSpeech": "n.", "meaning": "陽台" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s6-commercial-lease",
+        "phrase": "commercial lease",
+        "meaning": "商業租賃合約",
+        "example": "Before signing the five-year commercial lease, the tenant's legal counsel carefully reviewed every clause regarding maintenance responsibilities.",
+        "exampleZh": "在簽署五年期商業租約前，承租方的法律顧問仔細審閱了每一項關於維修責任的條款。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s6-103",
+    "number": 103,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "_______ the extensive lobby renovation next month, the main entrance on Oak Street will remain accessible to all hotel patrons.",
+    "options": ["Despite", "Although", "Because", "Even if"],
+    "answerIndex": 0,
+    "translation": "儘管下個月大廳將進行大規模翻修，位於橡樹街的主入口仍會對所有飯店賓客開放。",
+    "explanation": "空格後接名詞片語 the extensive lobby renovation next month，需使用介系詞，且前後語意為讓步轉折「儘管」，故選 (A) Despite。(B) Although、(C) Because、(D) Even if 皆為連接詞，後須接完整子句。",
+    "phrases": [
+      {
+        "id": "phr-s6-remain-accessible",
+        "phrase": "remain accessible to",
+        "meaning": "持續對……開放使用",
+        "example": "Despite the extensive lobby renovation next month, the main entrance on Oak Street will remain accessible to all hotel patrons.",
+        "exampleZh": "儘管下個月大廳將進行大規模翻修，位於橡樹街的主入口仍會對所有飯店賓客開放。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s6-104",
+    "number": 104,
+    "category": "pronoun",
+    "categoryLabel": "代名詞",
+    "sentence": "Property managers should remind residents to update _______ emergency contact details whenever a household member moves out.",
+    "options": ["they", "them", "theirs", "their"],
+    "answerIndex": 3,
+    "translation": "物業管理人員應提醒住戶，每當有家庭成員搬離時，務必更新他們的緊急聯絡資訊。",
+    "explanation": "空格後有名詞片語 emergency contact details，需填入所有格限定詞來修飾該名詞片語，指代複數名詞 residents，故選 (D) their。",
+    "phrases": [
+      {
+        "id": "phr-s6-property-manager",
+        "phrase": "property manager",
+        "meaning": "物業管理人員、房產經理",
+        "example": "Property managers should remind residents to update their emergency contact details whenever a household member moves out.",
+        "exampleZh": "物業管理人員應提醒住戶，每當有家庭成員搬離時，務必更新他們的緊急聯絡資訊。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s6-105",
+    "number": 105,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "The architectural firm proposed a _______ glass atrium that would flood the lower retail concourse with natural daylight.",
+    "options": ["spacious", "spaciously", "spaciousness", "space"],
+    "answerIndex": 0,
+    "translation": "這家建築事務所提出了一個寬敞的玻璃中庭設計，讓下層零售廣場充滿自然採光。",
+    "explanation": "空格位於冠詞 a 與名詞片語 glass atrium 之間，需填入形容詞來修飾 glass atrium，故選 (A) spacious（寬敞的）。"
+  },
+  {
+    "id": "p5-s6-106",
+    "number": 106,
+    "category": "tense",
+    "categoryLabel": "時態語態",
+    "sentence": "By the time the city building inspector arrives on Friday morning, the contractors _______ installing the fire suppression sprinklers.",
+    "options": ["complete", "were completing", "will have completed", "had completed"],
+    "answerIndex": 2,
+    "translation": "到了週五上午市府建築稽查員抵達時，承包商將已完成消防灑水系統的安裝。",
+    "explanation": "時間副詞子句 By the time ... arrives 使用現在簡單式表未來時間點，主要子句表示「在未來某時間點之前已經完成」，應用未來完成式 will have completed，故選 (C)。",
+    "phrases": [
+      {
+        "id": "phr-s6-building-inspector",
+        "phrase": "building inspector",
+        "meaning": "建築稽查員、建管檢查員",
+        "example": "By the time the city building inspector arrives on Friday morning, the contractors will have completed installing the fire suppression sprinklers.",
+        "exampleZh": "到了週五上午市府建築稽查員抵達時，承包商將已完成消防灑水系統的安裝。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s6-107",
+    "number": 107,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Because the waterfront bistro seats only forty diners at a time, advance reservations are strongly _______ on weekends.",
+    "options": ["delayed", "recommended", "canceled", "prohibited"],
+    "answerIndex": 1,
+    "translation": "由於這家海濱小酒館每次僅能容納四十位顧客，週末期間強烈建議事先訂位。",
+    "explanation": "strongly recommended（強烈建議）為多益餐旅與服務類常見搭配詞，符合座位有限需提前訂位的語意。delayed（延遲）、canceled（取消）、prohibited（禁止）皆不符。",
+    "vocabItems": [
+      { "word": "delay", "partOfSpeech": "v.", "meaning": "延遲、耽擱" },
+      { "word": "recommend", "partOfSpeech": "v.", "meaning": "建議、推薦" },
+      { "word": "cancel", "partOfSpeech": "v.", "meaning": "取消" },
+      { "word": "prohibit", "partOfSpeech": "v.", "meaning": "禁止" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s6-advance-reservation",
+        "phrase": "advance reservation",
+        "meaning": "事先預訂、提前訂位",
+        "example": "Because the waterfront bistro seats only forty diners at a time, advance reservations are strongly recommended on weekends.",
+        "exampleZh": "由於這家海濱小酒館每次僅能容納四十位顧客，週末期間強烈建議事先訂位。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s6-108",
+    "number": 108,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "All catering requests for private banquet rooms must be submitted _______ ten business days prior to the scheduled event.",
+    "options": ["as long as", "apart from", "in spite of", "at least"],
+    "answerIndex": 3,
+    "translation": "所有私人宴會廳的餐飲外燴申請，都必須在預定活動前至少十個工作天提交。",
+    "explanation": "空格後接數量詞組 ten business days，表示時間下限「至少」，應選 (D) at least。(A) as long as（只要）為連接詞；(B) apart from（除了……之外）及 (C) in spite of（儘管）皆不合句意。"
+  },
+  {
+    "id": "p5-s6-109",
+    "number": 109,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Routine cleaning of the ventilation ducts improves indoor air quality and reduces energy _______ across the entire office tower.",
+    "options": ["consume", "consuming", "consumption", "consumable"],
+    "answerIndex": 2,
+    "translation": "定期清潔通風管道能改善室內空氣品質，並降低整棟辦公大樓的能源消耗。",
+    "explanation": "空格位於形容詞化名詞 energy 之後，作及物動詞 reduces 的受詞，需填入名詞，energy consumption（能源消耗）為常見複合名詞，故選 (C) consumption。",
+    "phrases": [
+      {
+        "id": "phr-s6-energy-consumption",
+        "phrase": "energy consumption",
+        "meaning": "能源消耗、耗電量",
+        "example": "Routine cleaning of the ventilation ducts improves indoor air quality and reduces energy consumption across the entire office tower.",
+        "exampleZh": "定期清潔通風管道能改善室內空氣品質，並降低整棟辦公大樓的能源消耗。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s6-110",
+    "number": 110,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Harborview Suites recently installed smart thermostats in every guest room to _______ heating and cooling expenses.",
+    "options": ["minimize", "enlarge", "postpone", "overlook"],
+    "answerIndex": 0,
+    "translation": "海景套房飯店最近在每間客房安裝了智慧恆溫器，以盡可能降低暖氣與冷氣費用。",
+    "explanation": "安裝智慧恆溫器的目的是「盡量減少、降低」空調費用，故選 (A) minimize（使減到最少）。enlarge（擴大）、postpone（延期）、overlook（忽略）皆不合邏輯。",
+    "vocabItems": [
+      { "word": "minimize", "partOfSpeech": "v.", "meaning": "使減到最少、降低" },
+      { "word": "enlarge", "partOfSpeech": "v.", "meaning": "擴大、放大" },
+      { "word": "postpone", "partOfSpeech": "v.", "meaning": "延期、推遲" },
+      { "word": "overlook", "partOfSpeech": "v.", "meaning": "忽略；俯瞰" }
+    ]
+  },
+  {
+    "id": "p5-s6-111",
+    "number": 111,
+    "category": "tense",
+    "categoryLabel": "時態語態",
+    "sentence": "The historic Maplewood Inn _______ by three generations of the Sullivan family since its founding in 1954.",
+    "options": ["operates", "has been operated", "was operating", "will operate"],
+    "answerIndex": 1,
+    "translation": "歷史悠久的楓木旅店自 1954 年創立以來，一直由蘇利文家族三代人共同經營。",
+    "explanation": "句尾有 since its founding in 1954（自從 1954 年創立以來），需使用現在完成式；且主詞 The historic Maplewood Inn 為被經營的對象，故選現在完成被動式 (B) has been operated。"
+  },
+  {
+    "id": "p5-s6-112",
+    "number": 112,
+    "category": "pronoun",
+    "categoryLabel": "代名詞",
+    "sentence": "During peak dinner hours, the kitchen staff coordinated seamlessly among _______ to fulfill over two hundred orders without delay.",
+    "options": ["they", "them", "themselves", "their"],
+    "answerIndex": 2,
+    "translation": "在晚餐尖峰時段，廚房團隊成員彼此順暢協調，毫不延誤地完成了兩百多份餐點訂單。",
+    "explanation": "主詞 the kitchen staff（廚房工作人員）為動作發出者，動作對象即為同一群人彼此之間，介系詞 among 後應接反身代名詞，故選 (C) themselves。"
+  },
+  {
+    "id": "p5-s6-113",
+    "number": 113,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Real estate analysts predict that demand for suburban warehouse space will remain _______ strong through the final quarter.",
+    "options": ["remark", "remarked", "remarkable", "remarkably"],
+    "answerIndex": 3,
+    "translation": "房地產分析師預測，郊區倉儲空間的需求在最後一季仍將保持相當強勁。",
+    "explanation": "空格位於連綴動詞 remain 與形容詞 strong 之間，用來修飾形容詞 strong 的程度，需填入副詞，故選 (D) remarkably（顯著地、非常）。",
+    "phrases": [
+      {
+        "id": "phr-s6-real-estate-analyst",
+        "phrase": "real estate analyst",
+        "meaning": "房地產分析師",
+        "example": "Real estate analysts predict that demand for suburban warehouse space will remain remarkably strong through the final quarter.",
+        "exampleZh": "房地產分析師預測，郊區倉儲空間的需求在最後一季仍將保持相當強勁。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s6-114",
+    "number": 114,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Each apartment unit at Cedar Ridge Residences includes a dedicated underground parking space at no _______ charge.",
+    "options": ["additional", "vacant", "fragile", "courteous"],
+    "answerIndex": 0,
+    "translation": "雪松嶺住宅的每戶公寓皆附有一個專屬地下停車位，不另收額外費用。",
+    "explanation": "at no additional charge（無須額外付費）為房地產與服務業常見慣用語，故選 (A) additional（額外的）。vacant（空置的）、fragile（易碎的）、courteous（有禮貌的）皆不搭。",
+    "vocabItems": [
+      { "word": "additional", "partOfSpeech": "adj.", "meaning": "額外的、附加的" },
+      { "word": "vacant", "partOfSpeech": "adj.", "meaning": "空置的、無人居住的" },
+      { "word": "fragile", "partOfSpeech": "adj.", "meaning": "易碎的、脆弱的" },
+      { "word": "courteous", "partOfSpeech": "adj.", "meaning": "有禮貌的、謙恭的" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s6-at-no-additional-charge",
+        "phrase": "at no additional charge",
+        "meaning": "不另收取額外費用",
+        "example": "Each apartment unit at Cedar Ridge Residences includes a dedicated underground parking space at no additional charge.",
+        "exampleZh": "雪松嶺住宅的每戶公寓皆附有一個專屬地下停車位，不另收額外費用。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s6-115",
+    "number": 115,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "Guests who check out _______ noon may store their suitcases in the secure concierge locker room free of charge.",
+    "options": ["since", "before", "among", "between"],
+    "answerIndex": 1,
+    "translation": "在中午前退房的旅客，可免費將行李箱寄放在安全的禮賓置物室。",
+    "explanation": "空格後接時間點 noon（中午），表示「在……之前」應選介系詞 (B) before。(A) since（自從）通常搭配過去時間點與完成式；(C) among 與 (D) between 皆需接複數對象或兩者。"
+  },
+  {
+    "id": "p5-s6-116",
+    "number": 116,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Executive Chef Alvarez carefully selects locally grown produce to ensure the _______ of every dish on the seasonal tasting menu.",
+    "options": ["fresh", "freshly", "freshness", "freshen"],
+    "answerIndex": 2,
+    "translation": "行政主廚艾瓦雷茲嚴選在地栽種的農產品，以確保季節品嚐菜單上每道佳餚的新鮮度。",
+    "explanation": "空格位於定冠詞 the 與介系詞 of 之間，需填入名詞作動詞 ensure 的受詞，故選 (C) freshness（新鮮度）。",
+    "phrases": [
+      {
+        "id": "phr-s6-executive-chef",
+        "phrase": "executive chef",
+        "meaning": "行政主廚",
+        "example": "Executive Chef Alvarez carefully selects locally grown produce to ensure the freshness of every dish on the seasonal tasting menu.",
+        "exampleZh": "行政主廚艾瓦雷茲嚴選在地栽種的農產品，以確保季節品嚐菜單上每道佳餚的新鮮度。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s6-117",
+    "number": 117,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "The facilities director issued a building-wide notice announcing a _______ water shutoff on the third floor for pipe repairs.",
+    "options": ["generous", "permanent", "flavorful", "temporary"],
+    "answerIndex": 3,
+    "translation": "設施主管發布了全棟大樓通知，公告三樓將因水管維修而暫時停水。",
+    "explanation": "因水管維修而實施的停水應是「暫時性的」，故選 (D) temporary。generous（慷慨的）、permanent（永久的）、flavorful（美味的）皆不符合設施維修情境。",
+    "vocabItems": [
+      { "word": "generous", "partOfSpeech": "adj.", "meaning": "慷慨的、大方的" },
+      { "word": "permanent", "partOfSpeech": "adj.", "meaning": "永久的、常設的" },
+      { "word": "flavorful", "partOfSpeech": "adj.", "meaning": "味道豐富的、可口的" },
+      { "word": "temporary", "partOfSpeech": "adj.", "meaning": "暫時的、臨時的" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s6-facilities-director",
+        "phrase": "facilities director",
+        "meaning": "設施主管、總務設施總監",
+        "example": "The facilities director issued a building-wide notice announcing a temporary water shutoff on the third floor for pipe repairs.",
+        "exampleZh": "設施主管發布了全棟大樓通知，公告三樓將因水管維修而暫時停水。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s6-118",
+    "number": 118,
+    "category": "tense",
+    "categoryLabel": "時態語態",
+    "sentence": "When the regional hospitality group acquired the lakeside resort last spring, it immediately _______ a comprehensive dining room upgrade.",
+    "options": ["initiated", "initiates", "has initiated", "will initiate"],
+    "answerIndex": 0,
+    "translation": "當該區域旅宿集團去年春天收購這座湖畔度假村時，隨即展開了全面的餐廳升級計畫。",
+    "explanation": "When 引導的時間子句動詞 acquired 及時間副詞 last spring（去年春天）皆為明確的過去時間，主要子句描述當時立即採取的行動，應用過去簡單式，故選 (A) initiated。",
+    "phrases": [
+      {
+        "id": "phr-s6-hospitality-group",
+        "phrase": "hospitality group",
+        "meaning": "旅宿餐飲集團",
+        "example": "When the regional hospitality group acquired the lakeside resort last spring, it immediately initiated a comprehensive dining room upgrade.",
+        "exampleZh": "當該區域旅宿集團去年春天收購這座湖畔度假村時，隨即展開了全面的餐廳升級計畫。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s6-119",
+    "number": 119,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Prospective buyers attending Sunday's open house will receive a _______ floor plan detailing room dimensions and storage areas.",
+    "options": ["print", "printed", "printer", "printing"],
+    "answerIndex": 1,
+    "translation": "參加週日開放看屋活動的潛在買家，將會收到一份印有房間尺寸與儲物空間細節的平面圖。",
+    "explanation": "空格位於不定冠詞 a 與名詞片語 floor plan 之間，需填入形容詞性質的字詞表示「已印製好的」，過去分詞 printed 作形容詞修飾 floor plan，故選 (B) printed。",
+    "phrases": [
+      {
+        "id": "phr-s6-open-house",
+        "phrase": "open house",
+        "meaning": "開放看屋活動、開放參觀日",
+        "example": "Prospective buyers attending Sunday's open house will receive a printed floor plan detailing room dimensions and storage areas.",
+        "exampleZh": "參加週日開放看屋活動的潛在買家，將會收到一份印有房間尺寸與儲物空間細節的平面圖。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s6-120",
+    "number": 120,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Thanks to the newly opened subway station two blocks away, the commercial district has seen a sharp decline in office _______.",
+    "options": ["appliances", "ingredients", "hospitality", "vacancies"],
+    "answerIndex": 3,
+    "translation": "受惠於兩個街區外新啟用的地鐵站，該商業區的辦公室空置率出現明顯下降。",
+    "explanation": "交通便利通常會降低辦公室「空置率／空缺」，vacancy（空缺、空屋）最符合 commercial district（商業區）與 office 的搭配，故選 (D) vacancies。appliances（電器）、ingredients（食材）、hospitality（款待／旅宿業）皆不符。",
+    "vocabItems": [
+      { "word": "appliance", "partOfSpeech": "n.", "meaning": "家用電器、器具" },
+      { "word": "ingredient", "partOfSpeech": "n.", "meaning": "食材、原料" },
+      { "word": "hospitality", "partOfSpeech": "n.", "meaning": "殷勤款待；餐旅業" },
+      { "word": "vacancy", "partOfSpeech": "n.", "meaning": "空屋、空房；職缺" }
+    ]
+  },
+  {
+    "id": "p5-s6-121",
+    "number": 121,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "The catering crew can set up the buffet tables on the garden terrace, _______ weather conditions remain dry throughout the afternoon.",
+    "options": ["unless", "in case of", "provided that", "because of"],
+    "answerIndex": 2,
+    "translation": "只要整個下午天氣保持乾燥，外燴團隊就可以將自助餐桌擺設在花園露台上。",
+    "explanation": "空格後接完整條件子句 weather conditions remain dry，且句意表條件「只要、倘若」，故選連接詞片語 (C) provided that。(A) unless（除非）語意相反；(B) in case of 與 (D) because of 為介系詞片語，不可接子句。"
+  },
+  {
+    "id": "p5-s6-122",
+    "number": 122,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "To maintain high hygiene standards, restaurant servers must sanitize every dining table _______ after guests depart.",
+    "options": ["promptly", "prompt", "promptness", "prompter"],
+    "answerIndex": 0,
+    "translation": "為維持高衛生標準，餐廳服務人員必須在客人離開後立即消毒每張餐桌。",
+    "explanation": "空格修飾動詞片語 sanitize every dining table，說明消毒動作的時效性，應填入副詞，故選 (A) promptly（立即地、迅速地）。"
+  },
+  {
+    "id": "p5-s6-123",
+    "number": 123,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "The luxury condominium complex offers residents exclusive _______ to a rooftop infinity pool and a private fitness studio.",
+    "options": ["receipt", "access", "refund", "deposit"],
+    "answerIndex": 1,
+    "translation": "這座豪華公寓社區為住戶提供頂樓無邊際泳池與私人健身房的專屬使用權。",
+    "explanation": "offer/grant access to ... 為固定搭配，意為「提供使用……的權限／通道」，故選 (B) access。receipt（收據）、refund（退款）、deposit（押金／訂金）皆不合句意。",
+    "vocabItems": [
+      { "word": "receipt", "partOfSpeech": "n.", "meaning": "收據、發票" },
+      { "word": "access", "partOfSpeech": "n.", "meaning": "使用權、進入管道" },
+      { "word": "refund", "partOfSpeech": "n.", "meaning": "退款" },
+      { "word": "deposit", "partOfSpeech": "n.", "meaning": "押金、訂金" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s6-exclusive-access",
+        "phrase": "exclusive access to",
+        "meaning": "對……的專屬使用權",
+        "example": "The luxury condominium complex offers residents exclusive access to a rooftop infinity pool and a private fitness studio.",
+        "exampleZh": "這座豪華公寓社區為住戶提供頂樓無邊際泳池與私人健身房的專屬使用權。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s6-124",
+    "number": 124,
+    "category": "pronoun",
+    "categoryLabel": "代名詞",
+    "sentence": "Although both downtown office buildings have comparable square footage, the newer tower commands higher rents because of _______ energy-efficient design.",
+    "options": ["its", "it", "itself", "their"],
+    "answerIndex": 0,
+    "translation": "雖然這兩棟市中心辦公大樓面積相當，但較新的大樓憑藉其節能設計而能收取更高的租金。",
+    "explanation": "空格後接名詞片語 energy-efficient design，需填入所有格限定詞來指代單數名詞主詞 the newer tower，故選 (A) its。"
+  },
+  {
+    "id": "p5-s6-125",
+    "number": 125,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "All elevator inspections in the medical office plaza must be conducted in strict _______ with municipal safety regulations.",
+    "options": ["comply", "compliant", "complied", "compliance"],
+    "answerIndex": 3,
+    "translation": "醫療辦公大樓內的所有電梯檢查，都必須嚴格遵守市政安全法規進行。",
+    "explanation": "in strict compliance with ...（嚴格遵守……）為多益高頻介系詞片語結構，形容詞 strict 後應接名詞，故選 (D) compliance（遵守、合規）。",
+    "phrases": [
+      {
+        "id": "phr-s6-in-compliance-with",
+        "phrase": "in compliance with",
+        "meaning": "遵守、符合（規定）",
+        "example": "All elevator inspections in the medical office plaza must be conducted in strict compliance with municipal safety regulations.",
+        "exampleZh": "醫療辦公大樓內的所有電梯檢查，都必須嚴格遵守市政安全法規進行。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s6-126",
+    "number": 126,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "After receiving positive feedback on its weekend brunch service, the café decided to _______ its operating hours until 9:00 P.M.",
+    "options": ["inspect", "demolish", "extend", "occupy"],
+    "answerIndex": 2,
+    "translation": "在收到週末早午餐服務的正面評價後，這家咖啡館決定將營業時間延長至晚上九點。",
+    "explanation": "extend operating hours 意為「延長營業時間」，符合收到好評後擴大營業時段的語意，故選 (C) extend。inspect（檢查）、demolish（拆除）、occupy（佔據／居住）皆不合。",
+    "vocabItems": [
+      { "word": "inspect", "partOfSpeech": "v.", "meaning": "檢查、視察" },
+      { "word": "demolish", "partOfSpeech": "v.", "meaning": "拆除、毀壞" },
+      { "word": "extend", "partOfSpeech": "v.", "meaning": "延長、擴展" },
+      { "word": "occupy", "partOfSpeech": "v.", "meaning": "佔據；居住於" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-s6-operating-hours",
+        "phrase": "operating hours",
+        "meaning": "營業時間、營運時段",
+        "example": "After receiving positive feedback on its weekend brunch service, the café decided to extend its operating hours until 9:00 P.M.",
+        "exampleZh": "在收到週末早午餐服務的正面評價後，這家咖啡館決定將營業時間延長至晚上九點。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s6-127",
+    "number": 127,
+    "category": "tense",
+    "categoryLabel": "時態語態",
+    "sentence": "Building security requires that every overnight maintenance technician _______ an electronic keycard at the front reception desk.",
+    "options": ["collects", "collected", "will collect", "collect"],
+    "answerIndex": 3,
+    "translation": "大樓保全規定，每位夜間值班維修技師都必須在前台接待處領取電子門禁卡。",
+    "explanation": "動詞 requires（要求、規定）後接 that 引導的受詞子句時，子句動詞須用假設語氣（should + 原形動詞，should 常省略），因此不論主詞 technician 為單數，動詞仍須用原形，故選 (D) collect。"
+  },
+  {
+    "id": "p5-s6-128",
+    "number": 128,
+    "category": "prep",
+    "categoryLabel": "介系詞／連接詞",
+    "sentence": "_______ the property appraisal is finalized by the bank, the buyer and seller can proceed to the closing meeting.",
+    "options": ["Once", "During", "Until", "Without"],
+    "answerIndex": 0,
+    "translation": "一旦銀行完成房產鑑價，買賣雙方即可進行過戶簽約會議。",
+    "explanation": "空格後接完整子句 the property appraisal is finalized by the bank，且句意表條件時間先後「一旦……就……」，故選從屬連接詞 (A) Once。(B) During 與 (D) Without 為介系詞；(C) Until（直到）語意與 can proceed 不符。"
+  },
+  {
+    "id": "p5-s6-129",
+    "number": 129,
+    "category": "pos",
+    "categoryLabel": "詞性判斷",
+    "sentence": "Hospitality trainees must demonstrate strong interpersonal skills and a high degree of _______ when handling billing inquiries.",
+    "options": ["profession", "professionalism", "professional", "professionally"],
+    "answerIndex": 1,
+    "translation": "餐旅實習生在處理帳務諮詢時，必須展現良好的人際溝通技巧與高度的專業素養。",
+    "explanation": "空格位於介系詞 of 之後，與前面的名詞片語 strong interpersonal skills 並列，需要表示抽象特質「專業精神、專業素養」的名詞，故選 (B) professionalism。",
+    "phrases": [
+      {
+        "id": "phr-s6-billing-inquiry",
+        "phrase": "billing inquiry",
+        "meaning": "帳務諮詢、帳單疑問",
+        "example": "Hospitality trainees must demonstrate strong interpersonal skills and a high degree of professionalism when handling billing inquiries.",
+        "exampleZh": "餐旅實習生在處理帳務諮詢時，必須展現良好的人際溝通技巧與高度的專業素養。"
+      }
+    ]
+  },
+  {
+    "id": "p5-s6-130",
+    "number": 130,
+    "category": "vocab",
+    "categoryLabel": "商務字彙",
+    "sentence": "Before placing the order for fifty banquet chairs, the purchasing coordinator checked whether the supplier had sufficient stock _______.",
+    "options": ["eligible", "spacious", "available", "nutritious"],
+    "answerIndex": 2,
+    "translation": "在下訂五十張宴會椅之前，採購協調員先確認供應商是否有充足的現貨可供調度。",
+    "explanation": "stock available（現有庫存、可供應存貨）為後位修飾用法，available 意為「可獲得的、有貨的」，故選 (C)。eligible（符合資格的）、spacious（寬敞的）、nutritious（營養豐富的）皆不搭。",
+    "vocabItems": [
+      { "word": "eligible", "partOfSpeech": "adj.", "meaning": "符合資格的" },
+      { "word": "spacious", "partOfSpeech": "adj.", "meaning": "寬敞的" },
+      { "word": "available", "partOfSpeech": "adj.", "meaning": "可獲得的、有空的" },
+      { "word": "nutritious", "partOfSpeech": "adj.", "meaning": "營養豐富的" }
+    ]
+  }
+]
