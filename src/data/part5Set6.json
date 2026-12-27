@@ -9,6 +9,12 @@
     "answerIndex": 1,
     "translation": "這家精品飯店的禮賓服務台全天候持續安排人員駐守，協助國際旅客預訂餐廳。",
     "explanation": "空格位於助動詞 is 與過去分詞 staffed 之間，用來修飾被動語態動詞 staffed，需填入副詞，故選 (B) continuously（持續地）。",
+    "optionBreakdown": [
+      { "pos": "adj.", "meaning": "持續的、連續的" },
+      { "pos": "adv.", "meaning": "持續地、不斷地" },
+      { "pos": "v.", "meaning": "繼續、持續" },
+      { "pos": "n.", "meaning": "延續、繼續" }
+    ],
     "phrases": [
       {
         "id": "phr-s6-around-the-clock",
@@ -94,7 +100,13 @@
     "options": ["spacious", "spaciously", "spaciousness", "space"],
     "answerIndex": 0,
     "translation": "這家建築事務所提出了一個寬敞的玻璃中庭設計，讓下層零售廣場充滿自然採光。",
-    "explanation": "空格位於冠詞 a 與名詞片語 glass atrium 之間，需填入形容詞來修飾 glass atrium，故選 (A) spacious（寬敞的）。"
+    "explanation": "空格位於冠詞 a 與名詞片語 glass atrium 之間，需填入形容詞來修飾 glass atrium，故選 (A) spacious（寬敞的）。",
+    "optionBreakdown": [
+      { "pos": "adj.", "meaning": "寬敞的" },
+      { "pos": "adv.", "meaning": "寬敞地" },
+      { "pos": "n.", "meaning": "寬敞、寬闊" },
+      { "pos": "n./v.", "meaning": "空間、空位" }
+    ]
   },
   {
     "id": "p5-s6-106",
@@ -163,6 +175,12 @@
     "answerIndex": 2,
     "translation": "定期清潔通風管道能改善室內空氣品質，並降低整棟辦公大樓的能源消耗。",
     "explanation": "空格位於形容詞化名詞 energy 之後，作及物動詞 reduces 的受詞，需填入名詞，energy consumption（能源消耗）為常見複合名詞，故選 (C) consumption。",
+    "optionBreakdown": [
+      { "pos": "v.", "meaning": "消耗、消費" },
+      { "pos": "v.-ing/adj.", "meaning": "消耗（分詞）" },
+      { "pos": "n.", "meaning": "消耗、消費量" },
+      { "pos": "adj./n.", "meaning": "可消耗的；消耗品" }
+    ],
     "phrases": [
       {
         "id": "phr-s6-energy-consumption",
@@ -222,6 +240,12 @@
     "answerIndex": 3,
     "translation": "房地產分析師預測，郊區倉儲空間的需求在最後一季仍將保持相當強勁。",
     "explanation": "空格位於連綴動詞 remain 與形容詞 strong 之間，用來修飾形容詞 strong 的程度，需填入副詞，故選 (D) remarkably（顯著地、非常）。",
+    "optionBreakdown": [
+      { "pos": "n./v.", "meaning": "評論、談論" },
+      { "pos": "v./p.p.", "meaning": "評論（過去式）" },
+      { "pos": "adj.", "meaning": "顯著的、非凡的" },
+      { "pos": "adv.", "meaning": "顯著地、非常" }
+    ],
     "phrases": [
       {
         "id": "phr-s6-real-estate-analyst",
@@ -279,6 +303,12 @@
     "answerIndex": 2,
     "translation": "行政主廚艾瓦雷茲嚴選在地栽種的農產品，以確保季節品嚐菜單上每道佳餚的新鮮度。",
     "explanation": "空格位於定冠詞 the 與介系詞 of 之間，需填入名詞作動詞 ensure 的受詞，故選 (C) freshness（新鮮度）。",
+    "optionBreakdown": [
+      { "pos": "adj.", "meaning": "新鮮的" },
+      { "pos": "adv.", "meaning": "新鮮地、剛…" },
+      { "pos": "n.", "meaning": "新鮮度" },
+      { "pos": "v.", "meaning": "使清新、使新鮮" }
+    ],
     "phrases": [
       {
         "id": "phr-s6-executive-chef",
@@ -345,6 +375,12 @@
     "answerIndex": 1,
     "translation": "參加週日開放看屋活動的潛在買家，將會收到一份印有房間尺寸與儲物空間細節的平面圖。",
     "explanation": "空格位於不定冠詞 a 與名詞片語 floor plan 之間，需填入形容詞性質的字詞表示「已印製好的」，過去分詞 printed 作形容詞修飾 floor plan，故選 (B) printed。",
+    "optionBreakdown": [
+      { "pos": "v./n.", "meaning": "列印、印刷" },
+      { "pos": "adj./p.p.", "meaning": "已印製的" },
+      { "pos": "n.", "meaning": "印表機、印刷商" },
+      { "pos": "n./v.-ing", "meaning": "印刷、列印" }
+    ],
     "phrases": [
       {
         "id": "phr-s6-open-house",
@@ -392,7 +428,13 @@
     "options": ["promptly", "prompt", "promptness", "prompter"],
     "answerIndex": 0,
     "translation": "為維持高衛生標準，餐廳服務人員必須在客人離開後立即消毒每張餐桌。",
-    "explanation": "空格修飾動詞片語 sanitize every dining table，說明消毒動作的時效性，應填入副詞，故選 (A) promptly（立即地、迅速地）。"
+    "explanation": "空格修飾動詞片語 sanitize every dining table，說明消毒動作的時效性，應填入副詞，故選 (A) promptly（立即地、迅速地）。",
+    "optionBreakdown": [
+      { "pos": "adv.", "meaning": "立即地、迅速地" },
+      { "pos": "adj./v.", "meaning": "迅速的；促使" },
+      { "pos": "n.", "meaning": "迅速、準時" },
+      { "pos": "adj./n.", "meaning": "更迅速的；提詞員" }
+    ]
   },
   {
     "id": "p5-s6-123",
@@ -441,6 +483,12 @@
     "answerIndex": 3,
     "translation": "醫療辦公大樓內的所有電梯檢查，都必須嚴格遵守市政安全法規進行。",
     "explanation": "in strict compliance with ...（嚴格遵守……）為多益高頻介系詞片語結構，形容詞 strict 後應接名詞，故選 (D) compliance（遵守、合規）。",
+    "optionBreakdown": [
+      { "pos": "v.", "meaning": "遵守、服從" },
+      { "pos": "adj.", "meaning": "合規的、順從的" },
+      { "pos": "v./p.p.", "meaning": "遵守（過去式）" },
+      { "pos": "n.", "meaning": "遵守、合規" }
+    ],
     "phrases": [
       {
         "id": "phr-s6-in-compliance-with",
@@ -509,6 +557,12 @@
     "answerIndex": 1,
     "translation": "餐旅實習生在處理帳務諮詢時，必須展現良好的人際溝通技巧與高度的專業素養。",
     "explanation": "空格位於介系詞 of 之後，與前面的名詞片語 strong interpersonal skills 並列，需要表示抽象特質「專業精神、專業素養」的名詞，故選 (B) professionalism。",
+    "optionBreakdown": [
+      { "pos": "n.", "meaning": "專業、職業" },
+      { "pos": "n.", "meaning": "專業素養" },
+      { "pos": "adj./n.", "meaning": "專業的；專業人士" },
+      { "pos": "adv.", "meaning": "專業地" }
+    ],
     "phrases": [
       {
         "id": "phr-s6-billing-inquiry",

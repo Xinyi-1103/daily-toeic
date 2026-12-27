@@ -9,6 +9,12 @@
     "answerIndex": 1,
     "translation": "所有出口貨物在離開港口倉庫前，都必須準確地登載於商業發票上。",
     "explanation": "空格位於助動詞 be 與過去分詞 documented 之間，用來修飾動詞 documented，因此需要副詞，故選 (B) accurately（準確地）。",
+    "optionBreakdown": [
+      { "pos": "adj.", "meaning": "準確的" },
+      { "pos": "adv.", "meaning": "準確地" },
+      { "pos": "n.", "meaning": "準確度" },
+      { "pos": "n.", "meaning": "精確性" }
+    ],
     "phrases": [
       {
         "id": "phr-s9-commercial-invoice",
@@ -105,7 +111,13 @@
     "options": ["restrict", "restrictive", "restriction", "restrictively"],
     "answerIndex": 2,
     "translation": "貿易部宣布對進口豪華汽車實施暫時性限制，以保護國內製造商。",
-    "explanation": "空格位於不定冠詞 a 及形容詞 temporary 之後、介系詞 on 之前，需要可數名詞單數作為 announced 的受詞，故選 (C) restriction（限制）。"
+    "explanation": "空格位於不定冠詞 a 及形容詞 temporary 之後、介系詞 on 之前，需要可數名詞單數作為 announced 的受詞，故選 (C) restriction（限制）。",
+    "optionBreakdown": [
+      { "pos": "v.", "meaning": "限制" },
+      { "pos": "adj.", "meaning": "限制性的" },
+      { "pos": "n.", "meaning": "限制" },
+      { "pos": "adv.", "meaning": "限制性地" }
+    ]
   },
   {
     "id": "p5-s9-107",
@@ -143,6 +155,12 @@
     "answerIndex": 3,
     "translation": "海運物流業者正投資可靠的追蹤軟體，以減少貨櫃在擁擠港口的延誤。",
     "explanation": "空格修飾後方的名詞片語 tracking software，需要形容詞，因此選 (D) reliable（可靠的）。",
+    "optionBreakdown": [
+      { "pos": "v.", "meaning": "依賴、信賴" },
+      { "pos": "adv.", "meaning": "可靠地" },
+      { "pos": "n.", "meaning": "可靠性" },
+      { "pos": "adj.", "meaning": "可靠的" }
+    ],
     "phrases": [
       {
         "id": "phr-s9-congested-port",
@@ -220,6 +238,12 @@
     "answerIndex": 0,
     "translation": "該批發經銷商針對季末前下達的大量訂單，提供了額外百分之五的折扣。",
     "explanation": "空格前有定冠詞 The 與形容詞 wholesale，後方接過去式動詞 offered，需要表示「人或機構」的主詞名詞，故選 (A) distributor（經銷商、配銷商）。",
+    "optionBreakdown": [
+      { "pos": "n.", "meaning": "經銷商" },
+      { "pos": "v.", "meaning": "分發、經銷" },
+      { "pos": "n.", "meaning": "分銷、配銷" },
+      { "pos": "v./p.p.", "meaning": "分發；分散的" }
+    ],
     "phrases": [
       {
         "id": "phr-s9-bulk-order",
@@ -296,7 +320,13 @@
     "options": ["grow", "growing", "growth", "growingly"],
     "answerIndex": 1,
     "translation": "零售商在年度貿易博覽會期間回報，環保包裝材料的需求持續成長。",
-    "explanation": "空格位於及物動詞 reported 之後、名詞 demand 之前，用來修飾 demand（成長中的需求），應選現在分詞轉化而成的形容詞 (B) growing（日益成長的）。"
+    "explanation": "空格位於及物動詞 reported 之後、名詞 demand 之前，用來修飾 demand（成長中的需求），應選現在分詞轉化而成的形容詞 (B) growing（日益成長的）。",
+    "optionBreakdown": [
+      { "pos": "v.", "meaning": "成長、增加" },
+      { "pos": "adj./v.-ing", "meaning": "日益成長的" },
+      { "pos": "n.", "meaning": "成長" },
+      { "pos": "adv.", "meaning": "日益地" }
+    ]
   },
   {
     "id": "p5-s9-117",
@@ -336,6 +366,12 @@
     "answerIndex": 3,
     "translation": "旗艦百貨公司推出早鳥促銷活動後，冬季外套的銷售額急劇上升。",
     "explanation": "空格修飾前面的不及物動詞 rose（上升），需要副詞，故選 (D) sharply（急劇地、顯著地）。",
+    "optionBreakdown": [
+      { "pos": "adj.", "meaning": "急劇的、敏銳的" },
+      { "pos": "v.", "meaning": "使銳利、加劇" },
+      { "pos": "n.", "meaning": "銳利；急劇" },
+      { "pos": "adv.", "meaning": "急劇地" }
+    ],
     "phrases": [
       {
         "id": "phr-s9-promotional-campaign",
@@ -447,7 +483,13 @@
     "options": ["comply", "compliant", "compliance", "complied"],
     "answerIndex": 2,
     "translation": "清楚的產品標示可確保在每個目標市場完全符合國際安全標準。",
-    "explanation": "空格位於形容詞 full 之後、介系詞 with 之前，作為及物動詞 ensures 的受詞，需要名詞，故選 (C) compliance（遵守、符合；常構成 compliance with）。"
+    "explanation": "空格位於形容詞 full 之後、介系詞 with 之前，作為及物動詞 ensures 的受詞，需要名詞，故選 (C) compliance（遵守、符合；常構成 compliance with）。",
+    "optionBreakdown": [
+      { "pos": "v.", "meaning": "遵守" },
+      { "pos": "adj.", "meaning": "遵守的、合規的" },
+      { "pos": "n.", "meaning": "遵守、合規" },
+      { "pos": "v./p.p.", "meaning": "遵守（過去式）" }
+    ]
   },
   {
     "id": "p5-s9-125",
@@ -495,7 +537,13 @@
     "options": ["beneficial", "benefit", "beneficially", "beneficiary"],
     "answerIndex": 0,
     "translation": "事實證明，提供彈性的退貨政策有助於將首次網購者轉化為回頭客。",
-    "explanation": "連綴動詞 proven（被證明為……）後方需接形容詞作為主詞補語，故選 (A) beneficial（有益的、有幫助的）。"
+    "explanation": "連綴動詞 proven（被證明為……）後方需接形容詞作為主詞補語，故選 (A) beneficial（有益的、有幫助的）。",
+    "optionBreakdown": [
+      { "pos": "adj.", "meaning": "有益的" },
+      { "pos": "n./v.", "meaning": "利益；受益" },
+      { "pos": "adv.", "meaning": "有益地" },
+      { "pos": "n.", "meaning": "受益人" }
+    ]
   },
   {
     "id": "p5-s9-128",
@@ -544,6 +592,12 @@
     "answerIndex": 3,
     "translation": "新的自動化分揀系統將大幅縮短我們沿海物流中心的包裹出貨時間。",
     "explanation": "空格位於助動詞 will 與副詞 significantly 之後，且後方接名詞受詞 parcel dispatch times，需要及物動詞原形，故選 (D) shorten（縮短）。",
+    "optionBreakdown": [
+      { "pos": "adj.", "meaning": "短的" },
+      { "pos": "adv.", "meaning": "不久、很快" },
+      { "pos": "n.", "meaning": "短暫、不足" },
+      { "pos": "v.", "meaning": "縮短" }
+    ],
     "phrases": [
       {
         "id": "phr-s9-fulfillment-center",

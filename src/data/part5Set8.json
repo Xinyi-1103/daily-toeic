@@ -9,6 +9,12 @@
     "answerIndex": 0,
     "translation": "商業貸款專員在核准這筆中小企業貸款前，仔細審閱了申請人的信用紀錄。",
     "explanation": "空格修飾前面的及物動詞片語 reviewed the applicant's credit history，需填入副詞，故選 (A) carefully（仔細地）。",
+    "optionBreakdown": [
+      { "pos": "adv.", "meaning": "仔細地" },
+      { "pos": "adj.", "meaning": "仔細的" },
+      { "pos": "n.", "meaning": "仔細、細心" },
+      { "pos": "n./v.", "meaning": "照顧；在乎" }
+    ],
     "phrases": [
       {
         "id": "phr-s8-credit-history",
@@ -115,6 +121,12 @@
     "answerIndex": 1,
     "translation": "海港信託銀行為具備經核實收入的首購族提供具吸引力的房貸條件。",
     "explanation": "空格位於名詞片語 mortgage terms 之前，需使用形容詞修飾名詞，故選 (B) attractive（具吸引力的）。",
+    "optionBreakdown": [
+      { "pos": "v.", "meaning": "吸引" },
+      { "pos": "adj.", "meaning": "具吸引力的" },
+      { "pos": "adv.", "meaning": "有魅力地" },
+      { "pos": "n.", "meaning": "吸引力" }
+    ],
     "phrases": [
       {
         "id": "phr-s8-mortgage-terms",
@@ -181,6 +193,12 @@
     "answerIndex": 0,
     "translation": "精確計算資本利得對正在編製年度財務報表的機構投資人至關重要。",
     "explanation": "空格位於形容詞 Accurate 與介系詞 of 之間，在句中作主詞核心，需填入名詞，故選 (A) calculation（計算）。",
+    "optionBreakdown": [
+      { "pos": "n.", "meaning": "計算" },
+      { "pos": "v.", "meaning": "計算" },
+      { "pos": "v./p.p.", "meaning": "計算；算計好的" },
+      { "pos": "adv.", "meaning": "精明算計地" }
+    ],
     "phrases": [
       {
         "id": "phr-s8-capital-gains",
@@ -249,6 +267,12 @@
     "answerIndex": 0,
     "translation": "股東對董事會將季度股息調高百分之八的決定表達高度滿意。",
     "explanation": "空格位於及物動詞 expressed 與形容詞 strong 之後，作為受詞核心，需填入名詞，故選 (A) satisfaction（滿意）。",
+    "optionBreakdown": [
+      { "pos": "n.", "meaning": "滿意" },
+      { "pos": "v.", "meaning": "使滿意" },
+      { "pos": "adj.", "meaning": "令人滿意的" },
+      { "pos": "adv.", "meaning": "令人滿意地" }
+    ],
     "phrases": [
       {
         "id": "phr-s8-quarterly-dividend",
@@ -306,6 +330,12 @@
     "answerIndex": 3,
     "translation": "每家子公司都必須保存完整的稅務文件至少七年，以備政府查帳。",
     "explanation": "空格修飾後方的名詞片語 tax documentation，需填入形容詞，故選 (D) comprehensive（全面的、詳盡的）。",
+    "optionBreakdown": [
+      { "pos": "v.", "meaning": "理解、領會" },
+      { "pos": "n.", "meaning": "理解力" },
+      { "pos": "adv.", "meaning": "全面地" },
+      { "pos": "adj.", "meaning": "全面的、詳盡的" }
+    ],
     "phrases": [
       {
         "id": "phr-s8-tax-documentation",
@@ -363,6 +393,12 @@
     "answerIndex": 2,
     "translation": "分析師預期一旦海外供應成本回穩，企業利潤率將會逐步改善。",
     "explanation": "空格修飾前面的不及物動詞 improve，需要副詞，故選 (C) gradually（逐步地、漸進地）。",
+    "optionBreakdown": [
+      { "pos": "adj.", "meaning": "逐步的" },
+      { "pos": "n.", "meaning": "漸進性" },
+      { "pos": "adv.", "meaning": "逐步地" },
+      { "pos": "adj.", "meaning": "更逐步的" }
+    ],
     "phrases": [
       {
         "id": "phr-s8-profit-margin",
@@ -431,6 +467,12 @@
     "answerIndex": 2,
     "translation": "財產保險費率會因建築物所在地及其暴露於極端天氣事件的風險程度而有顯著差異。",
     "explanation": "空格位於所有格代名詞 its 之後，且作介系詞 on 的並列受詞，需要名詞，故選 (C) exposure（暴露、風險敞口）。",
+    "optionBreakdown": [
+      { "pos": "v.", "meaning": "暴露、揭露" },
+      { "pos": "v./p.p.", "meaning": "暴露；無遮蔽的" },
+      { "pos": "n.", "meaning": "暴露、風險敞口" },
+      { "pos": "v.-ing", "meaning": "暴露；揭露" }
+    ],
     "phrases": [
       {
         "id": "phr-s8-insurance-premium",
@@ -488,6 +530,12 @@
     "answerIndex": 1,
     "translation": "符合資格的小型企業可就本會計年度購買的設備升級申報稅務扣除額。",
     "explanation": "空格位於不定冠詞 a 與名詞修飾語 tax 之後，作動詞 claim 的受詞，需填入可數名詞，故選 (B) deduction（扣除額）。",
+    "optionBreakdown": [
+      { "pos": "v.", "meaning": "扣除" },
+      { "pos": "n.", "meaning": "扣除額" },
+      { "pos": "adj./n.", "meaning": "可扣除的；自負額" },
+      { "pos": "adv.", "meaning": "演繹地" }
+    ],
     "phrases": [
       {
         "id": "phr-s8-fiscal-year",
@@ -535,7 +583,13 @@
     "options": ["strictly", "strict", "strictness", "stricter"],
     "answerIndex": 0,
     "translation": "基金經理人在代表退休金客戶執行交易時，必須嚴格遵守受託人標準。",
-    "explanation": "空格位於不及物動詞 adhere 與介系詞 to 之間，用來修飾動詞 adhere，需填入副詞，故選 (A) strictly（嚴格地）。"
+    "explanation": "空格位於不及物動詞 adhere 與介系詞 to 之間，用來修飾動詞 adhere，需填入副詞，故選 (A) strictly（嚴格地）。",
+    "optionBreakdown": [
+      { "pos": "adv.", "meaning": "嚴格地" },
+      { "pos": "adj.", "meaning": "嚴格的" },
+      { "pos": "n.", "meaning": "嚴格" },
+      { "pos": "adj.", "meaning": "更嚴格的" }
+    ]
   },
   {
     "id": "p5-s8-130",

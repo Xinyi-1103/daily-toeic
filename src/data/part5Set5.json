@@ -9,6 +9,12 @@
     "answerIndex": 1,
     "translation": "夜班技術人員在重新啟動自動化裝配線之前，必須精確地校準光學感測器。",
     "explanation": "空格修飾前面的及物動詞片語 calibrate the optical sensors（校準光學感測器），需要副詞形式，因此選 (B) precisely（精確地）。",
+    "optionBreakdown": [
+      { "pos": "adj.", "meaning": "精確的、準確的" },
+      { "pos": "adv.", "meaning": "精確地" },
+      { "pos": "n.", "meaning": "精確度、準確性" },
+      { "pos": "n.", "meaning": "精確、嚴謹" }
+    ],
     "phrases": [
       {
         "id": "phr-s5-assembly-line",
@@ -115,6 +121,12 @@
     "answerIndex": 3,
     "translation": "該半導體廠因在大批量生產期間穩定降低晶圓瑕疵而獲得國際肯定。",
     "explanation": "所有格代名詞 its 之後需接名詞；表示「穩定性、一致性」的抽象特質時，使用不可數單數名詞最為自然，故選 (D) consistency。",
+    "optionBreakdown": [
+      { "pos": "adj.", "meaning": "一致的、穩定的" },
+      { "pos": "adv.", "meaning": "一致地、穩定地" },
+      { "pos": "n.", "meaning": "一致性（複數）" },
+      { "pos": "n.", "meaning": "一致性、穩定性" }
+    ],
     "phrases": [
       {
         "id": "phr-s5-high-volume-production",
@@ -181,6 +193,12 @@
     "answerIndex": 0,
     "translation": "品管檢驗員立即隔離了有瑕疵的電路板，以防止它們進入包裝階段。",
     "explanation": "空格位於定冠詞 the 與名詞片語 circuit boards 之間，需填入形容詞修飾 circuit boards，故選 (A) defective（有瑕疵的）。",
+    "optionBreakdown": [
+      { "pos": "adj.", "meaning": "有瑕疵的" },
+      { "pos": "n./v.", "meaning": "瑕疵、缺陷" },
+      { "pos": "adv.", "meaning": "有瑕疵地" },
+      { "pos": "n./v.", "meaning": "瑕疵（複數）" }
+    ],
     "phrases": [
       {
         "id": "phr-s5-quality-control",
@@ -238,6 +256,12 @@
     "answerIndex": 1,
     "translation": "系統架構師有系統地記錄了網路組態，以便日後的工程師能立即排除問題。",
     "explanation": "空格修飾前面的動詞片語 documented the network configuration，需填入副詞，故選 (B) systematically（有系統地）。",
+    "optionBreakdown": [
+      { "pos": "n.", "meaning": "系統、制度" },
+      { "pos": "adv.", "meaning": "有系統地" },
+      { "pos": "adj.", "meaning": "有系統的" },
+      { "pos": "v.", "meaning": "使系統化" }
+    ],
     "phrases": [
       {
         "id": "phr-s5-without-delay",
@@ -306,6 +330,12 @@
     "answerIndex": 2,
     "translation": "在推出這款穿戴式醫療裝置前，研發部門必須取得國家衛生主管機關的法規認證。",
     "explanation": "空格位於及物動詞 obtain 的受詞位置，且前方有形容詞 regulatory 修飾，需填入名詞，故選 (C) certification（認證）。",
+    "optionBreakdown": [
+      { "pos": "v.", "meaning": "認證、證明" },
+      { "pos": "adj./p.p.", "meaning": "經認證的" },
+      { "pos": "n.", "meaning": "認證、證書" },
+      { "pos": "adv.", "meaning": "確實地、可證明地" }
+    ],
     "phrases": [
       {
         "id": "phr-s5-regulatory-certification",
@@ -363,6 +393,12 @@
     "answerIndex": 3,
     "translation": "安裝一套自動化的庫存追蹤系統，已經消除了所有三座區域工廠的人工資料輸入錯誤。",
     "explanation": "空格位於不定冠詞 an 與名詞片語 inventory tracking system 之間，需要形容詞修飾該系統，故選過去分詞形容詞 (D) automated（自動化的）。",
+    "optionBreakdown": [
+      { "pos": "v.", "meaning": "使自動化" },
+      { "pos": "n.", "meaning": "自動化" },
+      { "pos": "adv.", "meaning": "自動地" },
+      { "pos": "adj./p.p.", "meaning": "自動化的" }
+    ],
     "phrases": [
       {
         "id": "phr-s5-data-entry",
@@ -430,7 +466,13 @@
     "options": ["innovative", "innovate", "innovation", "innovatively"],
     "answerIndex": 0,
     "translation": "機器人部門推出了一款創新的機械手臂，能夠以亞毫米級精準度搬運脆弱的玻璃基板。",
-    "explanation": "空格位於不定冠詞 an 與名詞片語 robotic arm 之間，需填入形容詞修飾 robotic arm，故選 (A) innovative（創新的）。"
+    "explanation": "空格位於不定冠詞 an 與名詞片語 robotic arm 之間，需填入形容詞修飾 robotic arm，故選 (A) innovative（創新的）。",
+    "optionBreakdown": [
+      { "pos": "adj.", "meaning": "創新的" },
+      { "pos": "v.", "meaning": "創新、改革" },
+      { "pos": "n.", "meaning": "創新、革新" },
+      { "pos": "adv.", "meaning": "創新地" }
+    ]
   },
   {
     "id": "p5-s5-124",
@@ -487,7 +529,13 @@
     "options": ["vulnerable", "vulnerably", "vulnerability", "vulnerabilities"],
     "answerIndex": 2,
     "translation": "外部滲透測試揭露了身分驗證 API 中的一處輕微弱點，該弱點在兩小時內便已完成修補。",
-    "explanation": "前方有不定冠詞 a 及形容詞 minor，因此空格需填入單數可數名詞，故選 (C) vulnerability（弱點、漏洞）。"
+    "explanation": "前方有不定冠詞 a 及形容詞 minor，因此空格需填入單數可數名詞，故選 (C) vulnerability（弱點、漏洞）。",
+    "optionBreakdown": [
+      { "pos": "adj.", "meaning": "脆弱的、易受攻擊" },
+      { "pos": "adv.", "meaning": "脆弱地" },
+      { "pos": "n.", "meaning": "弱點、漏洞" },
+      { "pos": "n.", "meaning": "漏洞（複數）" }
+    ]
   },
   {
     "id": "p5-s5-127",
@@ -544,7 +592,13 @@
     "options": ["durable", "more durable", "durability", "durably"],
     "answerIndex": 1,
     "translation": "複合碳纖維外殼經證實比早期原型機所使用的鋁製外殼顯著更加耐用。",
-    "explanation": "連綴動詞 proved 之後需接形容詞作主詞補語，且後方有比較級連接詞 than 與程度副詞 significantly 修飾，故選比較級形容詞 (B) more durable。"
+    "explanation": "連綴動詞 proved 之後需接形容詞作主詞補語，且後方有比較級連接詞 than 與程度副詞 significantly 修飾，故選比較級形容詞 (B) more durable。",
+    "optionBreakdown": [
+      { "pos": "adj.", "meaning": "耐用的、持久的" },
+      { "pos": "adj. (comp.)", "meaning": "更耐用的" },
+      { "pos": "n.", "meaning": "耐用性、持久性" },
+      { "pos": "adv.", "meaning": "耐用地、持久地" }
+    ]
   },
   {
     "id": "p5-s5-130",

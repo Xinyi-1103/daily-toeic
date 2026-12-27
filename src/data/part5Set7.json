@@ -8,7 +8,13 @@
     "options": ["consider", "considered", "consideration", "considerable"],
     "answerIndex": 1,
     "translation": "繳交不完整作品集的應徵者，將不會被納入資深平面設計師職缺的考慮名單。",
-    "explanation": "主詞 Applicants（應徵者）與動詞 consider（考慮）之間為被動關係，助動詞片語 will not be 後需接過去分詞構成被動語態，因此選 (B) considered。"
+    "explanation": "主詞 Applicants（應徵者）與動詞 consider（考慮）之間為被動關係，助動詞片語 will not be 後需接過去分詞構成被動語態，因此選 (B) considered。",
+    "optionBreakdown": [
+      { "pos": "v.", "meaning": "考慮、認為" },
+      { "pos": "v./p.p.", "meaning": "被考慮、納入考量" },
+      { "pos": "n.", "meaning": "考慮、考量" },
+      { "pos": "adj.", "meaning": "相當大的、可觀的" }
+    ]
   },
   {
     "id": "p5-s7-102",
@@ -77,6 +83,12 @@
     "answerIndex": 0,
     "translation": "人力資源總監在昨天的全員大會上，熱情地談論了更新後的育嬰假政策。",
     "explanation": "空格用來修飾前面的不及物動詞 spoke（談論），需要副詞形式，因此選 (A) enthusiastically（熱情地）。",
+    "optionBreakdown": [
+      { "pos": "adv.", "meaning": "熱情地、熱衷地" },
+      { "pos": "n.", "meaning": "熱情、熱忱" },
+      { "pos": "n.", "meaning": "熱衷者、愛好者" },
+      { "pos": "adj.", "meaning": "熱情的、熱心的" }
+    ],
     "phrases": [
       {
         "id": "phr-s7-parental-leave",
@@ -142,7 +154,13 @@
     "options": ["lead", "leader", "leading", "leadership"],
     "answerIndex": 3,
     "translation": "應徵者必須展現出強大的領導能力，才有資格勝任區域營運經理的職缺。",
-    "explanation": "空格位於形容詞 strong 與複數名詞 skills 之間，形成複合名詞 leadership skills（領導能力），因此選 (D) leadership。"
+    "explanation": "空格位於形容詞 strong 與複數名詞 skills 之間，形成複合名詞 leadership skills（領導能力），因此選 (D) leadership。",
+    "optionBreakdown": [
+      { "pos": "v./n.", "meaning": "帶領、領先" },
+      { "pos": "n.", "meaning": "領導者、領袖" },
+      { "pos": "adj./v.-ing", "meaning": "領先的、主要的" },
+      { "pos": "n.", "meaning": "領導力、領導能力" }
+    ]
   },
   {
     "id": "p5-s7-109",
@@ -199,7 +217,13 @@
     "options": ["access", "accesses", "accessible", "accessibly"],
     "answerIndex": 2,
     "translation": "新的入職入口網站讓遠端員工辦理福利登記變得更加便利易用。",
-    "explanation": "本句結構為 make + 受詞 (benefits registration) + 受詞補語，前面有副詞 more 修飾，需填入形容詞作為受詞補語，因此選 (C) accessible（易於使用的、可取得的）。"
+    "explanation": "本句結構為 make + 受詞 (benefits registration) + 受詞補語，前面有副詞 more 修飾，需填入形容詞作為受詞補語，因此選 (C) accessible（易於使用的、可取得的）。",
+    "optionBreakdown": [
+      { "pos": "n./v.", "meaning": "存取、使用權" },
+      { "pos": "v./n.", "meaning": "存取（三單）" },
+      { "pos": "adj.", "meaning": "易於使用的" },
+      { "pos": "adv.", "meaning": "易於接近地" }
+    ]
   },
   {
     "id": "p5-s7-112",
@@ -288,6 +312,12 @@
     "answerIndex": 1,
     "translation": "定期安全演練可確保倉儲人員在設備故障時冷靜應對。",
     "explanation": "空格用來修飾動詞 respond（回應、應對），需要副詞形式，因此選 (B) calmly（冷靜地）。",
+    "optionBreakdown": [
+      { "pos": "adj./v.", "meaning": "冷靜的、平靜" },
+      { "pos": "adv.", "meaning": "冷靜地、沉著地" },
+      { "pos": "n.", "meaning": "冷靜、沉著" },
+      { "pos": "adj. (comp.)", "meaning": "更冷靜的" }
+    ],
     "phrases": [
       {
         "id": "phr-s7-in-the-event-of",
@@ -345,6 +375,12 @@
     "answerIndex": 3,
     "translation": "憑藉超過十年的招募經驗，Patel 女士非常適任帶領人才招募團隊。",
     "explanation": "空格位於 be 動詞 is 與形容詞 qualified（具備資格的）之間，需填入副詞來修飾形容詞，因此選 (D) exceptionally（格外地、非常）。",
+    "optionBreakdown": [
+      { "pos": "n.", "meaning": "例外、除外" },
+      { "pos": "adj.", "meaning": "傑出的、異常的" },
+      { "pos": "prep./v.", "meaning": "除……之外" },
+      { "pos": "adv.", "meaning": "格外地、非常" }
+    ],
     "phrases": [
       {
         "id": "phr-s7-talent-acquisition",
@@ -413,6 +449,12 @@
     "answerIndex": 0,
     "translation": "職涯發展津貼涵蓋研討會報名費以及相關的差旅費用。",
     "explanation": "空格位於名詞片語 travel expenses 之前，需填入分詞形容詞來修飾「相關的、附帶的」費用，因此選 (A) associated（相關的）。",
+    "optionBreakdown": [
+      { "pos": "adj./p.p.", "meaning": "相關的、附帶的" },
+      { "pos": "v./n.", "meaning": "關聯；同事、專員" },
+      { "pos": "n.", "meaning": "協會、關聯" },
+      { "pos": "v.-ing", "meaning": "關聯（分詞）" }
+    ],
     "phrases": [
       {
         "id": "phr-s7-career-development",
@@ -470,6 +512,12 @@
     "answerIndex": 2,
     "translation": "持續參與領導力工作坊是年度升遷決策的重要考量因素。",
     "explanation": "空格前有形容詞 Consistent（持續的），後接介系詞 in 與單數動詞 is，需填入抽象名詞作為主詞，因此選 (C) participation（參與）。participant（參與者）為可數名詞單數，此處前無冠詞且語意指「參與行為」，故不選。",
+    "optionBreakdown": [
+      { "pos": "v.", "meaning": "參與、參加" },
+      { "pos": "n.", "meaning": "參與者" },
+      { "pos": "n.", "meaning": "參與（名詞）" },
+      { "pos": "adj.", "meaning": "參與式的" }
+    ],
     "phrases": [
       {
         "id": "phr-s7-factor-into",
@@ -561,6 +609,12 @@
     "options": ["evaluate", "evaluation", "evaluative", "evaluated"],
     "answerIndex": 1,
     "translation": "對每位應徵者工作經歷的徹底評估，幫助徵才小組挑選出最適合團隊的人選。",
-    "explanation": "空格位於不定冠詞與形容詞 A thorough 之後、介系詞 of 之前，須填入單數名詞作為句子的主詞核心，因此選 (B) evaluation（評估）。"
+    "explanation": "空格位於不定冠詞與形容詞 A thorough 之後、介系詞 of 之前，須填入單數名詞作為句子的主詞核心，因此選 (B) evaluation（評估）。",
+    "optionBreakdown": [
+      { "pos": "v.", "meaning": "評估、評價" },
+      { "pos": "n.", "meaning": "評估、評鑑" },
+      { "pos": "adj.", "meaning": "評估性的" },
+      { "pos": "v./p.p.", "meaning": "評估（過去式）" }
+    ]
   }
 ]

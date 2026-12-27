@@ -9,6 +9,12 @@
     "answerIndex": 2,
     "translation": "外部稽核團隊徹底檢查了每一筆分類帳紀錄，以確認符合稅務法規。",
     "explanation": "空格修飾前面的動詞片語 examined every ledger entry，需使用副詞形式，故選 (C) thoroughly（徹底地）。",
+    "optionBreakdown": [
+      { "pos": "adj.", "meaning": "徹底的、詳盡的" },
+      { "pos": "n.", "meaning": "徹底、周詳" },
+      { "pos": "adv.", "meaning": "徹底地、詳盡地" },
+      { "pos": "adj. 比較級", "meaning": "更徹底的" }
+    ],
     "phrases": [
       {
         "id": "phr-s3-compliance-with",
@@ -75,6 +81,12 @@
     "answerIndex": 0,
     "translation": "在內部稽查期間發現的帳目差異，必須直接呈報給財務長。",
     "explanation": "空格位於定冠詞 the 與形容詞 internal 之後，需填入表示事件或程序的名詞，故選 (A) inspection（稽查、檢驗）。(C) inspector 指「稽查員」，不合 during the internal ... 的語意。",
+    "optionBreakdown": [
+      { "pos": "n.", "meaning": "稽查、檢驗" },
+      { "pos": "v.", "meaning": "檢查、視察" },
+      { "pos": "n.", "meaning": "稽查員、檢查員" },
+      { "pos": "v./p.p.", "meaning": "檢查（過去式）" }
+    ],
     "phrases": [
       {
         "id": "phr-s3-report-directly-to",
@@ -160,7 +172,13 @@
     "options": ["stringent", "stringently", "stringency", "more stringently"],
     "answerIndex": 0,
     "translation": "新批准的採購政策為評估海外分包商訂定了嚴格的準則。",
-    "explanation": "空格位於複數名詞 guidelines 之前，需使用形容詞修飾名詞，故選 (A) stringent（嚴格的、嚴密的）。"
+    "explanation": "空格位於複數名詞 guidelines 之前，需使用形容詞修飾名詞，故選 (A) stringent（嚴格的、嚴密的）。",
+    "optionBreakdown": [
+      { "pos": "adj.", "meaning": "嚴格的、嚴密的" },
+      { "pos": "adv.", "meaning": "嚴格地、嚴厲地" },
+      { "pos": "n.", "meaning": "嚴格、嚴厲" },
+      { "pos": "adv. 比較級", "meaning": "更嚴格地" }
+    ]
   },
   {
     "id": "p5-s3-109",
@@ -229,6 +247,12 @@
     "answerIndex": 0,
     "translation": "季度盈餘超出分析師預期，進而在年度高峰會前提升了投資人信心。",
     "explanation": "空格修飾後方的分詞片語 boosting investor confidence，說明前面結果所帶來的影響，需使用副詞 (A) consequently（因此、隨之）。",
+    "optionBreakdown": [
+      { "pos": "adv.", "meaning": "因此、隨之" },
+      { "pos": "n.", "meaning": "結果、後果" },
+      { "pos": "adj.", "meaning": "隨之而來的" },
+      { "pos": "adj.", "meaning": "重大的、間接的" }
+    ],
     "phrases": [
       {
         "id": "phr-s3-exceed-projections",
@@ -295,6 +319,12 @@
     "answerIndex": 2,
     "translation": "資深合夥人對歐洲部門擬議的重組方案表達了強烈的保留意見。",
     "explanation": "動詞 expressed 與形容詞 strong 後需接名詞作受詞，express reservations regarding ... 為固定搭配，意為「對……表達保留意見／疑慮」，故選 (C) reservations。",
+    "optionBreakdown": [
+      { "pos": "v./n.", "meaning": "保留、預訂" },
+      { "pos": "adj./p.p.", "meaning": "保留的；內斂的" },
+      { "pos": "n.(複數)", "meaning": "保留意見；預訂" },
+      { "pos": "adv.", "meaning": "有所保留地" }
+    ],
     "phrases": [
       {
         "id": "phr-s3-express-reservations",
@@ -354,6 +384,12 @@
     "answerIndex": 3,
     "translation": "為了在公開招標中維持公正性，所有密封標書都會在監督小組面前同時拆封。",
     "explanation": "及物動詞 maintain 後需接名詞作受詞，表示「公正性、不偏不倚」，故選名詞 (D) impartiality。",
+    "optionBreakdown": [
+      { "pos": "adj.", "meaning": "公正的、客觀的" },
+      { "pos": "adv.", "meaning": "公正地、不偏不倚" },
+      { "pos": "v.", "meaning": "傳授、賦予" },
+      { "pos": "n.", "meaning": "公正性、客觀" }
+    ],
     "phrases": [
       {
         "id": "phr-s3-public-bidding",
@@ -410,7 +446,13 @@
     "options": ["retrospect", "retrospective", "retrospectively", "retrospection"],
     "answerIndex": 1,
     "translation": "對去年報稅資料的回顧性審查，發現了數筆先前被忽略的可扣抵費用。",
-    "explanation": "空格位於冠詞 A 與名詞 review 之間，需用形容詞修飾名詞，故選 (B) retrospective（回顧性的、追溯的）。"
+    "explanation": "空格位於冠詞 A 與名詞 review 之間，需用形容詞修飾名詞，故選 (B) retrospective（回顧性的、追溯的）。",
+    "optionBreakdown": [
+      { "pos": "n.", "meaning": "回顧、追溯" },
+      { "pos": "adj.", "meaning": "回顧性的、追溯的" },
+      { "pos": "adv.", "meaning": "回顧地、追溯地" },
+      { "pos": "n.", "meaning": "回想、追憶" }
+    ]
   },
   {
     "id": "p5-s3-123",
@@ -461,6 +503,12 @@
     "answerIndex": 3,
     "translation": "如果沒有準確的銷售預測，採購部門就無法針對大宗原料訂單做出明智的決策。",
     "explanation": "空格修飾名詞 decisions，形容詞 informed（有根據的、明智的）與 decisions 構成常見商務搭配 make informed decisions，故選 (D)。",
+    "optionBreakdown": [
+      { "pos": "v.", "meaning": "通知、告知" },
+      { "pos": "n.", "meaning": "資訊、情報" },
+      { "pos": "adv.", "meaning": "富有資訊地" },
+      { "pos": "adj./p.p.", "meaning": "有根據的、明智的" }
+    ],
     "phrases": [
       {
         "id": "phr-s3-informed-decisions",
@@ -527,6 +575,12 @@
     "answerIndex": 1,
     "translation": "新的採購準則旨在強化所有區域辦公室的財務問責機制。",
     "explanation": "形容詞 financial 後需接名詞作 strengthen 的受詞，表示「問責性、責任歸屬」，故選 (B) accountability。(D) accountant 指「會計師」，不合 financial ... across all regional offices 的語意。",
+    "optionBreakdown": [
+      { "pos": "adj.", "meaning": "應負責任的" },
+      { "pos": "n.", "meaning": "問責制、責任歸屬" },
+      { "pos": "adv.", "meaning": "負責任地" },
+      { "pos": "n.", "meaning": "會計師" }
+    ],
     "phrases": [
       {
         "id": "phr-s3-financial-accountability",

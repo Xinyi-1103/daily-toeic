@@ -9,6 +9,12 @@
     "answerIndex": 1,
     "translation": "董事會必須透明地審查所有高階主管薪酬方案，以維持股東的信任。",
     "explanation": "空格修飾前面的動詞片語 review all executive compensation packages（審查高階主管薪酬方案），需要副詞來說明審查的方式，因此選 (B) transparently（透明地）。",
+    "optionBreakdown": [
+      { "pos": "adj.", "meaning": "透明的" },
+      { "pos": "adv.", "meaning": "透明地" },
+      { "pos": "n.", "meaning": "透明度" },
+      { "pos": "n.", "meaning": "透明性" }
+    ],
     "phrases": [
       {
         "id": "phr-s10-board-of-directors",
@@ -74,7 +80,13 @@
     "options": ["retract", "retractable", "retracting", "retraction"],
     "answerIndex": 3,
     "translation": "在週二晚間新聞時段出現不準確的財務數據後，該公共廣播機構發布了正式的更正撤回聲明。",
-    "explanation": "空格位於不定冠詞 an 與形容詞 official 之後，需要單數可數名詞作動詞 issued 的受詞，因此選 (D) retraction（撤回聲明、更正啟事）。"
+    "explanation": "空格位於不定冠詞 an 與形容詞 official 之後，需要單數可數名詞作動詞 issued 的受詞，因此選 (D) retraction（撤回聲明、更正啟事）。",
+    "optionBreakdown": [
+      { "pos": "v.", "meaning": "撤回、收回" },
+      { "pos": "adj.", "meaning": "可收回的" },
+      { "pos": "v.-ing", "meaning": "撤回、縮回" },
+      { "pos": "n.", "meaning": "撤回聲明" }
+    ]
   },
   {
     "id": "p5-s10-105",
@@ -131,7 +143,13 @@
     "options": ["access", "accesses", "accessible", "accessibility"],
     "answerIndex": 2,
     "translation": "市景醫療中心升級了排程軟體，使門診預約對年長病患而言更加容易使用。",
-    "explanation": "受詞補語結構 make + 受詞 (outpatient appointment booking) + more + 形容詞，說明事物特性，因此選形容詞 (C) accessible（易於使用的、可取得的）。"
+    "explanation": "受詞補語結構 make + 受詞 (outpatient appointment booking) + more + 形容詞，說明事物特性，因此選形容詞 (C) accessible（易於使用的、可取得的）。",
+    "optionBreakdown": [
+      { "pos": "n./v.", "meaning": "使用權；存取" },
+      { "pos": "v./n.", "meaning": "存取；通路" },
+      { "pos": "adj.", "meaning": "易於使用的" },
+      { "pos": "n.", "meaning": "無障礙性、可及性" }
+    ]
   },
   {
     "id": "p5-s10-108",
@@ -191,6 +209,12 @@
     "answerIndex": 0,
     "translation": "健全的公司治理要求董事長與執行長兩項職務之間維持明確區隔。",
     "explanation": "空格位於形容詞 corporate 之後、動詞 requires 之前，需使用名詞作為主詞核心，且為不可數抽象名詞概念，故選 (A) governance（治理；corporate governance 為固定搭配詞「公司治理」）。",
+    "optionBreakdown": [
+      { "pos": "n.", "meaning": "治理、管理" },
+      { "pos": "v.", "meaning": "治理、統治" },
+      { "pos": "adj./v.-ing", "meaning": "管理的、支配的" },
+      { "pos": "adj.", "meaning": "可管理的" }
+    ],
     "phrases": [
       {
         "id": "phr-s10-corporate-governance",
@@ -247,7 +271,13 @@
     "options": ["mandatory", "mandate", "mandates", "mandatorily"],
     "answerIndex": 0,
     "translation": "所有臨床工作人員每年都必須完成電子健康紀錄資安的必修培訓課程。",
-    "explanation": "空格位於冠詞 an 與名詞片語 training course 之間，修飾名詞需使用形容詞，因此選 (A) mandatory（強制的、必選的）。"
+    "explanation": "空格位於冠詞 an 與名詞片語 training course 之間，修飾名詞需使用形容詞，因此選 (A) mandatory（強制的、必選的）。",
+    "optionBreakdown": [
+      { "pos": "adj.", "meaning": "強制的、必選的" },
+      { "pos": "n./v.", "meaning": "授權；強制規定" },
+      { "pos": "n./v.", "meaning": "規定、授權" },
+      { "pos": "adv.", "meaning": "強制地" }
+    ]
   },
   {
     "id": "p5-s10-115",
@@ -324,7 +354,13 @@
     "options": ["comprehend", "comprehension", "comprehensive", "comprehensively"],
     "answerIndex": 2,
     "translation": "這家環境顧問公司就擬議中的包裝重新設計將如何影響回收率，編製了一份全面性的評估報告。",
-    "explanation": "空格位於不定冠詞 a 與名詞 assessment（評估）之間，需填入形容詞修飾名詞，因此選 (C) comprehensive（全面的、詳盡的）。"
+    "explanation": "空格位於不定冠詞 a 與名詞 assessment（評估）之間，需填入形容詞修飾名詞，因此選 (C) comprehensive（全面的、詳盡的）。",
+    "optionBreakdown": [
+      { "pos": "v.", "meaning": "理解、包含" },
+      { "pos": "n.", "meaning": "理解力" },
+      { "pos": "adj.", "meaning": "全面的、詳盡的" },
+      { "pos": "adv.", "meaning": "全面地" }
+    ]
   },
   {
     "id": "p5-s10-119",
@@ -381,7 +417,13 @@
     "options": ["regulatory", "regulate", "regulation", "regularly"],
     "answerIndex": 0,
     "translation": "未能揭露重大財務風險，可能會使公司高階主管面臨嚴重的監管法律責任。",
-    "explanation": "空格位於形容詞 severe 與名詞 liability（責任）之間，需要形容詞修飾 liability，因此選 (A) regulatory（監管的、法規的）。"
+    "explanation": "空格位於形容詞 severe 與名詞 liability（責任）之間，需要形容詞修飾 liability，因此選 (A) regulatory（監管的、法規的）。",
+    "optionBreakdown": [
+      { "pos": "adj.", "meaning": "監管的、法規的" },
+      { "pos": "v.", "meaning": "規範、管制" },
+      { "pos": "n.", "meaning": "法規、規定" },
+      { "pos": "adv.", "meaning": "定期地、規律地" }
+    ]
   },
   {
     "id": "p5-s10-122",
@@ -449,7 +491,13 @@
     "options": ["clear", "clarity", "clarify", "clearly"],
     "answerIndex": 3,
     "translation": "由於病患出院衛教指示寫得清楚明確，打往護理站的後續詢問電話大幅減少。",
-    "explanation": "空格修飾前面的被動動詞 written，說明撰寫的方式，因此需使用副詞 (D) clearly（清楚地）。"
+    "explanation": "空格修飾前面的被動動詞 written，說明撰寫的方式，因此需使用副詞 (D) clearly（清楚地）。",
+    "optionBreakdown": [
+      { "pos": "adj./v.", "meaning": "清楚的；清除" },
+      { "pos": "n.", "meaning": "清晰度、明確" },
+      { "pos": "v.", "meaning": "釐清、闡明" },
+      { "pos": "adv.", "meaning": "清楚地" }
+    ]
   },
   {
     "id": "p5-s10-126",
@@ -497,7 +545,13 @@
     "options": ["verifiable", "verify", "verification", "verifiably"],
     "answerIndex": 0,
     "translation": "在新的 ESG 架構下，供應商必須提供可核實的廢水回收作業書面證明文件。",
-    "explanation": "空格位於名詞 documentation（文件）之前，用來修飾名詞，因此需選形容詞 (A) verifiable（可驗證的、可核實的）。"
+    "explanation": "空格位於名詞 documentation（文件）之前，用來修飾名詞，因此需選形容詞 (A) verifiable（可驗證的、可核實的）。",
+    "optionBreakdown": [
+      { "pos": "adj.", "meaning": "可核實的" },
+      { "pos": "v.", "meaning": "核實、查證" },
+      { "pos": "n.", "meaning": "核實、驗證" },
+      { "pos": "adv.", "meaning": "可驗證地" }
+    ]
   },
   {
     "id": "p5-s10-129",

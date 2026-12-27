@@ -9,6 +9,12 @@
     "answerIndex": 1,
     "translation": "所有送貨司機在離開物流中心前，都必須徹底檢查車輛。",
     "explanation": "空格修飾前面的及物動詞片語 inspect their vehicles（檢查車輛），需要副詞，因此選 (B) thoroughly（徹底地）。",
+    "optionBreakdown": [
+      { "pos": "adj.", "meaning": "徹底的、詳盡的" },
+      { "pos": "adv.", "meaning": "徹底地、詳盡地" },
+      { "pos": "n.", "meaning": "徹底、周詳" },
+      { "pos": "adj. 比較級", "meaning": "更徹底的" }
+    ],
     "phrases": [
       {
         "id": "phr-s2-distribution-hub",
@@ -105,7 +111,13 @@
     "options": ["efficient", "efficiently", "efficiencies", "efficiency"],
     "answerIndex": 3,
     "translation": "物流主管讚許團隊在解決倉庫瓶頸方面展現出的效率。",
-    "explanation": "所有格代名詞 its 之後需接名詞；efficiency（效率）作為抽象能力時為不可數名詞，搭配單數概念最自然，故選 (D) efficiency。"
+    "explanation": "所有格代名詞 its 之後需接名詞；efficiency（效率）作為抽象能力時為不可數名詞，搭配單數概念最自然，故選 (D) efficiency。",
+    "optionBreakdown": [
+      { "pos": "adj.", "meaning": "有效率的" },
+      { "pos": "adv.", "meaning": "有效率地" },
+      { "pos": "n.(複數)", "meaning": "效率（複數）" },
+      { "pos": "n.", "meaning": "效率、效能" }
+    ]
   },
   {
     "id": "p5-s2-107",
@@ -162,7 +174,13 @@
     "options": ["compliment", "compliments", "complimentary", "complimenting"],
     "answerIndex": 2,
     "translation": "航空公司向轉機班機延誤至隔夜的旅客提供了免費餐券。",
-    "explanation": "空格位於名詞片語 meal vouchers 之前，需填入形容詞來修飾「餐券」，complimentary 意為「免費贈送的、招待的」，因此選 (C) complimentary（注意勿與 compliment「讚美」混淆）。"
+    "explanation": "空格位於名詞片語 meal vouchers 之前，需填入形容詞來修飾「餐券」，complimentary 意為「免費贈送的、招待的」，因此選 (C) complimentary（注意勿與 compliment「讚美」混淆）。",
+    "optionBreakdown": [
+      { "pos": "n./v.", "meaning": "讚美、恭維" },
+      { "pos": "n.(複數)/v.", "meaning": "讚美；致意" },
+      { "pos": "adj.", "meaning": "免費贈送的" },
+      { "pos": "v.-ing", "meaning": "讚美（動名詞）" }
+    ]
   },
   {
     "id": "p5-s2-110",
@@ -211,6 +229,12 @@
     "answerIndex": 0,
     "translation": "年度職場安全報告的最終核准權由營運長掌握。",
     "explanation": "形容詞 Final 之後、介系詞 of 之前需填入名詞作為句子的主詞核心，故選 (A) approval（核准、批准）。",
+    "optionBreakdown": [
+      { "pos": "n.", "meaning": "核准、批准" },
+      { "pos": "v.", "meaning": "核准、同意" },
+      { "pos": "v./p.p.", "meaning": "核准的、經核准" },
+      { "pos": "v.-ing/adj.", "meaning": "核准；贊許的" }
+    ],
     "phrases": [
       {
         "id": "phr-s2-rest-with",
@@ -287,7 +311,13 @@
     "options": ["adapt", "adaptable", "adaptability", "adaptably"],
     "answerIndex": 1,
     "translation": "隨著燃料價格穩定上漲，我們的車隊管理策略必須變得更具應變彈性。",
-    "explanation": "連綴動詞 become 與程度副詞 far more 之後需接形容詞作為補語，故選 (B) adaptable（能適應的、具彈性的）。"
+    "explanation": "連綴動詞 become 與程度副詞 far more 之後需接形容詞作為補語，故選 (B) adaptable（能適應的、具彈性的）。",
+    "optionBreakdown": [
+      { "pos": "v.", "meaning": "適應、調整" },
+      { "pos": "adj.", "meaning": "能適應、有彈性的" },
+      { "pos": "n.", "meaning": "適應力、應變力" },
+      { "pos": "adv.", "meaning": "有適應力地" }
+    ]
   },
   {
     "id": "p5-s2-117",
@@ -336,6 +366,12 @@
     "answerIndex": 0,
     "translation": "國內機票價格急劇上漲，促使多間分公司改採視訊會議。",
     "explanation": "不定冠詞 A 與形容詞 sharp 之後需要單數名詞作為主詞，increase 作名詞意為「上升、增加」，故選 (A) increase。",
+    "optionBreakdown": [
+      { "pos": "n./v.", "meaning": "增加、上升" },
+      { "pos": "adj./v.-ing", "meaning": "漸增的、增加中" },
+      { "pos": "adv.", "meaning": "越來越、日益" },
+      { "pos": "v./p.p.", "meaning": "增加的、已上升" }
+    ],
     "phrases": [
       {
         "id": "phr-s2-sharp-increase",
@@ -383,7 +419,13 @@
     "options": ["extend", "extent", "extensively", "extensive"],
     "answerIndex": 3,
     "translation": "帕特爾女士對海關法規的淵博知識，協助公司順利拓展東南亞市場。",
-    "explanation": "空格修飾後方的不可數名詞 knowledge（知識），需使用形容詞 (D) extensive（廣泛的、淵博的）。"
+    "explanation": "空格修飾後方的不可數名詞 knowledge（知識），需使用形容詞 (D) extensive（廣泛的、淵博的）。",
+    "optionBreakdown": [
+      { "pos": "v.", "meaning": "延伸、擴大" },
+      { "pos": "n.", "meaning": "程度、範圍" },
+      { "pos": "adv.", "meaning": "廣泛地、深入地" },
+      { "pos": "adj.", "meaning": "廣泛的、淵博的" }
+    ]
   },
   {
     "id": "p5-s2-123",
@@ -443,6 +485,12 @@
     "answerIndex": 2,
     "translation": "營運團隊與機場海關官員密切合作，讓易腐壞貨物順利通關。",
     "explanation": "空格修飾前面的過去式動詞 worked，說明「合作地、共同地」工作，需填入副詞 (C) collaboratively。",
+    "optionBreakdown": [
+      { "pos": "v.", "meaning": "合作、協作" },
+      { "pos": "n.", "meaning": "合作、協作" },
+      { "pos": "adv.", "meaning": "合作地、共同地" },
+      { "pos": "adj.", "meaning": "合作的、協作的" }
+    ],
     "phrases": [
       {
         "id": "phr-s2-perishable-cargo",
@@ -509,6 +557,12 @@
     "answerIndex": 0,
     "translation": "應徵者應量身調整求職信，凸顯與物流分析師職位直接相關的技能。",
     "explanation": "空格修飾後方的形容詞片語 relevant to...，修飾形容詞需使用副詞，故選 (A) directly（直接地）。",
+    "optionBreakdown": [
+      { "pos": "adv.", "meaning": "直接地" },
+      { "pos": "adj./v.", "meaning": "直接的；指導" },
+      { "pos": "n.", "meaning": "方向、指示" },
+      { "pos": "n.", "meaning": "直接、率直" }
+    ],
     "phrases": [
       {
         "id": "phr-s2-relevant-to",

@@ -1243,6 +1243,73 @@
   border-radius: var(--radius-pill);
 }
 
+/* Part 5 POS 2x2 Breakdown */
+.pos-breakdown-box {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pos-breakdown-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--rule-hair);
+  background-color: var(--color-rule);
+  border: var(--rule-hair) solid var(--color-rule);
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+}
+
+.pos-breakdown-item {
+  background-color: var(--color-paper-3);
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.pos-breakdown-item.is-answer {
+  background-color: var(--color-ok-soft);
+}
+
+.pos-breakdown-head {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 7px;
+}
+
+.pos-breakdown-word {
+  font-family: var(--font-display);
+  font-weight: var(--display-weight);
+  color: var(--color-ink);
+  font-size: 0.95rem;
+}
+
+.pos-breakdown-item.is-answer .pos-breakdown-word {
+  color: var(--color-ok);
+}
+
+.pos-breakdown-tag {
+  font-family: var(--font-outlier);
+  font-size: 0.78rem;
+  color: var(--color-cool);
+  padding: 1px 6px;
+  border-radius: var(--radius-chip);
+  background-color: var(--color-cool-soft);
+}
+
+.pos-breakdown-item.is-answer .pos-breakdown-tag {
+  color: var(--color-ok);
+  background-color: var(--color-paper-3);
+}
+
+.pos-breakdown-meaning {
+  font-size: 0.85rem;
+  color: var(--color-ink-2);
+}
+
 .part5-pick-group {
   display: flex;
   flex-direction: column;
@@ -1749,7 +1816,8 @@
   }
 
   .quiz-options,
-  .wordbook-grid {
+  .wordbook-grid,
+  .pos-breakdown-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 }

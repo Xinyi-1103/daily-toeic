@@ -9,6 +9,12 @@
     "answerIndex": 1,
     "translation": "接待團隊在主題演講嘉賓抵達會議中心時，熱情地迎接他們。",
     "explanation": "空格修飾前面的及物動詞片語 greeted keynote speakers（迎接主題演講嘉賓），因此需要副詞，選 (B) warmly（熱情地）。",
+    "optionBreakdown": [
+      { "pos": "adj.", "meaning": "溫暖的、熱情的" },
+      { "pos": "adv.", "meaning": "熱情地、親切地" },
+      { "pos": "n.", "meaning": "溫暖、熱情" },
+      { "pos": "adj. 比較級", "meaning": "更溫暖的" }
+    ],
     "phrases": [
       {
         "id": "phr-s4-keynote-speaker",
@@ -121,6 +127,12 @@
     "answerIndex": 0,
     "translation": "新的會員忠誠計畫為推薦朋友至我們網路商店的顧客提供豐厚獎勵。",
     "explanation": "空格位於名詞 rewards 之前，需填入形容詞修飾名詞，因此選 (A) generous（豐厚的、慷慨的）。",
+    "optionBreakdown": [
+      { "pos": "adj.", "meaning": "豐厚的、慷慨的" },
+      { "pos": "adv.", "meaning": "慷慨地、大方地" },
+      { "pos": "n.", "meaning": "慷慨、大方" },
+      { "pos": "n.", "meaning": "慷慨、寬大" }
+    ],
     "phrases": [
       {
         "id": "phr-s4-loyalty-program",
@@ -207,6 +219,12 @@
     "answerIndex": 2,
     "translation": "每位活動統籌人員都必須極為謹慎地審閱廠商合約，以避免產生意外的餐飲費用。",
     "explanation": "空格前有介系詞 with 及形容詞 extreme 修飾，需填入名詞作介系詞受詞，故選 (C) care（謹慎、小心）。",
+    "optionBreakdown": [
+      { "pos": "adj.", "meaning": "小心的、謹慎的" },
+      { "pos": "adv.", "meaning": "仔細地、謹慎地" },
+      { "pos": "n./v.", "meaning": "謹慎、照料" },
+      { "pos": "adj./v.-ing", "meaning": "體貼的、關懷的" }
+    ],
     "phrases": [
       {
         "id": "phr-s4-event-coordinator",
@@ -263,7 +281,13 @@
     "options": ["persuade", "persuasion", "persuasively", "persuasive"],
     "answerIndex": 3,
     "translation": "高橋女士在下午的工作坊中，就新興消費趨勢發表了一場極具說服力的簡報。",
-    "explanation": "空格位於副詞 very 之後、名詞 presentation 之前，需使用形容詞修飾名詞，因此選 (D) persuasive（有說服力的）。"
+    "explanation": "空格位於副詞 very 之後、名詞 presentation 之前，需使用形容詞修飾名詞，因此選 (D) persuasive（有說服力的）。",
+    "optionBreakdown": [
+      { "pos": "v.", "meaning": "說服、勸說" },
+      { "pos": "n.", "meaning": "說服、說服力" },
+      { "pos": "adv.", "meaning": "有說服力地" },
+      { "pos": "adj.", "meaning": "有說服力的" }
+    ]
   },
   {
     "id": "p5-s4-114",
@@ -332,6 +356,12 @@
     "answerIndex": 1,
     "translation": "一份撰寫精巧的新聞稿能為小型新創公司的產品發表會帶來可觀的媒體報導。",
     "explanation": "空格修飾後方的過去分詞形容詞 crafted（精心製作的），需使用副詞，因此選 (B) skillfully（熟練地、精巧地）。",
+    "optionBreakdown": [
+      { "pos": "n.", "meaning": "技巧、技能" },
+      { "pos": "adv.", "meaning": "熟練地、精巧地" },
+      { "pos": "adj.", "meaning": "熟練的、靈巧的" },
+      { "pos": "n.", "meaning": "熟練、精湛" }
+    ],
     "phrases": [
       {
         "id": "phr-s4-press-release",
@@ -389,6 +419,12 @@
     "answerIndex": 3,
     "translation": "顧客對十二月全月提供的免費禮品包裝服務表達了高度滿意。",
     "explanation": "空格位於及物動詞 expressed 之後且受形容詞 high 修飾，需要名詞作為受詞，因此選 (D) satisfaction（滿意）。",
+    "optionBreakdown": [
+      { "pos": "v.", "meaning": "使滿意、滿足" },
+      { "pos": "adj./p.p.", "meaning": "感到滿意的" },
+      { "pos": "adj.", "meaning": "令人滿意的" },
+      { "pos": "n.", "meaning": "滿意、滿足" }
+    ],
     "phrases": [
       {
         "id": "phr-s4-express-satisfaction",
@@ -455,6 +491,12 @@
     "answerIndex": 0,
     "translation": "在電子報出現錯誤的折扣碼後，公關部門立即發布了道歉聲明。",
     "explanation": "空格位於不定冠詞 an 及形容詞 immediate 之後，需填入單數可數名詞，故選 (A) apology（道歉）。",
+    "optionBreakdown": [
+      { "pos": "n.", "meaning": "道歉、致歉" },
+      { "pos": "v.", "meaning": "道歉、認錯" },
+      { "pos": "adj.", "meaning": "抱歉的、愧疚的" },
+      { "pos": "adv.", "meaning": "抱歉地、愧疚地" }
+    ],
     "phrases": [
       {
         "id": "phr-s4-public-relations",
@@ -503,6 +545,12 @@
     "answerIndex": 2,
     "translation": "慈善晚宴的門票迅速售罄，大幅超越了募款委員會最初的預估。",
     "explanation": "空格修飾後方的現在分詞 exceeding（超越），需要副詞來表示程度「大幅地、顯著地」，故選 (C) dramatically。",
+    "optionBreakdown": [
+      { "pos": "adj.", "meaning": "戲劇性的、顯著的" },
+      { "pos": "n.", "meaning": "戲劇、戲劇性事件" },
+      { "pos": "adv.", "meaning": "大幅地、戲劇性地" },
+      { "pos": "v.", "meaning": "改編成劇；誇大" }
+    ],
     "phrases": [
       {
         "id": "phr-s4-charity-gala",
@@ -560,6 +608,12 @@
     "answerIndex": 0,
     "translation": "接待人員因高峰會順暢的報到流程，收到了許多賓客的讚美。",
     "explanation": "空格前有修飾可數複數名詞的形容詞 numerous（許多的），因此需要複數名詞作為 received 的受詞，選 (A) compliments（讚美、稱讚）。",
+    "optionBreakdown": [
+      { "pos": "n.(複數)/v.", "meaning": "讚美、稱讚" },
+      { "pos": "n./v.", "meaning": "讚美、恭維" },
+      { "pos": "adj.", "meaning": "免費的；讚美的" },
+      { "pos": "v./p.p.", "meaning": "讚美（過去式）" }
+    ],
     "phrases": [
       {
         "id": "phr-s4-check-in-process",

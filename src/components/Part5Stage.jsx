@@ -231,7 +231,9 @@ export function Part5Stage({
 
       if (isCorrect) {
         setWrongIds((prev) => prev.filter((id) => id !== current.id))
-      } else {
+      } else if (current.category !== 'pos') {
+        // For non-POS questions, automatically add wrong answers to wrong list.
+        // For POS questions, let the user manually decide via button.
         setWrongIds((prev) =>
           prev.includes(current.id) ? prev : [...prev, current.id]
         )
@@ -288,6 +290,15 @@ export function Part5Stage({
     window.addEventListener('keydown', onKeyDown)
     return () => window.removeEventListener('keydown', onKeyDown)
   }, [selectedIdx, finished, goNext])
+
+  const toggleManualWrong = useCallback(() => {
+    if (!current) return
+    setWrongIds((prev) =>
+      prev.includes(current.id)
+        ? prev.filter((id) => id !== current.id)
+        : [...prev, current.id]
+    )
+  }, [current])
 
   const toggleTimer = () => {
     if (!timerActive && secondsLeft === 0) {
@@ -574,17 +585,71 @@ export function Part5Stage({
                   </span>
                 </div>
 
-                <button
-                  type="button"
-                  className="primary-btn"
-                  onClick={goNext}
-                >
-                  {safeIndex + 1 >= questions.length
-                    ? '查看成績 (Enter)'
-                    : '下一題 (Enter)'}
-                  <ArrowRight size={16} />
-                </button>
+                <div className="feedback-actions">
+                  {current.category === 'pos' && (
+                    <button
+                      type="button"
+                      className={`secondary-review-btn ${
+                        wrongIds.includes(current.id) ? 'is-active' : ''
+                      }`}
+                      onClick={toggleManualWrong}
+                    >
+                      <Bookmark size={15} />
+                      {wrongIds.includes(current.id)
+                        ? '已加入本回錯題'
+                        : '加入本回錯題'}
+                    </button>
+                  )}
+
+                  <button
+                    type="button"
+                    className="primary-btn"
+                    onClick={goNext}
+                  >
+                    {safeIndex + 1 >= questions.length
+                      ? '查看成績 (Enter)'
+                      : '下一題 (Enter)'}
+                    <ArrowRight size={16} />
+                  </button>
+                </div>
               </div>
+
+              {current.category === 'pos' &&
+                current.optionBreakdown?.length === 4 && (
+                  <div
+                    className="pos-breakdown-box"
+                    aria-label="各選項詞性拆解"
+                  >
+                    <span className="part5-pick-label">各選項詞性解析</span>
+                    <div className="pos-breakdown-grid">
+                      {current.options.map((opt, idx) => {
+                        const info = current.optionBreakdown[idx]
+                        const isAnswer = idx === current.answerIndex
+                        return (
+                          <div
+                            key={opt}
+                            className={`pos-breakdown-item ${
+                              isAnswer ? 'is-answer' : ''
+                            }`}
+                          >
+                            <div className="pos-breakdown-head">
+                              <span className="part5-letter">
+                                ({OPTION_LETTERS[idx]})
+                              </span>
+                              <span className="pos-breakdown-word">{opt}</span>
+                              <span className="pos-breakdown-tag">
+                                {info.pos}
+                              </span>
+                            </div>
+                            <span className="pos-breakdown-meaning">
+                              {info.meaning}
+                            </span>
+                          </div>
+                        )
+                      })}
+                    </div>
+                  </div>
+                )}
 
               {(current.vocabItems?.length > 0 ||
                 current.phrases?.length > 0) && (
