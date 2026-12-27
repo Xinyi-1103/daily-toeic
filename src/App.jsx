@@ -10,6 +10,7 @@ import {
   CheckCircle2,
   SlidersHorizontal,
   FileText,
+  RefreshCw,
 } from 'lucide-react'
 import {
   VOCAB_DECKS,
@@ -24,6 +25,7 @@ import { FlashcardStage } from './components/FlashcardStage'
 import { QuizStage } from './components/QuizStage'
 import { WordbookList } from './components/WordbookList'
 import { Part5Stage } from './components/Part5Stage'
+import { SyncModal } from './components/SyncModal'
 
 export default function App() {
   const [mode, setMode] = useState('flashcards')
@@ -35,6 +37,7 @@ export default function App() {
   const [editingGoal, setEditingGoal] = useState(false)
   const [goalDraft, setGoalDraft] = useState('')
   const [phraseGoalDraft, setPhraseGoalDraft] = useState('')
+  const [syncOpen, setSyncOpen] = useState(false)
 
   const activeDeck = useMemo(
     () => VOCAB_DECKS.find((d) => d.id === deckId) || VOCAB_DECKS[0],
@@ -213,15 +216,25 @@ export default function App() {
             <span className="daily-goal-label">
               {allGoalsReached ? '今日三項目標已全部達成' : '今日學習目標'}
             </span>
-            <button
-              type="button"
-              className={`goal-edit-btn ${editingGoal ? 'is-active' : ''}`}
-              onClick={openGoalEditor}
-              aria-expanded={editingGoal}
-            >
-              <SlidersHorizontal size={13} />
-              調整目標
-            </button>
+            <div className="daily-goal-right">
+              <button
+                type="button"
+                className="goal-edit-btn"
+                onClick={() => setSyncOpen(true)}
+              >
+                <RefreshCw size={13} />
+                跨裝置同步
+              </button>
+              <button
+                type="button"
+                className={`goal-edit-btn ${editingGoal ? 'is-active' : ''}`}
+                onClick={openGoalEditor}
+                aria-expanded={editingGoal}
+              >
+                <SlidersHorizontal size={13} />
+                調整目標
+              </button>
+            </div>
           </div>
 
           <div className="dual-goals-grid">
@@ -590,14 +603,25 @@ export default function App() {
           </a>
           （{VOCAB_SOURCE_META.authors} · {VOCAB_SOURCE_META.license}）· 進度自動儲存在本機瀏覽器
         </span>
-        <button
-          type="button"
-          className="ghost-link"
-          onClick={resetProgress}
-        >
-          重設學習紀錄
-        </button>
+        <div className="footer-actions">
+          <button
+            type="button"
+            className="ghost-link"
+            onClick={() => setSyncOpen(true)}
+          >
+            跨裝置同步 / 備份
+          </button>
+          <button
+            type="button"
+            className="ghost-link"
+            onClick={resetProgress}
+          >
+            重設學習紀錄
+          </button>
+        </div>
       </footer>
+
+      {syncOpen && <SyncModal onClose={() => setSyncOpen(false)} />}
     </div>
   )
 }

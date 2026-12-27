@@ -1512,7 +1512,130 @@
   color: var(--color-accent);
 }
 
+.footer-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Sync Modal */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background-color: color-mix(in oklab, var(--color-paper-3) 82%, transparent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.modal-panel {
+  width: 100%;
+  max-width: 520px;
+  background-color: var(--color-paper-2);
+  border: var(--rule-hair) solid var(--color-rule-2);
+  border-radius: var(--radius-card);
+  padding: 22px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 12px;
+  border-bottom: var(--rule-hair) solid var(--color-rule);
+}
+
+.modal-title-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--color-accent);
+}
+
+.modal-title-group h2 {
+  font-size: 1.15rem;
+  color: var(--color-ink);
+}
+
+.modal-desc {
+  font-size: 0.875rem;
+  color: var(--color-muted);
+  line-height: 1.55;
+}
+
+.sync-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sync-section-label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--color-ink-2);
+}
+
+.sync-btn-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.sync-textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-paper-3);
+  border: var(--rule-hair) solid var(--color-rule-2);
+  color: var(--color-ink);
+  font-family: var(--font-outlier);
+  font-size: 0.78rem;
+  line-height: 1.45;
+  resize: vertical;
+}
+
+.sync-textarea::placeholder {
+  color: var(--color-muted);
+  font-family: var(--font-body);
+}
+
+.sync-status {
+  font-size: 0.85rem;
+  padding: 8px 12px;
+  border-radius: var(--radius-chip);
+  border: var(--rule-hair) solid transparent;
+}
+
+.sync-status.is-ok {
+  color: var(--color-ok);
+  background-color: var(--color-ok-soft);
+  border-color: var(--color-ok);
+}
+
+.sync-status.is-error {
+  color: var(--color-bad);
+  background-color: var(--color-bad-soft);
+  border-color: var(--color-bad);
+}
+
 @media (max-width: 760px) {
+  .mode-tabs {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mode-tab {
+    justify-content: center;
+    padding: 9px 10px;
+  }
   .app-shell {
     padding: 20px 16px 48px;
   }
