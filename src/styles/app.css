@@ -2201,17 +2201,28 @@
 
 .part6-slot-chip {
   display: inline;
-  padding: 2px 8px;
+  padding: 2px 7px;
   margin: 0 3px;
   border-radius: var(--radius-chip);
   background-color: var(--color-paper-3);
   border: var(--rule-hair) solid var(--color-rule-2);
   color: var(--color-cool);
-  font-family: var(--font-outlier);
-  font-size: 0.88rem;
+  font-family: var(--font-body);
+  font-size: 0.94rem;
+  line-height: 1.55;
+  text-align: left;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
   transition: border-color var(--dur-short) var(--ease-out),
     background-color var(--dur-short) var(--ease-out),
     color var(--dur-short) var(--ease-out);
+}
+
+.part6-slot-num {
+  font-family: var(--font-outlier);
+  font-size: 0.82rem;
+  font-variant-numeric: tabular-nums slashed-zero;
+  opacity: 0.88;
 }
 
 .part6-slot-chip.is-focused {

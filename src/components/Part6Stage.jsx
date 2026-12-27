@@ -223,18 +223,8 @@ export function Part6Stage({
           const isRight = isSubmitted && q && picked === q.answerIndex
           const isWrong = isSubmitted && q && picked !== q.answerIndex
 
-          let displayText = `[${slotNum}]`
-          if (q && isSubmitted) {
-            const ansText = q.options[q.answerIndex]
-            displayText =
-              q.category === 'sentence' ? `[${slotNum}] ${ansText}` : ansText
-          } else if (q && picked !== undefined) {
-            const pickedText = q.options[picked]
-            displayText =
-              q.category === 'sentence'
-                ? `[${slotNum}] (${OPTION_LETTERS[picked]})`
-                : pickedText
-          }
+          const hasPicked = q && picked !== undefined
+          const showNumBadge = !isSubmitted
 
           return (
             <button
@@ -242,10 +232,17 @@ export function Part6Stage({
               type="button"
               className={`part6-slot-chip ${isCurrentSlot ? 'is-focused' : ''} ${
                 isRight ? 'is-correct' : isWrong ? 'is-wrong' : ''
-              } ${picked !== undefined && !isSubmitted ? 'is-picked' : ''}`}
+              } ${hasPicked && !isSubmitted ? 'is-picked' : ''}`}
               onClick={() => setActiveSlot(slotNum)}
             >
-              {displayText}
+              {showNumBadge && (
+                <span className="part6-slot-num">[{slotNum}]</span>
+              )}
+              {isSubmitted && q
+                ? q.options[q.answerIndex]
+                : hasPicked
+                  ? ` ${q.options[picked]}`
+                  : null}
             </button>
           )
         })}
