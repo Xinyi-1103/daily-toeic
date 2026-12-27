@@ -1,0 +1,359 @@
+import { useMemo } from 'react'
+import {
+  X,
+  Calendar,
+  Volume2,
+  Bookmark,
+  Droplets,
+  Cookie,
+  Package,
+  Sparkles,
+} from 'lucide-react'
+import { PART5_SETS } from '../data/part5Questions'
+import { speakEnglish } from '../utils/speech'
+
+function formatDateHeading(dateKey) {
+  const [y, m, d] = dateKey.split('-').map(Number)
+  const dt = new Date(y, m - 1, d)
+  const weekdays = ['日', '一', '二', '三', '四', '五', '六']
+  return `${y} 年 ${m} 月 ${d} 日（${weekdays[dt.getDay()]}）`
+}
+
+export function DayLogModal({
+  dateKey,
+  log,
+  hasCheckIn,
+  catName,
+  allItemsMap,
+  wordStatus,
+  onToggleReviewStatus,
+  onClose,
+}) {
+  const wordItems = useMemo(() => {
+    const ids = log?.wordIds || []
+    return ids
+      .map((id) => allItemsMap.get(id))
+      .filter(Boolean)
+  }, [log, allItemsMap])
+
+  const phraseItems = useMemo(() => {
+    const ids = log?.phraseIds || []
+    return ids
+      .map((id) => allItemsMap.get(id))
+      .filter(Boolean)
+  }, [log, allItemsMap])
+
+  const part5Summary = useMemo(() => {
+    const ids = new Set(log?.part5Ids || [])
+    if (ids.size === 0) return []
+    const groups = []
+    for (const set of PART5_SETS) {
+      const matched = set.questions
+        .map((q, idx) => ({ q, pos: idx + 1 }))
+        .filter(({ q }) => ids.has(q.id))
+      if (matched.length > 0) {
+        groups.push({
+          setId: set.id,
+          label: set.label,
+          subtitle: set.subtitle,
+          count: matched.length,
+          numbers: matched.map((m) => m.pos),
+        })
+      }
+    }
+    return groups
+  }, [log])
+
+  const wordGoal = log?.wordGoal || 10
+  const phraseGoal = log?.phraseGoal || 5
+  const part5Goal = log?.part5Goal || 1
+  const wordCount = (log?.wordIds || []).length
+  const phraseCount = (log?.phraseIds || []).length
+  const part5QCount = (log?.part5Ids || []).length
+  const part5SetsDone = Math.floor((part5QCount / 30) * 10) / 10
+  const part5TargetQ = Math.round(part5Goal * 30)
+
+  const hasDetail =
+    Boolean(log) &&
+    (wordCount > 0 ||
+      phraseCount > 0 ||
+      part5QCount > 0 ||
+      log.catWatered ||
+      (log.catFedTier || 0) > 0)
+
+  return (
+    <div
+      className="modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-label={`${dateKey} 學習紀錄`}
+      onClick={onClose}
+    >
+      <div
+        className="modal-panel day-log-modal"
+        onClick={(e) => e.stopPropagation()}
+      >
+        <div className="modal-header">
+          <div className="modal-title-group">
+            <Calendar size={18} />
+            <h2>{formatDateHeading(dateKey)}</h2>
+          </div>
+          <button
+            type="button"
+            className="mini-audio-btn"
+            aria-label="關閉視窗"
+            onClick={onClose}
+          >
+            <X size={16} />
+          </button>
+        </div>
+
+        {!hasDetail ? (
+          <div className="day-log-empty">
+            <p>
+              {hasCheckIn
+                ? '這一天有學習打卡紀錄（詳細明細功能啟用前的歷史打卡）。'
+                : '這一天沒有學習紀錄。'}
+            </p>
+          </div>
+        ) : (
+          <div className="day-log-body">
+            {/* 1. Three Daily Goals Snapshot */}
+            <div className="day-log-section">
+              <span className="sync-section-label">當日目標達成狀況</span>
+              <div className="dual-goals-grid">
+                <div className="goal-bar-item">
+                  <div className="goal-bar-row">
+                    <span className="goal-bar-name">單字</span>
+                    <span
+                      className={`daily-goal-count ${
+                        wordCount >= wordGoal ? 'is-done' : ''
+                      }`}
+                    >
+                      {wordCount}/{wordGoal} 字
+                    </span>
+                  </div>
+                  <div className="progress-track">
+                    <div
+                      className={`progress-fill ${
+                        wordCount >= wordGoal ? 'is-done' : ''
+                      }`}
+                      style={{
+                        transform: `scaleX(${Math.min(1, wordCount / wordGoal)})`,
+                      }}
+                    />
+                  </div>
+                </div>
+
+                <div className="goal-bar-item">
+                  <div className="goal-bar-row">
+                    <span className="goal-bar-name">片語</span>
+                    <span
+                      className={`daily-goal-count ${
+                        phraseCount >= phraseGoal ? 'is-done' : ''
+                      }`}
+                    >
+                      {phraseCount}/{phraseGoal} 組
+                    </span>
+                  </div>
+                  <div className="progress-track">
+                    <div
+                      className={`progress-fill ${
+                        phraseCount >= phraseGoal ? 'is-done' : ''
+                      }`}
+                      style={{
+                        transform: `scaleX(${Math.min(
+                          1,
+                          phraseCount / phraseGoal
+                        )})`,
+                      }}
+                    />
+                  </div>
+                </div>
+
+                <div className="goal-bar-item">
+                  <div className="goal-bar-row">
+                    <span className="goal-bar-name">Part 5</span>
+                    <span
+                      className={`daily-goal-count ${
+                        part5QCount >= part5TargetQ ? 'is-done' : ''
+                      }`}
+                    >
+                      {part5SetsDone}/{part5Goal} 回
+                    </span>
+                  </div>
+                  <div className="progress-track">
+                    <div
+                      className={`progress-fill ${
+                        part5QCount >= part5TargetQ ? 'is-done' : ''
+                      }`}
+                      style={{
+                        transform: `scaleX(${Math.min(
+                          1,
+                          part5QCount / part5TargetQ
+                        )})`,
+                      }}
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* 2. Cat Feeding Record */}
+            <div className="day-log-section">
+              <span className="sync-section-label">
+                {catName || '小貓'} 當日餵食紀錄
+              </span>
+              <div className="day-cat-strip">
+                <span
+                  className={`day-cat-chip ${log.catWatered ? 'is-done' : ''}`}
+                >
+                  <Droplets size={14} />
+                  {log.catWatered ? '已喝水' : '未喝水'}
+                </span>
+                <span
+                  className={`day-cat-chip ${
+                    (log.catFedTier || 0) >= 1 ? 'is-done' : ''
+                  }`}
+                >
+                  <Cookie size={14} />
+                  {(log.catFedTier || 0) >= 1 ? '已吃乾糧' : '未餵乾糧'}
+                </span>
+                <span
+                  className={`day-cat-chip ${
+                    (log.catFedTier || 0) >= 2 ? 'is-done' : ''
+                  }`}
+                >
+                  <Package size={14} />
+                  {(log.catFedTier || 0) >= 2 ? '已吃罐頭' : '未餵罐頭'}
+                </span>
+                <span
+                  className={`day-cat-chip ${
+                    (log.catFedTier || 0) >= 3 ? 'is-done' : ''
+                  }`}
+                >
+                  <Sparkles size={14} />
+                  {(log.catFedTier || 0) >= 3 ? '已吃肉泥' : '未餵肉泥'}
+                </span>
+              </div>
+            </div>
+
+            {/* 3. Part 5 Sets Done */}
+            {part5Summary.length > 0 && (
+              <div className="day-log-section">
+                <span className="sync-section-label">
+                  Part 5 練習（共 {part5QCount} 題）
+                </span>
+                <div className="day-part5-list">
+                  {part5Summary.map((grp) => (
+                    <div key={grp.setId} className="day-part5-row">
+                      <div>
+                        <span className="day-item-word">{grp.label}</span>
+                        <span className="day-item-sub"> {grp.subtitle}</span>
+                      </div>
+                      <span className="tag-badge is-bsl">
+                        {grp.count} 題（#{grp.numbers[0]}
+                        {grp.numbers.length > 1
+                          ? `–#${grp.numbers[grp.numbers.length - 1]}`
+                          : ''}
+                        ）
+                      </span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {/* 4. Practiced Words */}
+            {wordItems.length > 0 && (
+              <div className="day-log-section">
+                <span className="sync-section-label">
+                  練習過的單字（{wordItems.length} 字）
+                </span>
+                <div className="day-items-list">
+                  {wordItems.map((item) => {
+                    const isReview = wordStatus[item.id] === 'review'
+                    return (
+                      <div key={item.id} className="day-item-row">
+                        <div className="day-item-copy">
+                          <span className="day-item-word">{item.word}</span>
+                          <span className="day-item-meaning">
+                            {item.meaning}
+                          </span>
+                        </div>
+                        <div className="day-item-actions">
+                          <button
+                            type="button"
+                            className="mini-audio-btn"
+                            aria-label={`發音 ${item.word}`}
+                            onClick={() => speakEnglish(item.word)}
+                          >
+                            <Volume2 size={14} />
+                          </button>
+                          <button
+                            type="button"
+                            className={`day-review-btn ${
+                              isReview ? 'is-active' : ''
+                            }`}
+                            onClick={() => onToggleReviewStatus(item.id)}
+                          >
+                            <Bookmark size={13} />
+                            {isReview ? '待複習中' : '加待複習'}
+                          </button>
+                        </div>
+                      </div>
+                    )
+                  })}
+                </div>
+              </div>
+            )}
+
+            {/* 5. Practiced Phrases */}
+            {phraseItems.length > 0 && (
+              <div className="day-log-section">
+                <span className="sync-section-label">
+                  練習過的片語（{phraseItems.length} 組）
+                </span>
+                <div className="day-items-list">
+                  {phraseItems.map((item) => {
+                    const isReview = wordStatus[item.id] === 'review'
+                    return (
+                      <div key={item.id} className="day-item-row">
+                        <div className="day-item-copy">
+                          <span className="day-item-word">{item.word}</span>
+                          <span className="day-item-meaning">
+                            {item.meaning}
+                          </span>
+                        </div>
+                        <div className="day-item-actions">
+                          <button
+                            type="button"
+                            className="mini-audio-btn"
+                            aria-label={`發音 ${item.word}`}
+                            onClick={() => speakEnglish(item.word)}
+                          >
+                            <Volume2 size={14} />
+                          </button>
+                          <button
+                            type="button"
+                            className={`day-review-btn ${
+                              isReview ? 'is-active' : ''
+                            }`}
+                            onClick={() => onToggleReviewStatus(item.id)}
+                          >
+                            <Bookmark size={13} />
+                            {isReview ? '待複習中' : '加待複習'}
+                          </button>
+                        </div>
+                      </div>
+                    )
+                  })}
+                </div>
+              </div>
+            )}
+          </div>
+        )}
+      </div>
+    </div>
+  )
+}

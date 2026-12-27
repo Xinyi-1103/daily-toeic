@@ -231,7 +231,7 @@ export function CatCompanion({
             <span className="tag-badge is-wrong-badge">連續 7 天未喝水</span>
           </div>
           <p className="cat-message">
-            因為連續 7 天沒有幫牠倒水，連續打卡天數與月曆紀錄已歸零（你的單字熟練度、待複習清單與 Part 5 作答紀錄仍為你保留）。重新領養一隻新小貓，今天再出發吧！
+            因為連續 7 天沒有幫牠倒水，目前的連續打卡天數已歸零（你的最高連續紀錄、歷史日曆日誌、單字熟練度與 Part 5 作答紀錄皆仍保留）。重新領養一隻新小貓，今天再出發吧！
           </p>
           <form className="cat-adopt-form" onSubmit={handleAdopt}>
             <input

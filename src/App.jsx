@@ -26,6 +26,7 @@ import { Part5Stage } from './components/Part5Stage'
 import { SyncModal } from './components/SyncModal'
 import { MonthlyCalendar } from './components/MonthlyCalendar'
 import { CatCompanion } from './components/CatCompanion'
+import { DayLogModal } from './components/DayLogModal'
 import {
   loadGithubSyncConfig,
   checkRemoteNewerAndPull,
@@ -43,6 +44,7 @@ export default function App() {
   const [goalDraft, setGoalDraft] = useState('')
   const [phraseGoalDraft, setPhraseGoalDraft] = useState('')
   const [syncOpen, setSyncOpen] = useState(false)
+  const [selectedDateKey, setSelectedDateKey] = useState(null)
   const [ghConfig, setGhConfig] = useState(loadGithubSyncConfig)
   const [syncState, setSyncState] = useState('idle') // 'idle' | 'syncing' | 'synced'
   const firstRenderRef = useRef(true)
@@ -98,6 +100,24 @@ export default function App() {
       VOCAB_DECKS.filter((d) => !d.isPhraseDeck).flatMap((d) => d.words),
     []
   )
+
+  const allItemsMap = useMemo(() => {
+    const map = new Map()
+    for (const item of [
+      ...allLibraryWords,
+      ...ALL_PHRASE_ITEMS,
+      ...(progress.customWords || []),
+      ...(progress.reviewPhrases || []),
+    ]) {
+      if (!map.has(item.id)) map.set(item.id, item)
+    }
+    return map
+  }, [allLibraryWords, progress.customWords, progress.reviewPhrases])
+
+  const handleToggleDayLogReview = (itemId) => {
+    const isCurrentlyReview = progress.wordStatus[itemId] === 'review'
+    recordPractice(itemId, isCurrentlyReview ? 'mastered' : 'review')
+  }
 
   const reviewWordsList = useMemo(() => {
     const customList = (progress.customWords || []).filter(
@@ -485,6 +505,8 @@ export default function App() {
           activeDates={progress.activeDates}
           perfectDates={progress.perfectDates}
           streakDays={progress.streakDays}
+          bestStreakDays={progress.bestStreakDays || 0}
+          onSelectDate={(key) => setSelectedDateKey(key)}
         />
       </section>
 
@@ -688,6 +710,19 @@ export default function App() {
         <SyncModal
           onClose={() => setSyncOpen(false)}
           onConfigChange={(next) => setGhConfig(next)}
+        />
+      )}
+
+      {selectedDateKey && (
+        <DayLogModal
+          dateKey={selectedDateKey}
+          log={progress.dailyLogs?.[selectedDateKey] || null}
+          hasCheckIn={(progress.activeDates || []).includes(selectedDateKey)}
+          catName={catState.name}
+          allItemsMap={allItemsMap}
+          wordStatus={progress.wordStatus}
+          onToggleReviewStatus={handleToggleDayLogReview}
+          onClose={() => setSelectedDateKey(null)}
         />
       )}
     </div>

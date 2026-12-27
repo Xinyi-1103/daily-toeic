@@ -53,6 +53,52 @@ function createDefaultCat(today) {
   }
 }
 
+function buildDayLogSnapshot(prev, today, overrides = {}) {
+  const existing = (prev.dailyLogs && prev.dailyLogs[today]) || {}
+  return {
+    wordIds:
+      overrides.wordIds ??
+      prev.todayPracticedIds ??
+      existing.wordIds ??
+      [],
+    phraseIds:
+      overrides.phraseIds ??
+      prev.todayPracticedPhraseIds ??
+      existing.phraseIds ??
+      [],
+    part5Ids:
+      overrides.part5Ids ??
+      prev.todayPart5QuestionIds ??
+      existing.part5Ids ??
+      [],
+    wordGoal:
+      overrides.wordGoal ??
+      prev.dailyGoal ??
+      existing.wordGoal ??
+      DEFAULT_DAILY_GOAL,
+    phraseGoal:
+      overrides.phraseGoal ??
+      prev.dailyPhraseGoal ??
+      existing.phraseGoal ??
+      DEFAULT_DAILY_PHRASE_GOAL,
+    part5Goal:
+      overrides.part5Goal ??
+      prev.dailyPart5Goal ??
+      existing.part5Goal ??
+      DEFAULT_DAILY_PART5_GOAL,
+    catWatered:
+      overrides.catWatered ??
+      prev.cat?.todayWatered ??
+      existing.catWatered ??
+      false,
+    catFedTier:
+      overrides.catFedTier ??
+      prev.cat?.todayFedTier ??
+      existing.catFedTier ??
+      0,
+  }
+}
+
 function loadInitialState() {
   const today = getLocalDateKey()
   const fallback = {
@@ -68,9 +114,11 @@ function loadInitialState() {
     todayPart5QuestionIds: [],
     todayCompletedPart5Sets: [],
     streakDays: 0,
+    bestStreakDays: 0,
     lastActiveDate: null,
     activeDates: [],
     perfectDates: [],
+    dailyLogs: {},
     bestCombo: 0,
     cat: createDefaultCat(today),
   }
@@ -82,7 +130,7 @@ function loadInitialState() {
     const rawCat = { ...createDefaultCat(today), ...(parsed.cat || {}) }
     const isNewDay = parsed.todayDate !== today
 
-    // Check 7-day dehydration rule
+    // Check 7-day dehydration rule (preserve historical calendar & dailyLogs, only reset current streak & cat)
     const daysWithoutWater = diffDaysBetweenKeys(
       today,
       rawCat.lastWateredDate || today
@@ -105,8 +153,13 @@ function loadInitialState() {
           }
         : rawCat
 
-    const baseActiveDates = diedFromThirst ? [] : parsed.activeDates || []
-    const basePerfectDates = diedFromThirst ? [] : parsed.perfectDates || []
+    const baseActiveDates = parsed.activeDates || []
+    const basePerfectDates = parsed.perfectDates || []
+    const baseDailyLogs = { ...(parsed.dailyLogs || {}) }
+    const baseBestStreak = Math.max(
+      parsed.bestStreakDays || 0,
+      parsed.streakDays || 0
+    )
 
     if (isNewDay) {
       const yesterday = getPreviousDateKey()
@@ -123,13 +176,16 @@ function loadInitialState() {
         todayCompletedPart5Sets: [],
         activeDates: baseActiveDates,
         perfectDates: basePerfectDates,
+        dailyLogs: baseDailyLogs,
         part5Backfilled: true,
         streakDays: streakStillValid ? parsed.streakDays || 0 : 0,
+        bestStreakDays: baseBestStreak,
         cat: nextCat,
       }
     }
 
-    // One-time backfill for Part 5 answers completed today before question-level tracking was added
+    let cleanedWords = parsed.todayPracticedIds || []
+    let mergedPart5 = parsed.todayPart5QuestionIds || []
     if (!parsed.part5Backfilled) {
       let existingPart5Ids = []
       try {
@@ -141,30 +197,42 @@ function loadInitialState() {
       } catch {
         // Ignore parse error
       }
-      const mergedPart5 = Array.from(
-        new Set([...(parsed.todayPart5QuestionIds || []), ...existingPart5Ids])
+      mergedPart5 = Array.from(new Set([...mergedPart5, ...existingPart5Ids]))
+      cleanedWords = cleanedWords.filter((id) => !isPart5Id(id))
+    }
+
+    // Ensure today's dailyLog reflects all existing progress from today
+    const hasTodayActivity =
+      cleanedWords.length > 0 ||
+      (parsed.todayPracticedPhraseIds || []).length > 0 ||
+      mergedPart5.length > 0 ||
+      nextCat.todayWatered ||
+      (nextCat.todayFedTier || 0) > 0
+
+    if (hasTodayActivity) {
+      baseDailyLogs[today] = buildDayLogSnapshot(
+        {
+          ...fallback,
+          ...parsed,
+          todayPracticedIds: cleanedWords,
+          todayPart5QuestionIds: mergedPart5,
+          cat: nextCat,
+        },
+        today
       )
-      const cleanedWords = (parsed.todayPracticedIds || []).filter(
-        (id) => !isPart5Id(id)
-      )
-      return {
-        ...fallback,
-        ...parsed,
-        todayPracticedIds: cleanedWords,
-        todayPart5QuestionIds: mergedPart5,
-        activeDates: baseActiveDates,
-        perfectDates: basePerfectDates,
-        part5Backfilled: true,
-        cat: nextCat,
-      }
     }
 
     return {
       ...fallback,
       ...parsed,
+      todayPracticedIds: cleanedWords,
+      todayPart5QuestionIds: mergedPart5,
       activeDates: baseActiveDates,
       perfectDates: basePerfectDates,
+      dailyLogs: baseDailyLogs,
+      part5Backfilled: true,
       streakDays: diedFromThirst ? 0 : parsed.streakDays || 0,
+      bestStreakDays: baseBestStreak,
       cat: nextCat,
     }
   } catch {
@@ -224,6 +292,16 @@ export function useStudyProgress() {
         ? { ...prev.wordStatus, [wordId]: status }
         : prev.wordStatus
 
+      const nextBestStreak = Math.max(prev.bestStreakDays || 0, nextStreak)
+      const nextDailyLogs = {
+        ...(prev.dailyLogs || {}),
+        [today]: buildDayLogSnapshot(prev, today, {
+          wordIds: nextWords,
+          phraseIds: nextPhrases,
+          part5Ids: nextPart5Qs,
+        }),
+      }
+
       return {
         ...prev,
         wordStatus: nextWordStatus,
@@ -233,8 +311,10 @@ export function useStudyProgress() {
         todayPart5QuestionIds: nextPart5Qs,
         todayCompletedPart5Sets: currentSets,
         streakDays: nextStreak,
+        bestStreakDays: nextBestStreak,
         lastActiveDate: today,
         activeDates: nextActiveDates,
+        dailyLogs: nextDailyLogs,
       }
     })
   }, [])
@@ -303,6 +383,7 @@ export function useStudyProgress() {
         todayPracticedIds: isNewDay ? [] : prev.todayPracticedIds,
         todayCompletedPart5Sets: nextSets,
         streakDays: nextStreak,
+        bestStreakDays: Math.max(prev.bestStreakDays || 0, nextStreak),
         lastActiveDate: today,
         activeDates: nextActiveDates,
       }
@@ -391,12 +472,17 @@ export function useStudyProgress() {
     setProgress((prev) => {
       const cat = prev.cat || createDefaultCat(today)
       if (!cat.alive) return prev
+      const nextCat = {
+        ...cat,
+        todayWatered: true,
+        lastWateredDate: today,
+      }
       return {
         ...prev,
-        cat: {
-          ...cat,
-          todayWatered: true,
-          lastWateredDate: today,
+        cat: nextCat,
+        dailyLogs: {
+          ...(prev.dailyLogs || {}),
+          [today]: buildDayLogSnapshot(prev, today, { catWatered: true }),
         },
       }
     })
@@ -407,6 +493,7 @@ export function useStudyProgress() {
     setProgress((prev) => {
       const cat = prev.cat || createDefaultCat(today)
       if (!cat.alive) return prev
+      const nextFedTier = Math.max(cat.todayFedTier || 0, tier)
       const nextPerfectDates =
         tier >= 3 && !(prev.perfectDates || []).includes(today)
           ? [...(prev.perfectDates || []), today]
@@ -416,7 +503,13 @@ export function useStudyProgress() {
         perfectDates: nextPerfectDates,
         cat: {
           ...cat,
-          todayFedTier: Math.max(cat.todayFedTier || 0, tier),
+          todayFedTier: nextFedTier,
+        },
+        dailyLogs: {
+          ...(prev.dailyLogs || {}),
+          [today]: buildDayLogSnapshot(prev, today, {
+            catFedTier: nextFedTier,
+          }),
         },
       }
     })
@@ -442,8 +535,7 @@ export function useStudyProgress() {
       ...prev,
       streakDays: 0,
       lastActiveDate: null,
-      activeDates: [],
-      perfectDates: [],
+      bestStreakDays: Math.max(prev.bestStreakDays || 0, prev.streakDays || 0),
       cat: {
         name: cleaned,
         adoptedDate: today,
@@ -472,9 +564,11 @@ export function useStudyProgress() {
       todayPart5QuestionIds: [],
       todayCompletedPart5Sets: [],
       streakDays: 0,
+      bestStreakDays: 0,
       lastActiveDate: null,
       activeDates: [],
       perfectDates: [],
+      dailyLogs: {},
       bestCombo: 0,
       cat: createDefaultCat(today),
     }))

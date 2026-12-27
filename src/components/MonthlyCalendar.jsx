@@ -13,6 +13,8 @@ export function MonthlyCalendar({
   activeDates = [],
   perfectDates = [],
   streakDays = 0,
+  bestStreakDays = 0,
+  onSelectDate,
 }) {
   const now = new Date()
   const [viewYear, setViewYear] = useState(now.getFullYear())
@@ -95,9 +97,9 @@ export function MonthlyCalendar({
 
         <div className="calendar-meta">
           <span className="calendar-month-count">本月 {monthDoneCount} 天</span>
-          <span className="streak-badge">
+          <span className="streak-badge" title={`歷史最高連續 ${Math.max(bestStreakDays, streakDays)} 天`}>
             <Flame size={14} />
-            連續 {streakDays} 天
+            連續 {streakDays} 天（最高 {Math.max(bestStreakDays, streakDays)}）
           </span>
         </div>
       </div>
@@ -113,21 +115,17 @@ export function MonthlyCalendar({
           cell.empty ? (
             <span key={cell.key} className="cal-cell is-empty" />
           ) : (
-            <span
+            <button
               key={cell.key}
-              className={`cal-cell ${cell.done ? 'is-done' : ''} ${
+              type="button"
+              className={`cal-cell is-clickable ${cell.done ? 'is-done' : ''} ${
                 cell.perfect ? 'is-perfect' : ''
               } ${cell.isToday ? 'is-today' : ''}`}
-              title={
-                cell.perfect
-                  ? `${cell.key}：已打卡（全目標達成）`
-                  : cell.done
-                    ? `${cell.key}：已打卡`
-                    : `${cell.key}：未打卡`
-              }
+              title={`點按查看 ${cell.key} 學習紀錄`}
+              onClick={() => onSelectDate?.(cell.key)}
             >
               {cell.day}
-            </span>
+            </button>
           )
         )}
       </div>
