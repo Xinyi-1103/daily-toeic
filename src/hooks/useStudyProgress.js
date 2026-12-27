@@ -67,9 +67,38 @@ function loadInitialState() {
         todayPracticedPhraseIds: [],
         todayPart5QuestionIds: [],
         todayCompletedPart5Sets: [],
+        part5Backfilled: true,
         streakDays: streakStillValid ? parsed.streakDays || 0 : 0,
       }
     }
+
+    // One-time backfill for Part 5 answers completed today before question-level tracking was added
+    if (!parsed.part5Backfilled) {
+      let existingPart5Ids = []
+      try {
+        const p5Raw = window.localStorage.getItem('kototoeic_part5_progress_v1')
+        const p5Parsed = p5Raw ? JSON.parse(p5Raw) : null
+        if (p5Parsed?.answers && typeof p5Parsed.answers === 'object') {
+          existingPart5Ids = Object.keys(p5Parsed.answers)
+        }
+      } catch {
+        // Ignore parse error
+      }
+      const mergedPart5 = Array.from(
+        new Set([...(parsed.todayPart5QuestionIds || []), ...existingPart5Ids])
+      )
+      const cleanedWords = (parsed.todayPracticedIds || []).filter(
+        (id) => !isPart5Id(id)
+      )
+      return {
+        ...fallback,
+        ...parsed,
+        todayPracticedIds: cleanedWords,
+        todayPart5QuestionIds: mergedPart5,
+        part5Backfilled: true,
+      }
+    }
+
     return { ...fallback, ...parsed }
   } catch {
     return fallback
