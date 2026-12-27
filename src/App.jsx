@@ -69,6 +69,7 @@ export default function App() {
     goalReached,
     todayPhraseCount,
     phraseGoalReached,
+    todayPart5QuestionsCount,
     todayPart5SetsCount,
     part5GoalReached,
     recentSevenDays,
@@ -203,7 +204,11 @@ export default function App() {
   const phraseGoal = progress.dailyPhraseGoal || 5
   const phraseProgressRatio = Math.min(1, todayPhraseCount / phraseGoal)
   const part5Goal = progress.dailyPart5Goal || 1
-  const part5ProgressRatio = Math.min(1, todayPart5SetsCount / part5Goal)
+  const part5TargetQuestions = Math.round(part5Goal * 30)
+  const part5ProgressRatio = Math.min(
+    1,
+    todayPart5QuestionsCount / part5TargetQuestions
+  )
   const allGoalsReached = goalReached && phraseGoalReached && part5GoalReached
 
   return (
@@ -335,7 +340,10 @@ export default function App() {
               </div>
             </div>
 
-            <div className="goal-bar-item">
+            <div
+              className="goal-bar-item"
+              title={`今日已作答 ${todayPart5QuestionsCount} / ${part5TargetQuestions} 題`}
+            >
               <div className="goal-bar-row">
                 <span className="goal-bar-name">Part 5</span>
                 <span
@@ -348,9 +356,9 @@ export default function App() {
                 className="progress-track"
                 role="progressbar"
                 aria-label="今日 Part 5 目標進度"
-                aria-valuenow={todayPart5SetsCount}
+                aria-valuenow={todayPart5QuestionsCount}
                 aria-valuemin={0}
-                aria-valuemax={part5Goal}
+                aria-valuemax={part5TargetQuestions}
               >
                 <div
                   className={`progress-fill ${part5GoalReached ? 'is-done' : ''}`}
@@ -438,7 +446,7 @@ export default function App() {
               <div className="goal-editor-row">
                 <span className="goal-editor-label">每日 Part 5</span>
                 <div className="goal-presets">
-                  {[1, 2, 3, 5].map((num) => (
+                  {[0.5, 1, 1.5, 2, 3, 5].map((num) => (
                     <button
                       key={num}
                       type="button"

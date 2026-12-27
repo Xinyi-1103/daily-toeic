@@ -43,6 +43,7 @@ function loadInitialState() {
     todayDate: today,
     todayPracticedIds: [],
     todayPracticedPhraseIds: [],
+    todayPart5QuestionIds: [],
     todayCompletedPart5Sets: [],
     streakDays: 0,
     lastActiveDate: null,
@@ -64,6 +65,7 @@ function loadInitialState() {
         todayDate: today,
         todayPracticedIds: [],
         todayPracticedPhraseIds: [],
+        todayPart5QuestionIds: [],
         todayCompletedPart5Sets: [],
         streakDays: streakStillValid ? parsed.streakDays || 0 : 0,
       }
@@ -93,15 +95,21 @@ export function useStudyProgress() {
       const isNewDay = prev.todayDate !== today
       const currentWords = isNewDay ? [] : prev.todayPracticedIds || []
       const currentPhrases = isNewDay ? [] : prev.todayPracticedPhraseIds || []
+      const currentPart5Qs = isNewDay ? [] : prev.todayPart5QuestionIds || []
       const currentSets = isNewDay ? [] : prev.todayCompletedPart5Sets || []
 
       let nextWords = currentWords
       let nextPhrases = currentPhrases
+      let nextPart5Qs = currentPart5Qs
       if (isPhraseId(wordId)) {
         nextPhrases = currentPhrases.includes(wordId)
           ? currentPhrases
           : [...currentPhrases, wordId]
-      } else if (!isPart5Id(wordId)) {
+      } else if (isPart5Id(wordId)) {
+        nextPart5Qs = currentPart5Qs.includes(wordId)
+          ? currentPart5Qs
+          : [...currentPart5Qs, wordId]
+      } else {
         nextWords = currentWords.includes(wordId)
           ? currentWords
           : [...currentWords, wordId]
@@ -126,6 +134,7 @@ export function useStudyProgress() {
         todayDate: today,
         todayPracticedIds: nextWords,
         todayPracticedPhraseIds: nextPhrases,
+        todayPart5QuestionIds: nextPart5Qs,
         todayCompletedPart5Sets: currentSets,
         streakDays: nextStreak,
         lastActiveDate: today,
@@ -162,9 +171,10 @@ export function useStudyProgress() {
   }, [])
 
   const setDailyPart5Goal = useCallback((nextGoal) => {
-    const parsed = Math.round(Number(nextGoal))
+    const parsed = Number(nextGoal)
     if (!Number.isFinite(parsed)) return
-    const clamped = Math.min(10, Math.max(1, parsed))
+    const snapped = Math.round(parsed * 2) / 2
+    const clamped = Math.min(10, Math.max(0.5, snapped))
     setProgress((prev) => ({
       ...prev,
       dailyPart5Goal: clamped,
@@ -292,6 +302,7 @@ export function useStudyProgress() {
       todayDate: today,
       todayPracticedIds: [],
       todayPracticedPhraseIds: [],
+      todayPart5QuestionIds: [],
       todayCompletedPart5Sets: [],
       streakDays: 0,
       lastActiveDate: null,
@@ -305,9 +316,15 @@ export function useStudyProgress() {
   const todayPhraseCount = (progress.todayPracticedPhraseIds || []).length
   const phraseGoalReached =
     todayPhraseCount >= (progress.dailyPhraseGoal || DEFAULT_DAILY_PHRASE_GOAL)
-  const todayPart5SetsCount = (progress.todayCompletedPart5Sets || []).length
+  const todayPart5QuestionsCount = Math.max(
+    (progress.todayPart5QuestionIds || []).length,
+    (progress.todayCompletedPart5Sets || []).length * 30
+  )
+  const dailyPart5GoalValue = progress.dailyPart5Goal || DEFAULT_DAILY_PART5_GOAL
+  const todayPart5SetsCount =
+    Math.floor((todayPart5QuestionsCount / 30) * 10) / 10
   const part5GoalReached =
-    todayPart5SetsCount >= (progress.dailyPart5Goal || DEFAULT_DAILY_PART5_GOAL)
+    todayPart5QuestionsCount >= Math.round(dailyPart5GoalValue * 30)
   const masteredCount = Object.values(progress.wordStatus).filter(
     (s) => s === 'mastered'
   ).length
@@ -336,6 +353,7 @@ export function useStudyProgress() {
     goalReached,
     todayPhraseCount,
     phraseGoalReached,
+    todayPart5QuestionsCount,
     todayPart5SetsCount,
     part5GoalReached,
     masteredCount,
