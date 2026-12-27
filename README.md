@@ -26,4 +26,4 @@ npm run dev
 
 ## 開源字表授權標示
 
-補充商務單字資料引用自 [New General Service List Project](https://www.newgeneralservicelist.com/business-service-list)（BSL 1.20 & TSL 1.2，Browne & Culligan，CC BY-SA 4.0）。
+補充單字資料引用自 [New General Service List Project](https://www.newgeneralservicelist.com/business-service-list)（BSL 1.20 & TSL 1.2，Browne & Culligan，CC BY-SA 4.0）。
