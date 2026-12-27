@@ -4,6 +4,7 @@ const STORAGE_KEY = 'kototoeic_progress_v1'
 const DEFAULT_DAILY_GOAL = 10
 const DEFAULT_DAILY_PHRASE_GOAL = 5
 const DEFAULT_DAILY_PART5_GOAL = 1
+const DEFAULT_DAILY_PART6_GOAL = 0.5
 
 function isPhraseId(id) {
   return (
@@ -16,6 +17,10 @@ function isPhraseId(id) {
 
 function isPart5Id(id) {
   return typeof id === 'string' && id.startsWith('p5-')
+}
+
+function isPart6Id(id) {
+  return typeof id === 'string' && id.startsWith('p6-')
 }
 
 function getLocalDateKey(date = new Date()) {
@@ -47,6 +52,7 @@ function createDefaultCat(today) {
     lastWateredDate: today,
     todayWatered: false,
     todayFedTier: 0,
+    todayPlayedWand: false,
     alive: true,
     diedOnDate: null,
     generation: 1,
@@ -71,6 +77,11 @@ function buildDayLogSnapshot(prev, today, overrides = {}) {
       prev.todayPart5QuestionIds ??
       existing.part5Ids ??
       [],
+    part6Ids:
+      overrides.part6Ids ??
+      prev.todayPart6PassageIds ??
+      existing.part6Ids ??
+      [],
     wordGoal:
       overrides.wordGoal ??
       prev.dailyGoal ??
@@ -86,6 +97,11 @@ function buildDayLogSnapshot(prev, today, overrides = {}) {
       prev.dailyPart5Goal ??
       existing.part5Goal ??
       DEFAULT_DAILY_PART5_GOAL,
+    part6Goal:
+      overrides.part6Goal ??
+      prev.dailyPart6Goal ??
+      existing.part6Goal ??
+      DEFAULT_DAILY_PART6_GOAL,
     catWatered:
       overrides.catWatered ??
       prev.cat?.todayWatered ??
@@ -96,6 +112,11 @@ function buildDayLogSnapshot(prev, today, overrides = {}) {
       prev.cat?.todayFedTier ??
       existing.catFedTier ??
       0,
+    catPlayedWand:
+      overrides.catPlayedWand ??
+      prev.cat?.todayPlayedWand ??
+      existing.catPlayedWand ??
+      false,
   }
 }
 
@@ -108,10 +129,12 @@ function loadInitialState() {
     dailyGoal: DEFAULT_DAILY_GOAL,
     dailyPhraseGoal: DEFAULT_DAILY_PHRASE_GOAL,
     dailyPart5Goal: DEFAULT_DAILY_PART5_GOAL,
+    dailyPart6Goal: DEFAULT_DAILY_PART6_GOAL,
     todayDate: today,
     todayPracticedIds: [],
     todayPracticedPhraseIds: [],
     todayPart5QuestionIds: [],
+    todayPart6PassageIds: [],
     todayCompletedPart5Sets: [],
     streakDays: 0,
     bestStreakDays: 0,
@@ -144,12 +167,14 @@ function loadInitialState() {
           diedOnDate: today,
           todayWatered: false,
           todayFedTier: 0,
+          todayPlayedWand: false,
         }
       : isNewDay
         ? {
             ...rawCat,
             todayWatered: false,
             todayFedTier: 0,
+            todayPlayedWand: false,
           }
         : rawCat
 
@@ -173,6 +198,7 @@ function loadInitialState() {
         todayPracticedIds: [],
         todayPracticedPhraseIds: [],
         todayPart5QuestionIds: [],
+        todayPart6PassageIds: [],
         todayCompletedPart5Sets: [],
         activeDates: baseActiveDates,
         perfectDates: basePerfectDates,
@@ -260,11 +286,13 @@ export function useStudyProgress() {
       const currentWords = isNewDay ? [] : prev.todayPracticedIds || []
       const currentPhrases = isNewDay ? [] : prev.todayPracticedPhraseIds || []
       const currentPart5Qs = isNewDay ? [] : prev.todayPart5QuestionIds || []
+      const currentPart6Ps = isNewDay ? [] : prev.todayPart6PassageIds || []
       const currentSets = isNewDay ? [] : prev.todayCompletedPart5Sets || []
 
       let nextWords = currentWords
       let nextPhrases = currentPhrases
       let nextPart5Qs = currentPart5Qs
+      let nextPart6Ps = currentPart6Ps
       if (isPhraseId(wordId)) {
         nextPhrases = currentPhrases.includes(wordId)
           ? currentPhrases
@@ -273,6 +301,10 @@ export function useStudyProgress() {
         nextPart5Qs = currentPart5Qs.includes(wordId)
           ? currentPart5Qs
           : [...currentPart5Qs, wordId]
+      } else if (isPart6Id(wordId)) {
+        nextPart6Ps = currentPart6Ps.includes(wordId)
+          ? currentPart6Ps
+          : [...currentPart6Ps, wordId]
       } else {
         nextWords = currentWords.includes(wordId)
           ? currentWords
@@ -299,6 +331,7 @@ export function useStudyProgress() {
           wordIds: nextWords,
           phraseIds: nextPhrases,
           part5Ids: nextPart5Qs,
+          part6Ids: nextPart6Ps,
         }),
       }
 
@@ -309,6 +342,7 @@ export function useStudyProgress() {
         todayPracticedIds: nextWords,
         todayPracticedPhraseIds: nextPhrases,
         todayPart5QuestionIds: nextPart5Qs,
+        todayPart6PassageIds: nextPart6Ps,
         todayCompletedPart5Sets: currentSets,
         streakDays: nextStreak,
         bestStreakDays: nextBestStreak,
@@ -354,6 +388,17 @@ export function useStudyProgress() {
     setProgress((prev) => ({
       ...prev,
       dailyPart5Goal: clamped,
+    }))
+  }, [])
+
+  const setDailyPart6Goal = useCallback((nextGoal) => {
+    const parsed = Number(nextGoal)
+    if (!Number.isFinite(parsed)) return
+    const snapped = Math.round(parsed * 2) / 2
+    const clamped = Math.min(5, Math.max(0.5, snapped))
+    setProgress((prev) => ({
+      ...prev,
+      dailyPart6Goal: clamped,
     }))
   }, [])
 
@@ -515,6 +560,29 @@ export function useStudyProgress() {
     })
   }, [])
 
+  const playWandCat = useCallback(() => {
+    const today = getLocalDateKey()
+    setProgress((prev) => {
+      const cat = prev.cat || createDefaultCat(today)
+      if (!cat.alive) return prev
+      const nextPerfectDates = !(prev.perfectDates || []).includes(today)
+        ? [...(prev.perfectDates || []), today]
+        : prev.perfectDates || []
+      return {
+        ...prev,
+        perfectDates: nextPerfectDates,
+        cat: {
+          ...cat,
+          todayPlayedWand: true,
+        },
+        dailyLogs: {
+          ...(prev.dailyLogs || {}),
+          [today]: buildDayLogSnapshot(prev, today, { catPlayedWand: true }),
+        },
+      }
+    })
+  }, [])
+
   const renameCat = useCallback((nextName) => {
     const cleaned = (nextName || '').trim().slice(0, 12)
     if (!cleaned) return
@@ -588,6 +656,14 @@ export function useStudyProgress() {
     Math.floor((todayPart5QuestionsCount / 30) * 10) / 10
   const part5GoalReached =
     todayPart5QuestionsCount >= Math.round(dailyPart5GoalValue * 30)
+
+  const todayPart6PassagesCount = (progress.todayPart6PassageIds || []).length
+  const dailyPart6GoalValue = progress.dailyPart6Goal || DEFAULT_DAILY_PART6_GOAL
+  const todayPart6SetsCount =
+    Math.floor((todayPart6PassagesCount / 4) * 100) / 100
+  const part6GoalReached =
+    todayPart6PassagesCount >= Math.round(dailyPart6GoalValue * 4)
+
   const masteredCount = Object.values(progress.wordStatus).filter(
     (s) => s === 'mastered'
   ).length
@@ -613,11 +689,15 @@ export function useStudyProgress() {
   const todayKey = getLocalDateKey()
   const catState = progress.cat || createDefaultCat(todayKey)
   const hasPracticedToday =
-    todayCount > 0 || todayPhraseCount > 0 || todayPart5QuestionsCount > 0
+    todayCount > 0 ||
+    todayPhraseCount > 0 ||
+    todayPart5QuestionsCount > 0 ||
+    todayPart6PassagesCount > 0
   const goalsCompletedCount =
     (goalReached ? 1 : 0) +
     (phraseGoalReached ? 1 : 0) +
-    (part5GoalReached ? 1 : 0)
+    (part5GoalReached ? 1 : 0) +
+    (part6GoalReached ? 1 : 0)
   const daysSinceWater = catState.todayWatered
     ? 0
     : diffDaysBetweenKeys(todayKey, catState.lastWateredDate || todayKey)
@@ -634,6 +714,9 @@ export function useStudyProgress() {
     todayPart5QuestionsCount,
     todayPart5SetsCount,
     part5GoalReached,
+    todayPart6PassagesCount,
+    todayPart6SetsCount,
+    part6GoalReached,
     hasPracticedToday,
     goalsCompletedCount,
     catState,
@@ -649,10 +732,12 @@ export function useStudyProgress() {
     setDailyGoal,
     setDailyPhraseGoal,
     setDailyPart5Goal,
+    setDailyPart6Goal,
     toggleWordReview,
     togglePhraseReview,
     waterCat,
     feedCat,
+    playWandCat,
     renameCat,
     adoptNewCat,
     resetProgress,

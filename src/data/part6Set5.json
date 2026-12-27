@@ -1,0 +1,337 @@
+[
+  {
+    "id": "p6-s5-p1",
+    "passageNumber": 1,
+    "docType": "永續報告節錄",
+    "title": "2026 Annual Corporate Sustainability Report — Packaging & Logistics",
+    "paragraphs": [
+      "Over the past fiscal year, Meridian Consumer Goods made substantial progress toward its goal of achieving zero landfill waste across all regional distribution centers. By redesigning our shipping cartons to use thinner, recycled fiberboard, we reduced total packaging weight by 18 percent [1] compromising product protection during transit.",
+      "In addition, we partnered with three regional freight carriers that operate electric delivery vans in metropolitan corridors. [2] Expanding this low-emission fleet to suburban routes remains a top priority for the upcoming quarter. Meanwhile, our warehouse lighting upgrade has already cut electricity consumption by nearly one-third compared to baseline figures from two years ago.",
+      "Looking ahead, our procurement team will conduct [3] audits of primary material suppliers to verify that timber and pulp are sourced from certified forests. Through transparent reporting and [4] engagement with local recycling partners, Meridian remains committed to delivering measurable environmental results."
+    ],
+    "translation": "在過去的會計年度中，Meridian 消費品公司在達成所有區域物流中心零掩埋廢棄物的目標上取得了大幅進展。透過重新設計運輸紙箱以採用更薄的再生纖維板，我們在不損害運送途中產品保護力的情況下，將總包裝重量減少了 18%。\n\n此外，我們與三家在都會區路線營運電動配送貨車的區域貨運業者展開合作。僅在第四季，這項合作就降低了 24 公噸的城市運輸排放量。將這支低排放車隊擴展至郊區路線，仍是下一季的首要任務。同時，與兩年前的基準數據相比，我們的倉庫照明升級已使電力消耗減少了近三分之一。\n\n展望未來，我們的採購團隊將對主要原料供應商進行嚴格的稽核，以核實木材與紙漿皆來自經認證的森林。透過透明的資訊揭露以及與當地回收夥伴的持續合作，Meridian 將持續致力於創造可量化的環境成果。",
+    "questions": [
+      {
+        "id": "p6-s5-p1-q1",
+        "slot": 1,
+        "category": "prep",
+        "categoryLabel": "上下文轉折",
+        "options": ["despite", "without", "beyond", "except"],
+        "answerIndex": 1,
+        "explanation": "空格後接動名詞片語 compromising product protection（損害產品保護力），前後語意為「在不損害保護力的情況下減少包裝重量」，故選 (B) without（沒有、不致）。(A) despite（儘管）、(C) beyond（超過）、(D) except（除了）皆不符語意。"
+      },
+      {
+        "id": "p6-s5-p1-q2",
+        "slot": 2,
+        "category": "sentence",
+        "categoryLabel": "整句插入",
+        "options": [
+          "All drivers are required to attend an annual safety workshop next month.",
+          "Several suppliers declined to renew their multi-year warehousing contracts.",
+          "This collaboration lowered urban transport emissions by 24 metric tons in the fourth quarter alone.",
+          "Customers may return damaged items to any retail branch for a full refund."
+        ],
+        "answerIndex": 2,
+        "explanation": "前句提到公司與營運電動貨車的貨運業者合作，後句則指出「將這支低排放車隊擴展至郊區路線是下季首要任務」，故空格需承接合作成果並銜接減碳主題，選 (C)「僅在第四季，這項合作就降低了 24 公噸的城市運輸排放量」最為連貫。"
+      },
+      {
+        "id": "p6-s5-p1-q3",
+        "slot": 3,
+        "category": "vocab",
+        "categoryLabel": "商務字彙",
+        "options": ["rigorous", "hesitant", "fragile", "lenient"],
+        "answerIndex": 0,
+        "explanation": "空格修飾名詞 audits（稽核），後文提及目的是核實原料來源是否合規，故選 (A) rigorous（嚴格的、縝密的）。(B) hesitant（猶豫的）、(C) fragile（脆弱的）、(D) lenient（寬鬆的）皆不合商務語境。"
+      },
+      {
+        "id": "p6-s5-p1-q4",
+        "slot": 4,
+        "category": "pos",
+        "categoryLabel": "詞性判斷",
+        "options": ["continue", "continuity", "continuous", "continuously"],
+        "answerIndex": 2,
+        "explanation": "空格位於連接詞 and 之後、名詞 engagement（參與、合作）之前，需填入形容詞來修飾名詞 engagement，故選 (C) continuous（持續的）。",
+        "optionBreakdown": [
+          { "pos": "v.", "meaning": "繼續、持續" },
+          { "pos": "n.", "meaning": "連續性" },
+          { "pos": "adj.", "meaning": "持續的、不斷的" },
+          { "pos": "adv.", "meaning": "持續地、不斷地" }
+        ]
+      }
+    ],
+    "vocabItems": [
+      { "word": "substantial", "partOfSpeech": "adj.", "meaning": "大幅的、可觀的" },
+      { "word": "compromise", "partOfSpeech": "v.", "meaning": "損害、妥協" },
+      { "word": "baseline", "partOfSpeech": "n.", "meaning": "基準線、比較基準" },
+      { "word": "rigorous", "partOfSpeech": "adj.", "meaning": "嚴格的、縝密的" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-p6-s5-1",
+        "phrase": "in transit",
+        "meaning": "在運送途中",
+        "example": "All fragile equipment is insured against damage while in transit.",
+        "exampleZh": "所有易碎設備在運送途中皆投保損壞險。"
+      },
+      {
+        "id": "phr-p6-s5-2",
+        "phrase": "look ahead",
+        "meaning": "展望未來",
+        "example": "Looking ahead, the company plans to open two new research labs next year.",
+        "exampleZh": "展望未來，該公司計畫明年開設兩間新的研發實驗室。"
+      }
+    ]
+  },
+  {
+    "id": "p6-s5-p2",
+    "passageNumber": 2,
+    "docType": "銀行安全通知",
+    "title": "Important Security Notice: Unusual Sign-In Activity Detected",
+    "paragraphs": [
+      "Dear Ms. Takahashi, Our automated fraud-monitoring system detected an unrecognized sign-in attempt on your Pacific Trust Business Checking account at 2:14 A.M. EST today. Because the login originated from an unfamiliar device overseas, we temporarily [1] online transfer privileges as a precaution.",
+      "To restore full access to your account, please sign in through our official mobile app or verified website and complete the identity verification prompt. [2] Please note that Pacific Trust representatives will never ask for your password or one-time verification code over the phone.",
+      "If you did not authorize this sign-in attempt, we strongly recommend changing your account passphrase [3] and reviewing your recent transaction history for any unfamiliar charges. Should you spot an unauthorized debit, contact our Fraud Resolution Desk without delay.",
+      "Thank you for your [4] in keeping your business finances secure. Our 24-hour security support team is available at 1-800-555-0194 if you need further assistance."
+    ],
+    "translation": "敬愛的高橋女士：我們的自動詐欺監測系統於今日美東標準時間凌晨 2:14，偵測到您的 Pacific Trust 企業支票帳戶出現一次未經辨識的登入嘗試。由於該次登入來自海外的陌生裝置，我們已作為預防措施暫時限制了您的線上轉帳權限。\n\n若要恢復帳戶的完整存取權限，請透過我們的官方行動應用程式或經認證的網站登入，並完成身分驗證步驟。一旦您的身分獲得確認，轉帳功能將會立即恢復。請注意，Pacific Trust 專員絕不會透過電話向您索取密碼或一次性驗證碼。\n\n如果您並未授權此次登入嘗試，我們強烈建議您立即變更帳戶密碼並檢視近期的交易紀錄，以確認是否有任何陌生扣款。若您發現未經授權的扣款，請立即聯繫我們的詐欺處理專線。\n\n感謝您配合我們共同維護企業財務安全。若您需要進一步協助，我們的 24 小時安全支援團隊服務專線為 1-800-555-0194。",
+    "questions": [
+      {
+        "id": "p6-s5-p2-q1",
+        "slot": 1,
+        "category": "tense",
+        "categoryLabel": "時態語態",
+        "options": ["restrict", "restricted", "were restricted", "will be restricted"],
+        "answerIndex": 1,
+        "explanation": "前文敘述系統於今日凌晨偵測到異常登入（detected, originated 皆為過去式），主詞為 we，受詞為 online transfer privileges，主動語態且表示已執行的動作，故選過去式 (B) restricted。"
+      },
+      {
+        "id": "p6-s5-p2-q2",
+        "slot": 2,
+        "category": "sentence",
+        "categoryLabel": "整句插入",
+        "options": [
+          "Once your identity is confirmed, transfer capabilities will resume immediately.",
+          "Your quarterly paper statement has already been mailed to your office address.",
+          "Wire transfer fees are waived for premier account holders on Fridays.",
+          "You may also apply for a commercial vehicle loan at any local branch."
+        ],
+        "answerIndex": 0,
+        "explanation": "前句指示客戶完成身分驗證步驟以恢復完整存取權限，(A)「一旦您的身分獲得確認，轉帳功能將會立即恢復」直接說明完成驗證後的結果，前後銜接最自然。"
+      },
+      {
+        "id": "p6-s5-p2-q3",
+        "slot": 3,
+        "category": "pos",
+        "categoryLabel": "詞性判斷",
+        "options": ["prompt", "promptness", "prompted", "promptly"],
+        "answerIndex": 3,
+        "explanation": "空格位於動名詞片語 changing your account passphrase 之後，需使用副詞來修飾動詞 changing（變更密碼），故選 (D) promptly（迅速地、立即）。",
+        "optionBreakdown": [
+          { "pos": "adj. / v.", "meaning": "迅速的；促使" },
+          { "pos": "n.", "meaning": "迅速、及時" },
+          { "pos": "v.", "meaning": "促使（過去式）" },
+          { "pos": "adv.", "meaning": "迅速地、立即" }
+        ]
+      },
+      {
+        "id": "p6-s5-p2-q4",
+        "slot": 4,
+        "category": "vocab",
+        "categoryLabel": "商務字彙",
+        "options": ["hesitation", "competition", "cooperation", "admission"],
+        "answerIndex": 2,
+        "explanation": "句意為「感謝您……共同維護企業財務安全」，(C) cooperation（合作、配合）最符合通知信件結尾的禮貌用語。(A) hesitation（猶豫）、(B) competition（競爭）、(D) admission（承認、入場費）皆不符。"
+      }
+    ],
+    "vocabItems": [
+      { "word": "unrecognized", "partOfSpeech": "adj.", "meaning": "未經辨識的、陌生的" },
+      { "word": "precaution", "partOfSpeech": "n.", "meaning": "預防措施" },
+      { "word": "authorize", "partOfSpeech": "v.", "meaning": "授權、核准" },
+      { "word": "transaction", "partOfSpeech": "n.", "meaning": "交易" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-p6-s5-3",
+        "phrase": "without delay",
+        "meaning": "毫不遲延地、立即",
+        "example": "Please submit the signed reimbursement form to accounting without delay.",
+        "exampleZh": "請立即將簽署好的報銷表單提交給會計部門。"
+      },
+      {
+        "id": "phr-p6-s5-4",
+        "phrase": "as a precaution",
+        "meaning": "作為預防措施",
+        "example": "The facility temporarily closed its west wing as a precaution during the storm.",
+        "exampleZh": "暴風雨期間，該設施作為預防措施暫時關閉西翼區域。"
+      }
+    ]
+  },
+  {
+    "id": "p6-s5-p3",
+    "passageNumber": 3,
+    "docType": "展會報名確認",
+    "title": "Confirmation: Exhibitor Registration for the 2026 Asia-Pacific Industrial Tech Expo",
+    "paragraphs": [
+      "Dear Mr. Patel, Thank you for registering your company, Vertex Robotics, as an exhibitor at the 2026 Asia-Pacific Industrial Tech Expo, which [1] at the Taipei World Trade Center from October 14 to October 16. Your booth assignment, Hall B-214, has been officially reserved.",
+      "To ensure a smooth setup, please upload your company profile and high-resolution logo to the Exhibitor Portal by September 18. [2] Exhibitors who submit their materials after this deadline may experience delays in having their brand listed in the official printed directory.",
+      "[3], complimentary electrical outlets and high-speed Wi-Fi are included in your standard booth package. Should your demonstration equipment require heavy-duty power connections or compressed air lines, please complete the Technical Services Request Form at least three weeks prior to arrival.",
+      "We appreciate your [4] in making this year's expo a premier gathering for automation leaders. Feel free to reply directly to this email with any logistical questions."
+    ],
+    "translation": "敬愛的帕特爾先生：感謝您為貴公司 Vertex Robotics 報名成為 2026 年亞太工業科技展的參展商，該展會將於 10 月 14 日至 10 月 16 日在台北世貿中心舉行。您的攤位編號 B-214 區已正式為您保留。\n\n為確保佈展順利，請於 9 月 18 日前將貴公司簡介與高解析度標誌上傳至參展商入口網站。這些資料將會顯示於我們的數位樓層平面圖與活動行動應用程式中。超過此期限才提交資料的參展商，其品牌在官方紙本名錄中的刊登作業可能會有所延誤。\n\n此外，您的標準攤位方案中已包含免費電源插座與高速 Wi-Fi。若您的展示設備需要高負載電力接頭或壓縮空氣管線，請至少於抵達前三週填寫技術服務申請表。\n\n感謝您的參與，讓今年的展會成為自動化領域領袖的頂級盛會。如有任何後勤協調問題，歡迎直接回覆此電子郵件。",
+    "questions": [
+      {
+        "id": "p6-s5-p3-q1",
+        "slot": 1,
+        "category": "tense",
+        "categoryLabel": "時態語態",
+        "options": ["took place", "will take place", "has taken place", "was taking place"],
+        "answerIndex": 1,
+        "explanation": "此信為展會報名確認信，表示尚未舉行的活動（將於 10 月 14 日至 16 日舉行），應使用未來式 (B) will take place。"
+      },
+      {
+        "id": "p6-s5-p3-q2",
+        "slot": 2,
+        "category": "sentence",
+        "categoryLabel": "整句插入",
+        "options": [
+          "Complimentary shuttle buses will depart from major downtown hotels every twenty minutes.",
+          "All attendees must wear their visitor badges while inside the exhibition hall.",
+          "These assets will be featured on both our digital floor map and event mobile app.",
+          "The catering menu for the closing banquet is still under review by the venue."
+        ],
+        "answerIndex": 2,
+        "explanation": "前句要求於期限前上傳公司簡介與高解析度標誌，(C)「這些資料將會顯示於我們的數位樓層平面圖與活動行動應用程式中」中的 These assets 正好回指前句的公司簡介與標誌，並與後句提及紙本名錄延誤形成邏輯銜接。"
+      },
+      {
+        "id": "p6-s5-p3-q3",
+        "slot": 3,
+        "category": "prep",
+        "categoryLabel": "上下文轉折",
+        "options": ["Additionally", "Otherwise", "Instead", "Nevertheless"],
+        "answerIndex": 0,
+        "explanation": "前段說明參展商需上傳的資料，本段進一步補充標準攤位方案包含的免費設施（電源插座與 Wi-Fi），屬於資訊的追加補充，故選 (A) Additionally（此外）。(B) 否則、(C) 反而、(D) 然而皆不符。"
+      },
+      {
+        "id": "p6-s5-p3-q4",
+        "slot": 4,
+        "category": "pos",
+        "categoryLabel": "詞性判斷",
+        "options": ["participate", "participant", "participatory", "participation"],
+        "answerIndex": 3,
+        "explanation": "空格位於所有格 your 之後、介系詞 in 之前，需填入名詞。根據句意「感謝您的參與」，應選不可數抽象名詞 (D) participation（參與），而非指人的 (B) participant（參與者）。",
+        "optionBreakdown": [
+          { "pos": "v.", "meaning": "參與、參加" },
+          { "pos": "n.", "meaning": "參與者（指人）" },
+          { "pos": "adj.", "meaning": "參與式的" },
+          { "pos": "n.", "meaning": "參與、參加" }
+        ]
+      }
+    ],
+    "vocabItems": [
+      { "word": "exhibitor", "partOfSpeech": "n.", "meaning": "參展商" },
+      { "word": "directory", "partOfSpeech": "n.", "meaning": "名錄、指南" },
+      { "word": "complimentary", "partOfSpeech": "adj.", "meaning": "免費贈送的" },
+      { "word": "logistical", "partOfSpeech": "adj.", "meaning": "後勤的、物流協調的" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-p6-s5-5",
+        "phrase": "prior to",
+        "meaning": "在……之前",
+        "example": "All booth setup must be finalized at least two hours prior to the opening ceremony.",
+        "exampleZh": "所有攤位佈置必須在開幕典禮前至少兩小時完成。"
+      },
+      {
+        "id": "phr-p6-s5-6",
+        "phrase": "take place",
+        "meaning": "舉行、發生",
+        "example": "The keynote presentation will take place in the main auditorium on Friday morning.",
+        "exampleZh": "主題演講將於週五上午在主禮堂舉行。"
+      }
+    ]
+  },
+  {
+    "id": "p6-s5-p4",
+    "passageNumber": 4,
+    "docType": "會員續約信",
+    "title": "Renew Your Annual Patron Membership — Harbourview Museum of Art",
+    "paragraphs": [
+      "Dear Valued Member, Your annual Patron Membership at the Harbourview Museum of Art is scheduled to expire on June 30. Over the past year, your generous support has [1] free weekend admission for local school groups and funded the restoration of three historic maritime paintings.",
+      "By renewing before June 15, you will continue to enjoy unlimited gallery entry, priority booking for evening lectures, and a 15 percent discount at the museum café and gift shop. [2] Simply present your digital membership card at the ticket desk to claim these privileges.",
+      "Renewing takes less than two minutes through our online member portal, [3] you may also return the enclosed form using the prepaid envelope. Please verify that your mailing address is current so we can deliver your quarterly exhibition calendar without interruption.",
+      "We are [4] grateful for your ongoing commitment to making art accessible across our community."
+    ],
+    "translation": "敬愛的貴賓會員：您在海景美術館（Harbourview Museum of Art）的年度贊助會員資格預定於 6 月 30 日到期。在過去一年中，您的慷慨支持促成了當地學校團體的週末免費入館參觀，並資助了三幅歷史航海畫作的修復工程。\n\n只要在 6 月 15 日前完成續約，您即可繼續享有無限次畫廊入場、夜間講座優先預約，以及美術館咖啡廳與禮品店 85 折優惠。此外，提早續約還可獲得兩張即將登場的秋季雕塑特展免費貴賓券。只需在售票櫃檯出示您的數位會員卡，即可享有這些專屬權益。\n\n透過我們的線上會員入口網站續約僅需不到兩分鐘，不過您也可以使用隨附的已付郵資信封寄回申請表。請確認您的郵寄地址為最新資訊，以便我們不間斷地為您寄送季度展覽行事曆。\n\n我們由衷感謝您持續致力於讓藝術在社區中觸手可及。",
+    "questions": [
+      {
+        "id": "p6-s5-p4-q1",
+        "slot": 1,
+        "category": "vocab",
+        "categoryLabel": "商務字彙",
+        "options": ["enabled", "delayed", "resisted", "exceeded"],
+        "answerIndex": 0,
+        "explanation": "句意為「您的慷慨支持……了當地學校團體的週末免費入館」，(A) enabled（使……成為可能、促成）搭配受詞 free weekend admission 最為貼切。(B) delayed（延遲）、(C) resisted（抗拒）、(D) exceeded（超過）皆不符。"
+      },
+      {
+        "id": "p6-s5-p4-q2",
+        "slot": 2,
+        "category": "sentence",
+        "categoryLabel": "整句插入",
+        "options": [
+          "The museum café will be closed for kitchen renovations during the first week of May.",
+          "In addition, early renewals include two complimentary guest passes for our upcoming autumn sculpture exhibition.",
+          "Photography with flash is strictly prohibited inside the permanent collection rooms.",
+          "Parking validation is no longer available for visitors arriving after 6:00 P.M."
+        ],
+        "answerIndex": 1,
+        "explanation": "前句說明在 6 月 15 日前續約可持續享有的多項優惠，後句接著說明「出示數位會員卡即可享有這些權益（these privileges）」，(B)「此外，提早續約還可獲得兩張即將登場的秋季雕塑特展免費貴賓券」補充早鳥續約禮遇，與上下文緊密呼應。"
+      },
+      {
+        "id": "p6-s5-p4-q3",
+        "slot": 3,
+        "category": "prep",
+        "categoryLabel": "上下文轉折",
+        "options": ["because", "unless", "until", "though"],
+        "answerIndex": 3,
+        "explanation": "前子句說明線上續約非常快速（不到兩分鐘），後子句提出另一種替代方式（亦可寄回紙本表格），(D) though（不過、雖然）用於句中引導補充或輕微轉折最為自然。(A) 因為、(B) 除非、(C) 直到皆不合邏輯。"
+      },
+      {
+        "id": "p6-s5-p4-q4",
+        "slot": 4,
+        "category": "pos",
+        "categoryLabel": "詞性判斷",
+        "options": ["deep", "depth", "deepen", "deeply"],
+        "answerIndex": 3,
+        "explanation": "空格位於 be 動詞 are 與形容詞 grateful（感謝的）之間，需填入副詞來修飾形容詞 grateful，故選 (D) deeply（深深地、由衷地）。",
+        "optionBreakdown": [
+          { "pos": "adj.", "meaning": "深的、深切的" },
+          { "pos": "n.", "meaning": "深度" },
+          { "pos": "v.", "meaning": "加深、深化" },
+          { "pos": "adv.", "meaning": "深深地、非常" }
+        ]
+      }
+    ],
+    "vocabItems": [
+      { "word": "expire", "partOfSpeech": "v.", "meaning": "到期、失效" },
+      { "word": "restoration", "partOfSpeech": "n.", "meaning": "修復、恢復" },
+      { "word": "privilege", "partOfSpeech": "n.", "meaning": "特權、優惠權益" },
+      { "word": "interruption", "partOfSpeech": "n.", "meaning": "中斷、打擾" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-p6-s5-7",
+        "phrase": "be scheduled to",
+        "meaning": "預定於……",
+        "example": "The gallery wing is scheduled to reopen to the public next Tuesday.",
+        "exampleZh": "該畫廊展區預定於下週二重新對公眾開放。"
+      },
+      {
+        "id": "phr-p6-s5-8",
+        "phrase": "without interruption",
+        "meaning": "不間斷地、持續地",
+        "example": "Upgrading the server ensures that online reservations run without interruption.",
+        "exampleZh": "升級伺服器可確保線上預約系統不間斷運作。"
+      }
+    ]
+  }
+]

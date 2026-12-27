@@ -1,0 +1,398 @@
+[
+  {
+    "id": "p6-s4-p1",
+    "passageNumber": 1,
+    "docType": "系統升級通知",
+    "title": "Subject: Scheduled Enterprise Cloud Platform Upgrade – Version 4.2",
+    "paragraphs": [
+      "Dear Colleagues,\n\nPlease be advised that the Information Technology Department will deploy a major upgrade to our enterprise cloud platform this Saturday, November 14, from 10:00 P.M. to 4:00 A.M. [1] During this maintenance window, all cloud-hosted documents, shared calendars, and internal messaging tools will be temporarily unavailable.",
+      "Once the upgrade is complete, Version 4.2 will offer faster file synchronization and a more [2] dashboard for project teams. In addition, the updated mobile application will support offline editing so staff can review drafts while traveling.",
+      "Before leaving the office on Friday, please back up any urgent files to your local hard drive. [3], you should close all browser sessions connected to the company portal to prevent unsaved changes from being lost.",
+      "If you encounter any login issues on Monday morning, please clear your browser cache before [4] the IT Service Desk at extension 4400. A quick-start guide highlighting the new features will be emailed to all departments early next week.\n\nSincerely,\nMarcus Chen, Director of IT"
+    ],
+    "translation": "各位同仁您好：\n\n謹此通知，資訊科技部將於本週六（11 月 14 日）晚間 10:00 至凌晨 4:00 為企業雲端平台進行重大版本升級。為安全完成資料遷移，所有主要伺服器在此期間必須維持離線狀態。在此維護時段內，所有雲端文件、共享行事曆及內部通訊工具將暫時無法使用。\n\n升級完成後，4.2 版本將為專案團隊提供更快速的檔案同步功能，以及更直覺易用的儀表板。此外，更新後的行動應用程式將支援離線編輯，讓同仁在出差途中也能檢閱草稿。\n\n週五離開辦公室前，請將任何急件檔案備份至本機硬碟。此外，請關閉所有連線至公司入口網站的瀏覽器工作階段，以免未儲存的變更遺失。\n\n若週一上午遇到任何登入問題，請先清除瀏覽器快取，再撥打分機 4400 聯繫 IT 服務台。介紹新功能的快速入門指南將於下週初寄發至各部門。\n\n資訊科技部總監 Marcus Chen 敬上",
+    "questions": [
+      {
+        "slot": 1,
+        "id": "p6-s4-p1-q1",
+        "category": "sentence",
+        "categoryLabel": "整句插入",
+        "options": [
+          "After the update, you can customize your notification settings under the profile tab.",
+          "Last quarter's security audit showed that most staff members use strong passwords.",
+          "To complete the data migration safely, all primary servers must remain offline throughout this period.",
+          "Replacement badges can be obtained from the security desk on weekdays."
+        ],
+        "answerIndex": 2,
+        "explanation": "前句說明週六晚間 10:00 至凌晨 4:00 將進行升級，後句緊接著提到「在此維護時段內（During this maintenance window）」服務將暫停，故選 (C)「為安全完成資料遷移，所有主要伺服器在此期間必須維持離線狀態」最能承接前後文意。"
+      },
+      {
+        "slot": 2,
+        "id": "p6-s4-p1-q2",
+        "category": "pos",
+        "categoryLabel": "詞性判斷",
+        "options": [
+          "intuitive",
+          "intuitively",
+          "intuition",
+          "intuitiveness"
+        ],
+        "answerIndex": 0,
+        "explanation": "空格位於 a more 之後、名詞 dashboard 之前，需填入形容詞構成比較級修飾 dashboard，故選 (A) intuitive（直覺的、易於操作的）。",
+        "optionBreakdown": [
+          { "pos": "adj.", "meaning": "直覺的、易於操作的" },
+          { "pos": "adv.", "meaning": "直覺地" },
+          { "pos": "n.", "meaning": "直覺" },
+          { "pos": "n.", "meaning": "直覺性" }
+        ]
+      },
+      {
+        "slot": 3,
+        "id": "p6-s4-p1-q3",
+        "category": "prep",
+        "categoryLabel": "上下文轉折",
+        "options": [
+          "However",
+          "Otherwise",
+          "Instead",
+          "Additionally"
+        ],
+        "answerIndex": 3,
+        "explanation": "前句提醒週五下班前先備份急件檔案，空格後提出另一項準備步驟（關閉瀏覽器連線），屬語意補充遞進，故選 (D) Additionally（此外）。"
+      },
+      {
+        "slot": 4,
+        "id": "p6-s4-p1-q4",
+        "category": "vocab",
+        "categoryLabel": "商務字彙",
+        "options": [
+          "installing",
+          "contacting",
+          "canceling",
+          "attending"
+        ],
+        "answerIndex": 1,
+        "explanation": "句意為「在撥打分機 4400 聯繫 IT 服務台之前，請先清除瀏覽器快取」，contacting 意為「聯繫」，符合語境。installing（安裝）、canceling（取消）、attending（參加）皆不符。"
+      }
+    ],
+    "vocabItems": [
+      { "word": "deploy", "partOfSpeech": "v.", "meaning": "部署、啟用" },
+      { "word": "maintenance", "partOfSpeech": "n.", "meaning": "維護、保養" },
+      { "word": "synchronization", "partOfSpeech": "n.", "meaning": "同步（處理）" },
+      { "word": "encounter", "partOfSpeech": "v.", "meaning": "遭遇、遇到" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-p6-s4-maintenance-window",
+        "phrase": "maintenance window",
+        "meaning": "系統維護時段",
+        "example": "During this maintenance window, all cloud-hosted documents will be temporarily unavailable.",
+        "exampleZh": "在此維護時段內，所有雲端文件將暫時無法使用。"
+      },
+      {
+        "id": "phr-p6-s4-back-up",
+        "phrase": "back up",
+        "meaning": "備份（資料）",
+        "example": "Before leaving the office on Friday, please back up any urgent files to your local hard drive.",
+        "exampleZh": "週五離開辦公室前，請將任何急件檔案備份至本機硬碟。"
+      }
+    ]
+  },
+  {
+    "id": "p6-s4-p2",
+    "passageNumber": 2,
+    "docType": "演講邀請函",
+    "title": "Invitation to Speak at the Asia-Pacific Supply Chain Summit",
+    "paragraphs": [
+      "Dear Dr. Alvarez,\n\nOn behalf of the organizing committee, I am delighted to invite you to deliver a keynote address at the tenth annual Asia-Pacific Supply Chain Summit, which [1] at the Harborview Convention Center in Taipei from May 18 to May 20.",
+      "We have followed your recent research on automated port logistics with great interest. Your insights on reducing shipping bottlenecks would be [2] to the more than 800 industry executives and policy makers expected to attend this year's forum.",
+      "Should you accept, your 45-minute presentation would open the morning plenary session on May 19. [3] We will also cover your round-trip business-class airfare, three nights of hotel accommodations, and a speaker honorarium.",
+      "Please let us know your availability by March 10 so we can finalize the printed program and promotional materials. We sincerely hope you will [4] this invitation and join us in Taipei.\n\nWarm regards,\nMei-Ling Chou, Program Chair"
+    ],
+    "translation": "Alvarez 博士您好：\n\n謹代表籌備委員會，誠摯邀請您於第十屆亞太供應鏈高峰會發表主題演講；本屆峰會將於 5 月 18 日至 5 月 20 日在台北海景會議中心舉行。\n\n我們一直高度關注您近期關於自動化港口物流的研究。您在緩解航運瓶頸方面的獨到見解，對預計出席今年論壇的八百多位產業高層與政策制定者而言，將會大有助益。\n\n若蒙應允，您的 45 分鐘演說將為 5 月 19 日上午的全體大會揭開序幕。演說結束後，緊接著將進行 15 分鐘的現場觀眾問答時間。我們亦將負擔您的商務艙來回機票、三晚飯店住宿以及講者酬金。\n\n請於 3 月 10 日前告知您的行程是否許可，以便我們確定紙本議程與宣傳資料的定稿。我們由衷期盼您能接受此項邀請，蒞臨台北與會。\n\n議程主席 Mei-Ling Chou 敬上",
+    "questions": [
+      {
+        "slot": 1,
+        "id": "p6-s4-p2-q1",
+        "category": "tense",
+        "categoryLabel": "時態語態",
+        "options": [
+          "is holding",
+          "will be held",
+          "had been held",
+          "was holding"
+        ],
+        "answerIndex": 1,
+        "explanation": "先行詞為 Summit（高峰會），「高峰會被舉辦」應使用被動語態；且時間為未來的 May 18 to May 20，故選未來被動式 (B) will be held。"
+      },
+      {
+        "slot": 2,
+        "id": "p6-s4-p2-q2",
+        "category": "pos",
+        "categoryLabel": "詞性判斷",
+        "options": [
+          "benefit",
+          "benefited",
+          "beneficially",
+          "beneficial"
+        ],
+        "answerIndex": 3,
+        "explanation": "空格位於連綴動詞 be 之後、介系詞 to 之前，需填入形容詞作主詞補語，be beneficial to... 意為「對……有益」，故選 (D) beneficial。",
+        "optionBreakdown": [
+          { "pos": "n. / v.", "meaning": "益處；有益於" },
+          { "pos": "v. 過去式／過去分詞", "meaning": "受益、使受益" },
+          { "pos": "adv.", "meaning": "有益地、有幫助地" },
+          { "pos": "adj.", "meaning": "有益的、有幫助的" }
+        ]
+      },
+      {
+        "slot": 3,
+        "id": "p6-s4-p2-q3",
+        "category": "sentence",
+        "categoryLabel": "整句插入",
+        "options": [
+          "A 15-minute question-and-answer session with audience members will immediately follow your remarks.",
+          "All attendees must register online at least two weeks prior to the opening banquet.",
+          "Last year's summit featured a panel discussion on renewable energy investments.",
+          "Unfortunately, the exhibition hall has already reached full capacity for vendor booths."
+        ],
+        "answerIndex": 0,
+        "explanation": "前句說明受邀者的 45 分鐘演說安排於 5 月 19 日上午全體大會開場，(A) 補充演說結束後隨即進行 15 分鐘問答時間，與演講流程緊密銜接；其餘選項分別談論與會者報名、去年議程與攤位額滿，皆與講者議程無關。"
+      },
+      {
+        "slot": 4,
+        "id": "p6-s4-p2-q4",
+        "category": "vocab",
+        "categoryLabel": "商務字彙",
+        "options": [
+          "decline",
+          "postpone",
+          "accept",
+          "withdraw"
+        ],
+        "answerIndex": 2,
+        "explanation": "句尾表達誠摯盼望對方能接受邀請並前來台北共襄盛舉，accept an invitation 意為「接受邀請」，故選 (C) accept。decline（婉拒）、postpone（延後）、withdraw（撤回）皆不合語意。"
+      }
+    ],
+    "vocabItems": [
+      { "word": "bottleneck", "partOfSpeech": "n.", "meaning": "瓶頸、阻礙" },
+      { "word": "plenary", "partOfSpeech": "adj.", "meaning": "全體（成員）出席的" },
+      { "word": "honorarium", "partOfSpeech": "n.", "meaning": "（專業人士的）酬金、謝禮" },
+      { "word": "finalize", "partOfSpeech": "v.", "meaning": "定案、敲定" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-p6-s4-on-behalf-of",
+        "phrase": "on behalf of",
+        "meaning": "代表……",
+        "example": "On behalf of the organizing committee, I am delighted to invite you to speak at the summit.",
+        "exampleZh": "謹代表籌備委員會，非常榮幸邀請您於高峰會發表演說。"
+      },
+      {
+        "id": "phr-p6-s4-deliver-keynote",
+        "phrase": "deliver a keynote address",
+        "meaning": "發表主題演講",
+        "example": "Dr. Alvarez was invited to deliver a keynote address at the tenth annual summit.",
+        "exampleZh": "Alvarez 博士受邀在第十屆年度高峰會發表主題演講。"
+      }
+    ]
+  },
+  {
+    "id": "p6-s4-p3",
+    "passageNumber": 3,
+    "docType": "商業專欄",
+    "title": "Flexible Workspaces Reshape Urban Commercial Real Estate",
+    "paragraphs": [
+      "Over the past three years, major corporations across North America and Europe have [1] their approach to leasing office space. Rather than committing to rigid ten-year contracts for massive headquarters, many firms now prefer flexible, short-term agreements in shared business hubs.",
+      "This trend has prompted commercial property developers to redesign traditional office towers. [2] Instead of rows of enclosed cubicles, newly renovated floors increasingly feature modular meeting rooms, quiet focus pods, and café-style lounges.",
+      "According to a recent survey by Metro Realty Group, buildings that offer adaptable floor plans have maintained an occupancy rate of 92 percent, whereas older properties without modern amenities have struggled to attract tenants. [3], analysts expect investment in smart building technology to grow steadily over the next decade.",
+      "Industry experts emphasize that successful landlords must respond [4] to shifting workplace expectations. Those who prioritize convenience, connectivity, and energy efficiency will remain competitive in an evolving market."
+    ],
+    "translation": "過去三年來，北美與歐洲的大型企業已重新思考租賃辦公空間的策略。許多公司如今不再簽訂動輒十年、綁定龐大總部的僵化合約，而是偏好在共享商務中心採用彈性的短期租約。\n\n這股趨勢促使商用不動產開發商重新設計傳統辦公大樓。許多房東正將過時的格局改造成能吸引混合辦公團隊的協作空間。新翻修的樓層不再是一排排封閉式隔間，而是越來越多地配置模組化會議室、安靜的專注工作艙與咖啡館風格的休憩區。\n\n根據大都會地產集團近期的調查顯示，提供可調整平面格局的大樓維持了高達 92% 的出租率，而缺乏現代化設施的老舊物業則難以吸引租戶。因此，分析師預期未來十年對智慧建築科技的投資將穩步成長。\n\n業界專家強調，成功的房東必須迅速回應不斷變化的職場期待。唯有優先考量便利性、網路連線品質與能源效率的業者，方能在持續演變的市場中保持競爭力。",
+    "questions": [
+      {
+        "slot": 1,
+        "id": "p6-s4-p3-q1",
+        "category": "vocab",
+        "categoryLabel": "商務字彙",
+        "options": [
+          "assembled",
+          "neglected",
+          "compensated",
+          "reconsidered"
+        ],
+        "answerIndex": 3,
+        "explanation": "由後句企業改採彈性短約而非十年長約可知，大企業已「重新考量（reconsidered）」辦公空間的租賃方式，故選 (D)。assembled（組裝）、neglected（忽視）、compensated（補償）皆不合文意。"
+      },
+      {
+        "slot": 2,
+        "id": "p6-s4-p3-q2",
+        "category": "sentence",
+        "categoryLabel": "整句插入",
+        "options": [
+          "Several municipal governments have raised property taxes on residential apartments.",
+          "Many landlords are converting outdated layouts into collaborative spaces that appeal to hybrid teams.",
+          "Construction materials have remained affordable due to lower fuel costs this year.",
+          "Tenants are generally responsible for paying their own utility bills under standard leases."
+        ],
+        "answerIndex": 1,
+        "explanation": "前句提到開發商重新設計傳統辦公大樓，後句緊接著具體描述翻修後的樓層擺脫傳統隔間、增設模組化會議室與休憩區，(B)「許多房東正將過時格局改造成吸引混合辦公團隊的協作空間」完美銜接前後句。"
+      },
+      {
+        "slot": 3,
+        "id": "p6-s4-p3-q3",
+        "category": "prep",
+        "categoryLabel": "上下文轉折",
+        "options": [
+          "Consequently",
+          "However",
+          "In contrast",
+          "Instead"
+        ],
+        "answerIndex": 0,
+        "explanation": "前句以數據說明具備現代化彈性設計的大樓出租率高、老舊物業則乏人問津，此市場結果進而帶動未來投資成長，屬因果關係，故選 (A) Consequently（因此）。其餘三個選項皆表對比或轉折。"
+      },
+      {
+        "slot": 4,
+        "id": "p6-s4-p3-q4",
+        "category": "pos",
+        "categoryLabel": "詞性判斷",
+        "options": [
+          "prompt",
+          "promptness",
+          "promptly",
+          "prompter"
+        ],
+        "answerIndex": 2,
+        "explanation": "空格修飾前面的不及物動詞 respond（回應），須使用副詞，故選 (C) promptly（迅速地、及時地）。",
+        "optionBreakdown": [
+          { "pos": "adj. / v.", "meaning": "迅速的；促使" },
+          { "pos": "n.", "meaning": "迅速、及時" },
+          { "pos": "adv.", "meaning": "迅速地、立即地" },
+          { "pos": "n. / adj. 比較級", "meaning": "提示者；更迅速的" }
+        ]
+      }
+    ],
+    "vocabItems": [
+      { "word": "occupancy", "partOfSpeech": "n.", "meaning": "佔用率、出租率" },
+      { "word": "amenity", "partOfSpeech": "n.", "meaning": "便利設施" },
+      { "word": "modular", "partOfSpeech": "adj.", "meaning": "模組化的、可自由組合的" },
+      { "word": "renovate", "partOfSpeech": "v.", "meaning": "翻修、整修" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-p6-s4-occupancy-rate",
+        "phrase": "occupancy rate",
+        "meaning": "出租率、入住率",
+        "example": "Buildings that offer adaptable floor plans have maintained an occupancy rate of 92 percent.",
+        "exampleZh": "提供可調整平面格局的大樓維持了高達 92% 的出租率。"
+      },
+      {
+        "id": "phr-p6-s4-energy-efficiency",
+        "phrase": "energy efficiency",
+        "meaning": "能源效率",
+        "example": "Landlords who prioritize convenience, connectivity, and energy efficiency will remain competitive.",
+        "exampleZh": "優先考量便利性、網路連線與能源效率的房東將保持競爭力。"
+      }
+    ]
+  },
+  {
+    "id": "p6-s4-p4",
+    "passageNumber": 4,
+    "docType": "外燴宣傳單",
+    "title": "Olive & Thyme Kitchen – Corporate and Special Event Catering",
+    "paragraphs": [
+      "Planning an executive luncheon, client appreciation dinner, or company retreat? Since 2016, Olive & Thyme Kitchen [1] fresh, chef-crafted Mediterranean cuisine to offices and event venues throughout the greater metropolitan area.",
+      "Our customizable menus feature seasonal salads, wood-fired entrees, and artisanal pastries prepared daily from locally sourced ingredients. We also accommodate vegetarian, vegan, and gluten-free dietary preferences at no extra charge. [2]",
+      "To guarantee timely delivery and setup, orders for groups of twenty or more should be placed at least 48 hours in advance. Our catering coordinators will work closely with your team to ensure the [3] of every platter, chafing dish, and beverage station.",
+      "New corporate clients who book their first event before December 31 will receive a 15 percent [4] on any full-service package. Visit www.oliveandthymecatering.com or call (555) 238-9140 today to request a tailored quote."
+    ],
+    "translation": "正在籌劃高階主管午宴、客戶答謝晚宴或企業員工旅遊嗎？自 2016 年以來，橄欖百里香廚房一直致力於將主廚現做的新鮮地中海料理外送至大都會區的各大辦公室與活動場地。\n\n我們可客製化的菜單主打每日嚴選在地食材製作的時令沙拉、窯烤主菜以及手工烘焙點心。我們亦可免費配合蛋奶素、純素及無麩質等飲食需求。每道餐點皆清楚標示，讓賓客能輕鬆辨識過敏原與食材成分。\n\n為確保準時送達與現場佈置，二十人以上團體訂單請至少提前 48 小時預訂。我們的外燴協調專員將與您的團隊密切合作，確保每個餐盤、保溫餐爐與飲品台的擺設呈現皆盡善盡美。\n\n於 12 月 31 日前首次預訂活動的新企業客戶，凡選購任何全套外燴方案皆可享有八五折優惠。立即造訪 www.oliveandthymecatering.com 或致電 (555) 238-9140 索取客製化報價。",
+    "questions": [
+      {
+        "slot": 1,
+        "id": "p6-s4-p4-q1",
+        "category": "tense",
+        "categoryLabel": "時態語態",
+        "options": [
+          "has delivered",
+          "will be delivering",
+          "was delivered",
+          "had delivered"
+        ],
+        "answerIndex": 0,
+        "explanation": "句首有明確的時間副詞片語 Since 2016（自 2016 年起至今），表示動作從過去持續到現在，且主詞為業者主動提供外送服務，故選現在完成式主動語態 (A) has delivered。"
+      },
+      {
+        "slot": 2,
+        "id": "p6-s4-p4-q2",
+        "category": "sentence",
+        "categoryLabel": "整句插入",
+        "options": [
+          "Our downtown dining room closes at 9:30 P.M. on Sundays and public holidays.",
+          "Every waiter is required to complete a food safety course before working in the kitchen.",
+          "Customers who dine in on Tuesday evenings receive a complimentary dessert.",
+          "Each dish is clearly labeled so guests can easily identify allergens and ingredients."
+        ],
+        "answerIndex": 3,
+        "explanation": "前句說明餐點可免費配合素食與無麩質等飲食需求，(D)「每道餐點皆清楚標示，讓賓客輕鬆辨識過敏原與食材」緊密承接飲食限制與過敏原標示的主題；其餘選項談論門市營業時間、服務生訓練或內用優惠，與段落核心不符。"
+      },
+      {
+        "slot": 3,
+        "id": "p6-s4-p4-q3",
+        "category": "pos",
+        "categoryLabel": "詞性判斷",
+        "options": [
+          "present",
+          "presentation",
+          "presentable",
+          "presently"
+        ],
+        "answerIndex": 1,
+        "explanation": "空格位於定冠詞 the 之後、介系詞 of 之前，應填入名詞作為動詞 ensure 的受詞，故選 (B) presentation（呈現方式、擺盤）。",
+        "optionBreakdown": [
+          { "pos": "v. / adj. / n.", "meaning": "呈現；出席的；禮物" },
+          { "pos": "n.", "meaning": "擺盤、呈現方式" },
+          { "pos": "adj.", "meaning": "體面的、像樣的" },
+          { "pos": "adv.", "meaning": "目前、不久" }
+        ]
+      },
+      {
+        "slot": 4,
+        "id": "p6-s4-p4-q4",
+        "category": "vocab",
+        "categoryLabel": "商務字彙",
+        "options": [
+          "receipt",
+          "penalty",
+          "discount",
+          "deposit"
+        ],
+        "answerIndex": 2,
+        "explanation": "前面提到 15 percent（15%），搭配「新客戶首次預訂全套外燴方案可享有的優惠」，應選 (C) discount（折扣）。receipt（收據）、penalty（罰金）、deposit（訂金）皆不合句意。"
+      }
+    ],
+    "vocabItems": [
+      { "word": "customizable", "partOfSpeech": "adj.", "meaning": "可客製化的" },
+      { "word": "artisanal", "partOfSpeech": "adj.", "meaning": "手工製作的、匠心工藝的" },
+      { "word": "dietary", "partOfSpeech": "adj.", "meaning": "飲食的" },
+      { "word": "tailored", "partOfSpeech": "adj.", "meaning": "量身訂做的" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-p6-s4-in-advance",
+        "phrase": "in advance",
+        "meaning": "提前、預先",
+        "example": "Orders for groups of twenty or more should be placed at least 48 hours in advance.",
+        "exampleZh": "二十人以上的團體訂單請至少提前 48 小時下訂。"
+      },
+      {
+        "id": "phr-p6-s4-at-no-extra-charge",
+        "phrase": "at no extra charge",
+        "meaning": "免費、不另收費",
+        "example": "We accommodate vegetarian, vegan, and gluten-free dietary preferences at no extra charge.",
+        "exampleZh": "我們可免費配合蛋奶素、純素及無麩質飲食需求。"
+      }
+    ]
+  }
+]

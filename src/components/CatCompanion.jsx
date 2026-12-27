@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import {
   Droplets,
   Cookie,
@@ -8,12 +8,14 @@ import {
   Check,
   HeartHandshake,
   AlertTriangle,
+  Wand2,
 } from 'lucide-react'
 
 function MinimalCatSvg({ mood }) {
   // Minimalist dark-mode line-art cat using CSS tokens only
   const isDead = mood === 'dead'
-  const isBliss = mood === 'puree'
+  const isWand = mood === 'wand'
+  const isBliss = mood === 'puree' || isWand
   const isHappy = mood === 'canned' || mood === 'kibble' || mood === 'watered'
   const isThirsty = mood === 'thirsty'
 
@@ -169,11 +171,39 @@ function MinimalCatSvg({ mood }) {
           />
 
           {/* Sparkle for puree / top treat */}
-          {isBliss && (
+          {isBliss && !isWand && (
             <path
               d="M88 22L90 26L94 28L90 30L88 34L86 30L82 28L86 26L88 22Z"
               fill="var(--color-accent)"
             />
+          )}
+
+          {/* Animated feather teaser wand when playing! */}
+          {isWand && (
+            <g className="cat-wand-group">
+              <path
+                d="M104 8L82 24"
+                stroke="var(--color-accent)"
+                strokeWidth="2"
+                strokeLinecap="round"
+              />
+              <path
+                d="M82 24C79 30 81 36 86 39"
+                stroke="var(--color-muted)"
+                strokeWidth="1.2"
+                strokeDasharray="2 2"
+              />
+              <path
+                d="M86 39C90 34 96 36 93 42C90 46 84 44 86 39Z"
+                fill="var(--color-accent)"
+                stroke="var(--color-ink)"
+                strokeWidth="1.2"
+              />
+              <path
+                d="M22 22L24 26L28 28L24 30L22 34L20 30L16 28L20 26L22 22Z"
+                fill="var(--color-cool)"
+              />
+            </g>
           )}
 
           {/* Water drop icon when hydrated */}
@@ -200,12 +230,34 @@ export function CatCompanion({
   companionDays,
   onWater,
   onFeed,
+  onPlayWand,
   onRename,
   onAdoptNew,
 }) {
   const [editingName, setEditingName] = useState(false)
   const [nameDraft, setNameDraft] = useState(catState.name)
   const [adoptName, setAdoptName] = useState('')
+  const [wandSeconds, setWandSeconds] = useState(0)
+
+  useEffect(() => {
+    if (wandSeconds <= 0) return undefined
+    const id = window.setInterval(() => {
+      setWandSeconds((prev) => (prev <= 1 ? 0 : prev - 1))
+    }, 1000)
+    return () => window.clearInterval(id)
+  }, [wandSeconds])
+
+  const formatWandTime = (sec) => {
+    const m = String(Math.floor(sec / 60)).padStart(2, '0')
+    const s = String(sec % 60).padStart(2, '0')
+    return `${m}:${s}`
+  }
+
+  const handleStartWand = () => {
+    if (wandSeconds > 0) return
+    setWandSeconds(180) // 3 minutes = 180 seconds
+    onPlayWand?.()
+  }
 
   const handleSaveName = (e) => {
     e.preventDefault()
@@ -254,12 +306,22 @@ export function CatCompanion({
   }
 
   const fedTier = catState.todayFedTier || 0
+  const isPlayingWand = wandSeconds > 0
   let mood = 'waiting'
   let message = '今天還沒喝水喔！完成任一題練習即可幫我倒水。'
 
-  if (fedTier >= 3) {
+  if (isPlayingWand) {
+    mood = 'wand'
+    message = `正在開心地追著逗貓棒玩耍！（剩餘 ${formatWandTime(wandSeconds)}）`
+  } else if (catState.todayPlayedWand) {
     mood = 'puree'
-    message = '今日三項目標全達成，吃到最愛的肉泥超幸福！'
+    message = '今日四項目標全破關，還玩了 3 分鐘逗貓棒超開心！'
+  } else if (fedTier >= 3) {
+    mood = 'puree'
+    message =
+      goalsCompletedCount >= 4
+        ? '四項目標全達標！可以點「玩逗貓棒」陪我玩 3 分鐘喔！'
+        : '吃到最愛的肉泥超幸福！達成全部 4 項目標還能解鎖 3 分鐘逗貓棒。'
   } else if (fedTier === 2) {
     mood = 'canned'
     message = '罐頭好好吃！再完成第 3 項目標就能解鎖肉泥。'
@@ -268,7 +330,7 @@ export function CatCompanion({
     message = '嚼乾糧補充體力中！完成 2 項目標可以升級罐頭。'
   } else if (catState.todayWatered) {
     mood = 'watered'
-    message = '喝飽水了！完成每日目標就能解鎖乾糧、罐頭和肉泥。'
+    message = '喝飽水了！完成每日目標就能解鎖乾糧、罐頭、肉泥與逗貓棒。'
   } else if (daysSinceWater >= 4) {
     mood = 'thirsty'
     message = `好口渴…再 ${daysLeftBeforeCrisis} 天沒喝水就會有危險，快練習幫我倒水！`
@@ -281,6 +343,7 @@ export function CatCompanion({
   const canKibble = goalsCompletedCount >= 1 && fedTier < 1
   const canCanned = goalsCompletedCount >= 2 && fedTier < 2
   const canPuree = goalsCompletedCount >= 3 && fedTier < 3
+  const canWand = goalsCompletedCount >= 4 && !isPlayingWand
 
   return (
     <section className="cat-card" aria-label="伴讀小貓任務">
@@ -397,11 +460,37 @@ export function CatCompanion({
               fedTier >= 3 ? 'is-done' : canPuree ? 'is-ready' : ''
             }`}
             onClick={() => onFeed(3)}
-            title="3 項每日目標全達成即可餵肉泥"
+            title="完成 3 項每日目標即可餵肉泥"
           >
             <Sparkles size={15} />
             <span>{fedTier >= 3 ? '已吃肉泥' : '餵肉泥'}</span>
-            <small>3 項全滿</small>
+            <small>3 項目標</small>
+          </button>
+
+          <button
+            type="button"
+            disabled={!canWand}
+            className={`cat-action-btn ${
+              isPlayingWand
+                ? 'is-playing-wand'
+                : catState.todayPlayedWand
+                  ? 'is-done'
+                  : canWand
+                    ? 'is-ready'
+                    : ''
+            }`}
+            onClick={handleStartWand}
+            title="4 項每日目標全達成即可玩 3 分鐘逗貓棒"
+          >
+            <Wand2 size={15} />
+            <span>
+              {isPlayingWand
+                ? formatWandTime(wandSeconds)
+                : catState.todayPlayedWand
+                  ? '再玩逗貓棒'
+                  : '逗貓棒'}
+            </span>
+            <small>4 項全滿</small>
           </button>
         </div>
       </div>

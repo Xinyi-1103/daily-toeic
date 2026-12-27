@@ -1,0 +1,398 @@
+[
+  {
+    "id": "p6-s2-p1",
+    "passageNumber": 1,
+    "docType": "內部備忘錄",
+    "title": "MEMORANDUM — Updated Hybrid Work and Core Hours Policy",
+    "paragraphs": [
+      "To: All Full-Time Staff\nFrom: Evelyn Wu, Director of Human Resources\nSubject: Updated Hybrid Work and Core Hours Policy\n\nFollowing last month's company-wide employee survey, the leadership team has reviewed our current remote work arrangements. Beginning May 1, all eligible staff members will be permitted to work remotely up to three days per week, provided that their department managers [1] the weekly schedule in advance.",
+      "To ensure smooth cross-departmental collaboration, every employee is required to be available online or in the office during core business hours, from 10:00 A.M. to 3:00 P.M. [2] However, employees who need to attend medical appointments or handle urgent family matters may request flexible start times through the HR portal.",
+      "In addition, employees working from home must maintain a [3] workspace and connect exclusively through the company's encrypted virtual private network when accessing client files.",
+      "Please note that department heads [4] brief orientation sessions next week to answer any questions regarding the revised guidelines."
+    ],
+    "translation": "收件人：全體正職員工\n寄件人：人資總監 Evelyn Wu\n主旨：更新後之混合辦公與核心工時政策\n\n繼上個月的全公司員工意見調查後，領導團隊已檢視目前的遠距辦公安排。自 5 月 1 日起，所有符合資格的員工每週最多可遠距工作三天，前提是其部門主管必須事先核准每週排班表。\n\n為確保跨部門協作順利，每位員工在上午 10:00 至下午 3:00 的核心辦公時段內，皆須於線上或辦公室內保持可聯繫狀態。在此時段內參加每日團隊進度確認會議為全體人員的強制規定。然而，需就醫或處理緊急家庭事務的員工，可透過人資入口網站申請彈性上班時間。\n\n此外，居家辦公的員工必須維持安全的工作環境，並在存取客戶檔案時，僅能透過公司的加密虛擬私人網路連線。\n\n請注意，各部門主管下週將舉辦簡短的說明會，以解答關於修訂後準則的任何疑問。",
+    "questions": [
+      {
+        "slot": 1,
+        "id": "p6-s2-p1-q1",
+        "category": "vocab",
+        "categoryLabel": "商務字彙",
+        "options": [
+          "approve",
+          "distribute",
+          "complain",
+          "postpone"
+        ],
+        "answerIndex": 0,
+        "explanation": "句意為部門主管必須事先「核准」每週排班表，故選 (A) approve（核准、批准）。(B) distribute（分發）、(C) complain（抱怨）、(D) postpone（延後）皆不符語意。"
+      },
+      {
+        "slot": 2,
+        "id": "p6-s2-p1-q2",
+        "category": "sentence",
+        "categoryLabel": "整句插入",
+        "options": [
+          "The cafeteria on the fourth floor will also extend its lunch service hours.",
+          "Attendance at daily team check-ins during this window is mandatory for all personnel.",
+          "Several desktop computers were recently upgraded with larger monitors.",
+          "New hires must complete their safety training prior to receiving an access badge."
+        ],
+        "answerIndex": 1,
+        "explanation": "前句說明員工於上午 10 點至下午 3 點的核心工時必須保持可聯繫狀態，(B) 中的 this window 即指代該核心時段，且後句以 However 轉折說明請假申請彈性時間的例外情況，語意連貫最自然。"
+      },
+      {
+        "slot": 3,
+        "id": "p6-s2-p1-q3",
+        "category": "pos",
+        "categoryLabel": "詞性判斷",
+        "options": [
+          "security",
+          "securely",
+          "secure",
+          "securing"
+        ],
+        "answerIndex": 2,
+        "explanation": "空格位於不定冠詞 a 與名詞 workspace 之間，需填入形容詞修飾名詞，表示「安全的工作環境」，故選 (C) secure。",
+        "optionBreakdown": [
+          { "pos": "n.", "meaning": "安全、防護措施" },
+          { "pos": "adv.", "meaning": "安全地、穩固地" },
+          { "pos": "adj.", "meaning": "安全的、可靠的" },
+          { "pos": "v. 現在分詞", "meaning": "確保、固定" }
+        ]
+      },
+      {
+        "slot": 4,
+        "id": "p6-s2-p1-q4",
+        "category": "tense",
+        "categoryLabel": "時態語態",
+        "options": [
+          "conduct",
+          "conducted",
+          "have been conducted",
+          "will be conducting"
+        ],
+        "answerIndex": 3,
+        "explanation": "句中有未來時間副詞 next week，且主詞 department heads 為主動舉辦說明會（後方接有受詞 brief orientation sessions），因此選未來進行式主動語態 (D) will be conducting。"
+      }
+    ],
+    "vocabItems": [
+      { "word": "eligible", "partOfSpeech": "adj.", "meaning": "符合資格的、有權參與的" },
+      { "word": "collaboration", "partOfSpeech": "n.", "meaning": "合作、跨部門協作" },
+      { "word": "mandatory", "partOfSpeech": "adj.", "meaning": "強制的、必須遵守的" },
+      { "word": "encrypted", "partOfSpeech": "adj.", "meaning": "加密的" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-p6-s2-in-advance",
+        "phrase": "in advance",
+        "meaning": "事先、提前",
+        "example": "Staff members may work remotely provided that their department managers approve the weekly schedule in advance.",
+        "exampleZh": "只要部門主管事先核准每週排班表，員工即可遠距辦公。"
+      },
+      {
+        "id": "phr-p6-s2-core-business-hours",
+        "phrase": "core business hours",
+        "meaning": "核心辦公時段",
+        "example": "Every employee is required to be available online or in the office during core business hours.",
+        "exampleZh": "每位員工在核心辦公時段內都必須在線上或辦公室內保持可聯繫狀態。"
+      }
+    ]
+  },
+  {
+    "id": "p6-s2-p2",
+    "passageNumber": 2,
+    "docType": "訂房確認信",
+    "title": "Reservation Confirmation #HL-84920 — Harborview Grand Hotel",
+    "paragraphs": [
+      "Dear Ms. Takahashi,\n\nThank you for choosing Harborview Grand Hotel for your upcoming stay in Vancouver. We are pleased to confirm your reservation for a Deluxe Harbor Suite from June 14 to June 17. Your room rate includes high-speed wireless Internet access as well as [1] shuttle service to and from the downtown convention center.",
+      "Check-in begins at 3:00 P.M., and check-out is at 11:00 A.M. [2] Please note that a valid government-issued photo ID and a major credit card will be required upon arrival to cover incidental charges.",
+      "[3] you need to modify or cancel your booking, please notify our reservations desk at least 48 hours prior to your arrival date to avoid a one-night cancellation fee.",
+      "We also noted your request for a quiet room on a higher floor and have [4] Suite 1408 for your stay. We look forward to welcoming you next month."
+    ],
+    "translation": "親愛的 Takahashi 女士：\n\n感謝您選擇海景格蘭飯店作為您即將前往溫哥華的住宿首選。我們很高興為您確認 6 月 14 日至 6 月 17 日豪華海景套房的預訂。您的房價包含高速無線網路連線，以及往返市中心會議中心的免費接駁車服務。\n\n入住時間自下午 3:00 開始，退房時間為上午 11:00。若您比預定時間提早抵達，我們的禮賓部人員將很樂意免費為您寄放行李。請注意，抵達時須出示政府核發的有效附照片身分證件及主要信用卡，以作為額外雜費的擔保。\n\n萬一您需要更改或取消預訂，請務必於入住日期前至少 48 小時通知我們的訂房櫃檯，以免產生一晚房費的取消費用。\n\n我們也已記下您希望安排高樓層安靜房間的需求，並已為您的住宿指派 1408 號套房。期待下個月迎接您的蒞臨。",
+    "questions": [
+      {
+        "slot": 1,
+        "id": "p6-s2-p2-q1",
+        "category": "pos",
+        "categoryLabel": "詞性判斷",
+        "options": [
+          "compliment",
+          "complimentary",
+          "complimented",
+          "complimenting"
+        ],
+        "answerIndex": 1,
+        "explanation": "空格修飾後方的名詞片語 shuttle service（接駁車服務），需使用形容詞；complimentary 為多益高頻字，意為「免費贈送的」，故選 (B)。",
+        "optionBreakdown": [
+          { "pos": "n./v.", "meaning": "讚美、恭維" },
+          { "pos": "adj.", "meaning": "免費招待的、贈送的" },
+          { "pos": "v. 過去式／過去分詞", "meaning": "讚美了" },
+          { "pos": "v. 現在分詞", "meaning": "正在讚美" }
+        ]
+      },
+      {
+        "slot": 2,
+        "id": "p6-s2-p2-q2",
+        "category": "sentence",
+        "categoryLabel": "整句插入",
+        "options": [
+          "Our rooftop swimming pool is currently closed for annual maintenance.",
+          "Breakfast vouchers can be redeemed at the lobby cafe until noon.",
+          "Should you arrive earlier than scheduled, our concierge will gladly store your luggage at no charge.",
+          "Conference rooms on the second floor accommodate up to eighty guests."
+        ],
+        "answerIndex": 2,
+        "explanation": "前句說明入住時間為下午三點，(C) 承接「若比預定時間早到，禮賓部人員可免費寄放行李」，接著說明辦理入住時需備妥的證件與信用卡，脈絡最合理。"
+      },
+      {
+        "slot": 3,
+        "id": "p6-s2-p2-q3",
+        "category": "prep",
+        "categoryLabel": "上下文轉折",
+        "options": [
+          "Despite",
+          "Regardless of",
+          "Whereas",
+          "In the event that"
+        ],
+        "answerIndex": 3,
+        "explanation": "空格後接完整子句 you need to modify or cancel your booking，且句意表假設條件「萬一、如果」，故選 (D) In the event that。(A) 與 (B) 為介系詞片語後接名詞，(C) Whereas 表對比轉折，皆不符。"
+      },
+      {
+        "slot": 4,
+        "id": "p6-s2-p2-q4",
+        "category": "vocab",
+        "categoryLabel": "商務字彙",
+        "options": [
+          "assigned",
+          "submitted",
+          "operated",
+          "postponed"
+        ],
+        "answerIndex": 0,
+        "explanation": "句意為飯店已為旅客的需求「安排／指派」1408 號套房，故選 (A) assigned。(B) submitted（提交）、(C) operated（運作）、(D) postponed（延期）皆不合句意。"
+      }
+    ],
+    "vocabItems": [
+      { "word": "complimentary", "partOfSpeech": "adj.", "meaning": "免費贈送的、招待的" },
+      { "word": "concierge", "partOfSpeech": "n.", "meaning": "飯店禮賓部人員" },
+      { "word": "incidental", "partOfSpeech": "adj.", "meaning": "附帶的、額外雜費的" },
+      { "word": "modify", "partOfSpeech": "v.", "meaning": "修改、變更" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-p6-s2-at-no-charge",
+        "phrase": "at no charge",
+        "meaning": "免費、不另收費",
+        "example": "Should you arrive earlier than scheduled, our concierge will gladly store your luggage at no charge.",
+        "exampleZh": "若您比預定時間提早抵達，我們的禮賓部人員將很樂意免費為您寄放行李。"
+      },
+      {
+        "id": "phr-p6-s2-prior-to",
+        "phrase": "prior to",
+        "meaning": "在……之前",
+        "example": "Please notify our reservations desk at least 48 hours prior to your arrival date.",
+        "exampleZh": "請於入住日期前至少 48 小時通知我們的訂房櫃檯。"
+      }
+    ]
+  },
+  {
+    "id": "p6-s2-p3",
+    "passageNumber": 3,
+    "docType": "新聞稿",
+    "title": "FOR IMMEDIATE RELEASE — VoltEdge Unveils Next-Generation Solar Power Bank",
+    "paragraphs": [
+      "AUSTIN, TX — VoltEdge Electronics today announced the upcoming release of the Solis X20, a high-capacity portable charger engineered for business travelers and outdoor professionals. Weighing just 320 grams, the device [1] high-efficiency monocrystalline solar panels with fast-charging USB-C technology.",
+      "Unlike conventional battery packs that require hours to recharge from a wall outlet, the Solis X20 [2] full capacity in under ninety minutes using its dual-input adapter. [3]",
+      "\"Our customers asked for a dependable power source that performs reliably even during extended trips off the grid,\" said Marcus Vance, Vice President of Product Development at VoltEdge.",
+      "The Solis X20 will be [4] for pre-order exclusively on VoltEdge's official website starting July 10 at a retail price of $89, with retail store distribution scheduled to begin in August."
+    ],
+    "translation": "德州奧斯汀訊 — VoltEdge 電子公司今日宣布即將推出 Solis X20，這是一款專為商務旅客與戶外專業人士設計的高容量行動電源。該裝置重量僅 320 公克，結合了高效率單晶太陽能板與 USB-C 快速充電技術。\n\n不同於需要數小時才能透過牆壁插座充飽電的傳統電池組，Solis X20 利用其雙輸入轉接器，可在九十分鐘內達到滿電量。其耐候鋁合金外殼亦能保護內部電路，免受灰塵與突發陣雨的影響。\n\nVoltEdge 產品開發副總裁 Marcus Vance 表示：「我們的客戶一直希望能有一款可靠的電源，即使在遠離電網的長途行程中也能穩定運作。」\n\nSolis X20 將於 7 月 10 日起在 VoltEdge 官方網站獨家開放預購，零售價為 89 美元，實體零售通路預計於八月開始鋪貨。",
+    "questions": [
+      {
+        "slot": 1,
+        "id": "p6-s2-p3-q1",
+        "category": "vocab",
+        "categoryLabel": "商務字彙",
+        "options": [
+          "inspects",
+          "withdraws",
+          "combines",
+          "occupies"
+        ],
+        "answerIndex": 2,
+        "explanation": "句意為此裝置「結合」高效率太陽能板與快充技術，combine A with B 為固定搭配，故選 (C) combines。(A) inspects（檢查）、(B) withdraws（撤回）、(D) occupies（佔據）皆不合句意。"
+      },
+      {
+        "slot": 2,
+        "id": "p6-s2-p3-q2",
+        "category": "tense",
+        "categoryLabel": "時態語態",
+        "options": [
+          "reaching",
+          "is reached",
+          "was reached",
+          "reaches"
+        ],
+        "answerIndex": 3,
+        "explanation": "此句說明產品的常態性能與規格，應使用現在簡單式；且主詞 the Solis X20 主動「達到」滿電量（後方有受詞 full capacity），故選主動語態 (D) reaches。"
+      },
+      {
+        "slot": 3,
+        "id": "p6-s2-p3-q3",
+        "category": "sentence",
+        "categoryLabel": "整句插入",
+        "options": [
+          "Its weather-resistant aluminum casing also protects internal circuits against dust and sudden rain.",
+          "The company plans to relocate its regional warehouse to Chicago early next year.",
+          "Attendees at the trade show received complimentary tote bags at the registration booth.",
+          "Shareholders will vote on the proposed merger during Friday's annual meeting."
+        ],
+        "answerIndex": 0,
+        "explanation": "第二段聚焦於 Solis X20 的充電效能與產品設計，(A) 補充說明該產品耐候鋁合金外殼的防塵防雨保護功能，並自然銜接下段副總裁提及「適合戶外長途行程」的引言。"
+      },
+      {
+        "slot": 4,
+        "id": "p6-s2-p3-q4",
+        "category": "pos",
+        "categoryLabel": "詞性判斷",
+        "options": [
+          "availability",
+          "available",
+          "availably",
+          "avail"
+        ],
+        "answerIndex": 1,
+        "explanation": "空格位於 be 動詞 will be 之後，需填入形容詞作主詞補語，be available for pre-order 意為「開放預購」，故選 (B) available。",
+        "optionBreakdown": [
+          { "pos": "n.", "meaning": "可用性、供貨情況" },
+          { "pos": "adj.", "meaning": "可取得的、開放預購的" },
+          { "pos": "adv.", "meaning": "有益地、有效地" },
+          { "pos": "v./n.", "meaning": "有益於；效用" }
+        ]
+      }
+    ],
+    "vocabItems": [
+      { "word": "unveil", "partOfSpeech": "v.", "meaning": "公開發表、揭幕" },
+      { "word": "conventional", "partOfSpeech": "adj.", "meaning": "傳統的、常規的" },
+      { "word": "dependable", "partOfSpeech": "adj.", "meaning": "可靠的、值得信賴的" },
+      { "word": "retail", "partOfSpeech": "adj./n.", "meaning": "零售（的）" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-p6-s2-for-immediate-release",
+        "phrase": "for immediate release",
+        "meaning": "即時發布（新聞稿用語）",
+        "example": "FOR IMMEDIATE RELEASE — VoltEdge Unveils Next-Generation Solar Power Bank.",
+        "exampleZh": "即時新聞發布 — VoltEdge 發表新一代太陽能行動電源。"
+      },
+      {
+        "id": "phr-p6-s2-off-the-grid",
+        "phrase": "off the grid",
+        "meaning": "遠離電網、無外部供電的",
+        "example": "Our customers asked for a dependable power source that performs reliably even during extended trips off the grid.",
+        "exampleZh": "我們的客戶希望能有一款可靠的電源，即使在遠離電網的長途行程中也能穩定運作。"
+      }
+    ]
+  },
+  {
+    "id": "p6-s2-p4",
+    "passageNumber": 4,
+    "docType": "出貨通知",
+    "title": "Shipping Notification — Purchase Order #PO-40918 (Kestrel Industrial Supply)",
+    "paragraphs": [
+      "Dear Mr. Delgado,\n\nWe are writing to inform you that your order for 250 units of Model K-80 precision valves (Purchase Order #PO-40918) has been dispatched from our Rotterdam fulfillment center. The shipment is currently in transit via Nordic Freight Express. [1] recent port congestion along the North Sea route, the carrier anticipates delivery on schedule by Thursday, October 12.",
+      "Enclosed with the freight documents is a detailed packing list along with the [2] quality inspection certificates for all 250 units.",
+      "[3] Should any carton show visible signs of damage upon delivery, please note the discrepancy on the carrier's receipt before signing.",
+      "Once your receiving team confirms delivery, our billing office [4] the final electronic invoice within two business days, and we appreciate your continued partnership."
+    ],
+    "translation": "Delgado 先生您好：\n\n謹通知您，您訂購的 250 組 K-80 型精密閥門（採購單號 #PO-40918）已自我們的鹿特丹物流中心發貨。該批貨物目前正由 Nordic Freight Express 運送中。儘管北海航線近期發生港口擁塞，承運商仍預期可如期於 10 月 12 日星期四送達。\n\n隨貨運文件附有詳細裝箱單，以及全部 250 組產品的品質檢驗證明正本。\n\n您可使用追蹤參考編號 NFE-7731，在承運商的追蹤入口網站上即時掌握配送進度更新。若收貨時任何紙箱出現明顯損壞跡象，請於簽收前在貨運商收據上註明不符之處。\n\n一旦貴司收貨團隊確認收訖，我們的帳務部門將於兩個工作日內開立最終電子發票；感謝貴司長久以來的合作夥伴關係。",
+    "questions": [
+      {
+        "slot": 1,
+        "id": "p6-s2-p4-q1",
+        "category": "prep",
+        "categoryLabel": "上下文轉折",
+        "options": [
+          "Because of",
+          "In addition to",
+          "Instead of",
+          "In spite of"
+        ],
+        "answerIndex": 3,
+        "explanation": "句意對比「近期港口擁塞（port congestion）」與「承運商預期仍能如期送達（on schedule）」，形成讓步轉折關係，且空格後接名詞片語，故選 (D) In spite of（儘管）。"
+      },
+      {
+        "slot": 2,
+        "id": "p6-s2-p4-q2",
+        "category": "pos",
+        "categoryLabel": "詞性判斷",
+        "options": [
+          "original",
+          "origin",
+          "originally",
+          "originate"
+        ],
+        "answerIndex": 0,
+        "explanation": "空格位於定冠詞 the 與名詞片語 quality inspection certificates 之間，需填入形容詞修飾名詞，original 意為「正本的、原始的」，故選 (A)。",
+        "optionBreakdown": [
+          { "pos": "adj.", "meaning": "正本的、原本的" },
+          { "pos": "n.", "meaning": "起源、產地" },
+          { "pos": "adv.", "meaning": "起初、原本" },
+          { "pos": "v.", "meaning": "發源、源自" }
+        ]
+      },
+      {
+        "slot": 3,
+        "id": "p6-s2-p4-q3",
+        "category": "sentence",
+        "categoryLabel": "整句插入",
+        "options": [
+          "Our accounting department will issue a separate invoice for annual membership dues.",
+          "You can monitor real-time delivery updates on the carrier's tracking portal using reference number NFE-7731.",
+          "All factory employees are invited to attend Friday's safety awards luncheon.",
+          "The newly hired regional manager previously worked in the hospitality sector."
+        ],
+        "answerIndex": 1,
+        "explanation": "本信件主旨為出貨通知，前兩段說明貨物發運與隨附文件後，(B) 提供貨運追蹤編號與查詢方式，並順暢銜接後句收貨簽收注意事項，最符合商務出貨通知結構。"
+      },
+      {
+        "slot": 4,
+        "id": "p6-s2-p4-q4",
+        "category": "tense",
+        "categoryLabel": "時態語態",
+        "options": [
+          "issued",
+          "was issuing",
+          "will issue",
+          "is issued"
+        ],
+        "answerIndex": 2,
+        "explanation": "Once 引導的時間副詞子句使用現在簡單式 confirms 表未來條件，主要子句應使用未來式；且主詞 our billing office 主動開立發票（後方接有受詞 the final electronic invoice），故選 (C) will issue。"
+      }
+    ],
+    "vocabItems": [
+      { "word": "dispatch", "partOfSpeech": "v.", "meaning": "派遣、發貨" },
+      { "word": "congestion", "partOfSpeech": "n.", "meaning": "擁塞、堵塞" },
+      { "word": "discrepancy", "partOfSpeech": "n.", "meaning": "差異、不符之處" },
+      { "word": "carrier", "partOfSpeech": "n.", "meaning": "承運商、貨運業者" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-p6-s2-in-transit",
+        "phrase": "in transit",
+        "meaning": "在運送途中",
+        "example": "The shipment is currently in transit via Nordic Freight Express.",
+        "exampleZh": "該批貨物目前正由 Nordic Freight Express 運送中。"
+      },
+      {
+        "id": "phr-p6-s2-on-schedule",
+        "phrase": "on schedule",
+        "meaning": "準時、按預定進度",
+        "example": "The carrier anticipates delivery on schedule by Thursday, October 12.",
+        "exampleZh": "承運商預期可如期於 10 月 12 日星期四送達。"
+      }
+    ]
+  }
+]

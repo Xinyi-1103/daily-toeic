@@ -8,6 +8,7 @@ import {
   CheckCircle2,
   SlidersHorizontal,
   FileText,
+  BookText,
   RefreshCw,
 } from 'lucide-react'
 import {
@@ -23,6 +24,7 @@ import { FlashcardStage } from './components/FlashcardStage'
 import { QuizStage } from './components/QuizStage'
 import { WordbookList } from './components/WordbookList'
 import { Part5Stage } from './components/Part5Stage'
+import { Part6Stage } from './components/Part6Stage'
 import { SyncModal } from './components/SyncModal'
 import { MonthlyCalendar } from './components/MonthlyCalendar'
 import { CatCompanion } from './components/CatCompanion'
@@ -74,6 +76,9 @@ export default function App() {
     todayPart5QuestionsCount,
     todayPart5SetsCount,
     part5GoalReached,
+    todayPart6PassagesCount,
+    todayPart6SetsCount,
+    part6GoalReached,
     hasPracticedToday,
     goalsCompletedCount,
     catState,
@@ -86,10 +91,12 @@ export default function App() {
     setDailyGoal,
     setDailyPhraseGoal,
     setDailyPart5Goal,
+    setDailyPart6Goal,
     toggleWordReview,
     togglePhraseReview,
     waterCat,
     feedCat,
+    playWandCat,
     renameCat,
     adoptNewCat,
     resetProgress,
@@ -238,7 +245,14 @@ export default function App() {
     1,
     todayPart5QuestionsCount / part5TargetQuestions
   )
-  const allGoalsReached = goalReached && phraseGoalReached && part5GoalReached
+  const part6Goal = progress.dailyPart6Goal || 0.5
+  const part6TargetPassages = Math.round(part6Goal * 4)
+  const part6ProgressRatio = Math.min(
+    1,
+    todayPart6PassagesCount / part6TargetPassages
+  )
+  const allGoalsReached =
+    goalReached && phraseGoalReached && part5GoalReached && part6GoalReached
 
   return (
     <div className="app-shell">
@@ -250,7 +264,7 @@ export default function App() {
           <div>
             <h1 className="brand-title">Daily TOEIC</h1>
             <p className="brand-sub">
-              {TOTAL_UNIQUE_WORDS.toLocaleString()} 單字 · {ALL_PHRASE_ITEMS.length} 片語 · Part 5 10 回
+              {TOTAL_UNIQUE_WORDS.toLocaleString()} 單字 · {ALL_PHRASE_ITEMS.length} 片語 · Part 5 / 6
             </p>
           </div>
         </div>
@@ -288,6 +302,14 @@ export default function App() {
             <FileText size={16} />
             Part 5 填空
           </button>
+          <button
+            type="button"
+            className={`mode-tab ${mode === 'part6' ? 'is-active' : ''}`}
+            onClick={() => setMode('part6')}
+          >
+            <BookText size={16} />
+            Part 6 短文
+          </button>
         </nav>
       </header>
 
@@ -295,7 +317,7 @@ export default function App() {
         <div className="daily-goal-block">
           <div className="daily-goal-head">
             <span className="daily-goal-label">
-              {allGoalsReached ? '今日三項目標已全部達成' : '今日學習目標'}
+              {allGoalsReached ? '今日四項目標已全部達成' : '今日學習目標'}
             </span>
             <div className="daily-goal-right">
               <button
@@ -395,6 +417,33 @@ export default function App() {
                 />
               </div>
             </div>
+
+            <div
+              className="goal-bar-item"
+              title={`今日已完成 ${todayPart6PassagesCount} / ${part6TargetPassages} 篇`}
+            >
+              <div className="goal-bar-row">
+                <span className="goal-bar-name">Part 6</span>
+                <span
+                  className={`daily-goal-count ${part6GoalReached ? 'is-done' : ''}`}
+                >
+                  {todayPart6SetsCount}/{part6Goal} 回
+                </span>
+              </div>
+              <div
+                className="progress-track"
+                role="progressbar"
+                aria-label="今日 Part 6 目標進度"
+                aria-valuenow={todayPart6PassagesCount}
+                aria-valuemin={0}
+                aria-valuemax={part6TargetPassages}
+              >
+                <div
+                  className={`progress-fill ${part6GoalReached ? 'is-done' : ''}`}
+                  style={{ transform: `scaleX(${part6ProgressRatio})` }}
+                />
+              </div>
+            </div>
           </div>
 
           {editingGoal && (
@@ -489,6 +538,24 @@ export default function App() {
                   ))}
                 </div>
               </div>
+
+              <div className="goal-editor-row">
+                <span className="goal-editor-label">每日 Part 6</span>
+                <div className="goal-presets">
+                  {[0.5, 1, 1.5, 2].map((num) => (
+                    <button
+                      key={num}
+                      type="button"
+                      className={`goal-preset-btn ${
+                        part6Goal === num ? 'is-active' : ''
+                      }`}
+                      onClick={() => setDailyPart6Goal(num)}
+                    >
+                      {num} 回
+                    </button>
+                  ))}
+                </div>
+              </div>
             </div>
           )}
 
@@ -519,11 +586,12 @@ export default function App() {
         companionDays={companionDays}
         onWater={waterCat}
         onFeed={feedCat}
+        onPlayWand={playWandCat}
         onRename={renameCat}
         onAdoptNew={adoptNewCat}
       />
 
-      {mode !== 'part5' && (
+      {mode !== 'part5' && mode !== 'part6' && (
         <>
           <div className="deck-switcher" role="tablist" aria-label="單字與片語庫選擇">
             {VOCAB_DECKS.map((deck) => {
@@ -669,6 +737,17 @@ export default function App() {
             reviewPhrases={progress.reviewPhrases}
             onRecordPractice={recordPractice}
             onSetCompleted={recordPart5SetCompleted}
+            onToggleWordReview={toggleWordReview}
+            onTogglePhraseReview={togglePhraseReview}
+          />
+        )}
+
+        {mode === 'part6' && (
+          <Part6Stage
+            allLibraryWords={allLibraryWords}
+            wordStatus={progress.wordStatus}
+            reviewPhrases={progress.reviewPhrases}
+            onRecordPractice={recordPractice}
             onToggleWordReview={toggleWordReview}
             onTogglePhraseReview={togglePhraseReview}
           />

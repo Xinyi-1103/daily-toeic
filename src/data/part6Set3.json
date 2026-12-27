@@ -1,0 +1,338 @@
+[
+  {
+    "id": "p6-s3-p1",
+    "passageNumber": 1,
+    "docType": "財務簡報信",
+    "title": "Subject: Q3 Financial Performance and Q4 Budget Guidelines",
+    "paragraphs": [
+      "Dear Department Heads,\n\nThank you for your ongoing commitment to cost management throughout the third quarter. Overall operating expenses fell by 4.2 percent compared to the previous quarter, largely due to the [1] adoption of our automated procurement platform across regional offices.",
+      "Revenue from enterprise software subscriptions also exceeded our initial projections by 11 percent. [2] Consequently, the executive board has approved a modest increase in research and development funding for the upcoming fiscal period.",
+      "As we prepare for the fourth quarter, all teams [3] to submit their revised budget proposals through the finance portal by October 15. Any requests for additional capital expenditures must include a detailed cost-benefit analysis.",
+      "[4], please review your current vendor contracts to identify any subscriptions that are no longer actively utilized. If you have questions regarding the new reporting templates, contact the Accounting Division before next Wednesday.\n\nSincerely,\nRachel Lin\nChief Financial Officer"
+    ],
+    "translation": "各位部門主管您好：\n\n感謝各位在第三季持續致力於成本管理。整體營業費用較前一季下降了 4.2%，這主要歸功於各區域辦公室成功採用了我們的自動化採購平台。\n\n企業軟體訂閱營收也比我們最初的預測高出 11%。這波強勁成長反映出長期企業客戶的續約率有所提升。因此，執行董事會已核准在下一個會計期間適度增加研發經費。\n\n在我們為第四季做準備之際，所有團隊都必須在 10 月 15 日前透過財務入口網站提交修訂後的預算提案。任何額外資本支出的申請都必須附上詳細的成本效益分析。\n\n此外，請檢視您目前的供應商合約，找出任何已不再積極使用的訂閱項目。若您對新的報表範本有任何疑問，請在下週三前聯繫會計部門。\n\n謹上\nRachel Lin\n財務長",
+    "questions": [
+      {
+        "slot": 1,
+        "id": "p6-s3-p1-q1",
+        "category": "pos",
+        "categoryLabel": "詞性判斷",
+        "options": ["success", "succeed", "successful", "successfully"],
+        "answerIndex": 2,
+        "explanation": "空格位於冠詞 the 與名詞 adoption（採用）之間，應填入形容詞來修飾名詞 adoption，故選 (C) successful（成功的）。",
+        "optionBreakdown": [
+          { "pos": "n.", "meaning": "成功" },
+          { "pos": "v.", "meaning": "成功；接替" },
+          { "pos": "adj.", "meaning": "成功的" },
+          { "pos": "adv.", "meaning": "成功地" }
+        ]
+      },
+      {
+        "slot": 2,
+        "id": "p6-s3-p1-q2",
+        "category": "sentence",
+        "categoryLabel": "整句插入",
+        "options": [
+          "Several regional managers will be relocated to the Singapore branch next spring.",
+          "This strong growth reflects higher renewal rates among our long-term corporate clients.",
+          "Please submit your travel reimbursement receipts no later than Friday afternoon.",
+          "The annual shareholder meeting was postponed until the audit report is finalized."
+        ],
+        "answerIndex": 1,
+        "explanation": "前句指出企業軟體訂閱營收超出最初預測 11%，後句以 Consequently 總結董事會因此核准增加研發經費，(B) 說明這波強勁成長反映出長期企業客戶續約率提升，承先啟後最為連貫。"
+      },
+      {
+        "slot": 3,
+        "id": "p6-s3-p1-q3",
+        "category": "tense",
+        "categoryLabel": "時態語態",
+        "options": ["require", "were requiring", "had required", "are required"],
+        "answerIndex": 3,
+        "explanation": "主詞 all teams（所有團隊）為「被要求」提交預算提案的對象，應使用被動語態 be required to V，且句意敘述現行規定，故選現在簡單式被動 (D) are required。"
+      },
+      {
+        "slot": 4,
+        "id": "p6-s3-p1-q4",
+        "category": "prep",
+        "categoryLabel": "上下文轉折",
+        "options": ["In addition", "Even though", "Otherwise", "Instead of"],
+        "answerIndex": 0,
+        "explanation": "前段說明需提交預算提案，本段接著補充另一項待辦事項（檢視現有供應商合約），且空格後有逗號，故選表示補充說明的轉折副詞片語 (A) In addition（此外）。"
+      }
+    ],
+    "vocabItems": [
+      { "word": "procurement", "partOfSpeech": "n.", "meaning": "採購" },
+      { "word": "projection", "partOfSpeech": "n.", "meaning": "預測、預估" },
+      { "word": "expenditure", "partOfSpeech": "n.", "meaning": "支出、開銷" },
+      { "word": "utilize", "partOfSpeech": "v.", "meaning": "使用、利用" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-p6-s3-cost-management",
+        "phrase": "cost management",
+        "meaning": "成本管理",
+        "example": "Thank you for your ongoing commitment to cost management throughout the third quarter.",
+        "exampleZh": "感謝各位在第三季持續致力於成本管理。"
+      },
+      {
+        "id": "phr-p6-s3-cost-benefit-analysis",
+        "phrase": "cost-benefit analysis",
+        "meaning": "成本效益分析",
+        "example": "Any requests for additional capital expenditures must include a detailed cost-benefit analysis.",
+        "exampleZh": "任何額外資本支出的申請都必須附上詳細的成本效益分析。"
+      }
+    ]
+  },
+  {
+    "id": "p6-s3-p2",
+    "passageNumber": 2,
+    "docType": "大樓維修公告",
+    "title": "NOTICE: Scheduled Electrical System Maintenance on Saturday, November 8",
+    "paragraphs": [
+      "Please be advised that Facilities Management will conduct essential upgrades to the main electrical panels at Harborview Office Tower this Saturday, November 8, from 7:00 A.M. to 3:00 P.M. During this maintenance window, power [1] in all tenant suites on Floors 4 through 12.",
+      "While emergency lighting and security card readers will remain operational via backup generators, elevators serving the affected floors will be temporarily out of service. [2] Tenants who must enter the building during these hours are asked to use the east stairwell and check in with the lobby security desk.",
+      "To prevent potential data loss or hardware damage, employees should [3] all workstations and peripheral devices before leaving on Friday. Uninterruptible power supply units will not sustain desktop computers for the full eight-hour outage.",
+      "Normal power distribution will resume [4] once safety inspections are completed at 3:00 P.M. We apologize for any inconvenience this necessary upgrade may cause and appreciate your cooperation."
+    ],
+    "translation": "公告：11 月 8 日（週六）排定電力系統維修\n\n特此通知，設施管理部將於本週六（11 月 8 日）上午 7:00 至下午 3:00，為海景辦公大樓的主配電盤進行必要升級工程。在此維修時段期間，4 樓至 12 樓的所有租戶辦公空間將暫停供電。\n\n雖然緊急照明與門禁讀卡機將透過備用發電機維持運作，但服務受影響樓層的電梯將暫停運行。因此，週六僅必要人員應規劃前往本大樓。必須於該時段進入大樓的租戶，請使用東側樓梯間並向大廳警衛櫃台登記。\n\n為避免潛在的資料遺失或硬體損壞，員工應於週五下班前將所有工作站與周邊設備切斷電源。不斷電系統無法在長達八小時的停電期間持續支援桌上型電腦。\n\n下午 3:00 完成安全檢查後，正常供電將立即恢復。對於此項必要升級工程可能造成的任何不便，我們深感抱歉，並感謝您的配合。",
+    "questions": [
+      {
+        "slot": 1,
+        "id": "p6-s3-p2-q1",
+        "category": "tense",
+        "categoryLabel": "時態語態",
+        "options": ["will be suspended", "has suspended", "is suspending", "was suspended"],
+        "answerIndex": 0,
+        "explanation": "維修工程發生於本週六（未來時間），且主詞 power（電力）應為「被暫停」，故選未來簡單式被動語態 (A) will be suspended。"
+      },
+      {
+        "slot": 2,
+        "id": "p6-s3-p2-q2",
+        "category": "sentence",
+        "categoryLabel": "整句插入",
+        "options": [
+          "Cafeteria dining hours will be extended until 8:00 P.M. starting next Monday.",
+          "The outdoor courtyard fountain was recently repaired by an external contractor.",
+          "Please submit all maintenance reimbursement claims to the accounting office.",
+          "As a result, only essential personnel should plan to visit the premises on Saturday."
+        ],
+        "answerIndex": 3,
+        "explanation": "前句說明受影響樓層的電梯將暫停服務，後句則提醒「必須於該時段進入大樓的租戶」須走樓梯並向警衛登記，(D)「因此，週六僅必要人員應規劃前往本大樓」最能銜接前後文脈。"
+      },
+      {
+        "slot": 3,
+        "id": "p6-s3-p2-q3",
+        "category": "vocab",
+        "categoryLabel": "商務字彙",
+        "options": ["enroll", "disconnect", "compensate", "hesitate"],
+        "answerIndex": 1,
+        "explanation": "句意指為避免資料遺失或硬體損壞，員工應在週五離開前將電腦與周邊設備「斷電／拔除連線」，故選 (B) disconnect。enroll（註冊）、compensate（補償）、hesitate（猶豫）皆不合句意。"
+      },
+      {
+        "slot": 4,
+        "id": "p6-s3-p2-q4",
+        "category": "pos",
+        "categoryLabel": "詞性判斷",
+        "options": ["prompt", "promptness", "promptly", "prompted"],
+        "answerIndex": 2,
+        "explanation": "空格修飾前面的動詞片語 will resume（將恢復），需要副詞，故選 (C) promptly（立即地、準時地）。",
+        "optionBreakdown": [
+          { "pos": "adj. / v.", "meaning": "迅速的；促使" },
+          { "pos": "n.", "meaning": "迅速、準時" },
+          { "pos": "adv.", "meaning": "立即地、準時地" },
+          { "pos": "v. (過去式／過去分詞)", "meaning": "促使、引起" }
+        ]
+      }
+    ],
+    "vocabItems": [
+      { "word": "operational", "partOfSpeech": "adj.", "meaning": "運作中的、可使用的" },
+      { "word": "peripheral", "partOfSpeech": "adj.", "meaning": "周邊的、外圍的" },
+      { "word": "outage", "partOfSpeech": "n.", "meaning": "停電、中斷供應" },
+      { "word": "premises", "partOfSpeech": "n.", "meaning": "營業場所、建築物及用地" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-p6-s3-out-of-service",
+        "phrase": "out of service",
+        "meaning": "暫停服務、故障中",
+        "example": "Elevators serving the affected floors will be temporarily out of service.",
+        "exampleZh": "服務受影響樓層的電梯將暫時停止運行。"
+      },
+      {
+        "id": "phr-p6-s3-backup-generator",
+        "phrase": "backup generator",
+        "meaning": "備用發電機",
+        "example": "Emergency lighting and security card readers will remain operational via backup generators.",
+        "exampleZh": "緊急照明與門禁讀卡機將透過備用發電機維持運作。"
+      }
+    ]
+  },
+  {
+    "id": "p6-s3-p3",
+    "passageNumber": 3,
+    "docType": "錄取通知信",
+    "title": "Offer of Employment: Senior Product Marketing Specialist",
+    "paragraphs": [
+      "Dear Mr. Takahashi,\n\nOn behalf of Apex Medical Devices, I am pleased to extend to you a formal offer of employment for the full-time position of Senior Product Marketing Specialist. Throughout the interview process, the hiring committee was thoroughly impressed by your strategic vision and your [1] track record in healthcare product launches.",
+      "In this role, you will report directly to the Vice President of Global Marketing and oversee go-to-market campaigns across the Asia-Pacific region. Your starting annual salary will be $92,000, paid biweekly, and you will be [2] for an annual performance bonus of up to 15 percent.",
+      "Additionally, you will receive comprehensive medical and dental coverage as well as 20 days of paid annual leave beginning on your start date of December 1. [3] During your first week, Human Resources will also guide you through our benefits enrollment portal.",
+      "Please confirm your acceptance by 5:00 P.M. on Friday, November 14, [4] we can finalize your onboarding schedule in advance. To accept this position, please sign and return the enclosed agreement via our recruitment portal.\n\nSincerely,\nDavid Park\nDirector of Talent Acquisition"
+    ],
+    "translation": "高橋先生您好：\n\n我謹代表 Apex 醫療器材公司，欣然向您發出正式聘書，邀請您擔任資深產品行銷專員一職（全職）。在面試過程中，招募委員會對您的策略遠見以及在醫療產品上市方面一貫的優良實績印象極為深刻。\n\n在此職位上，您將直接向全球行銷副總裁匯報，並統籌亞太地區的上市行銷活動。您的起薪為年薪 92,000 美元（雙週發薪），並有資格獲得最高達 15% 的年度績效獎金。\n\n此外，自 12 月 1 日到職日起，您將享有全面的醫療與牙科保險以及 20 天的帶薪年假。關於我們退休儲蓄計畫的完整細節均附於隨函的手冊中。在您入職的第一週，人力資源部也將引導您操作我們的福利投保入口網站。\n\n請於 11 月 14 日（週五）下午 5:00 前確認接受此聘約，以便我們提前敲定您的報到入職時程。如欲接受此職位，請透過我們的招募入口網站簽署並回傳隨附之協議書。\n\n謹上\nDavid Park\n人才招募總監",
+    "questions": [
+      {
+        "slot": 1,
+        "id": "p6-s3-p3-q1",
+        "category": "pos",
+        "categoryLabel": "詞性判斷",
+        "options": ["consist", "consistent", "consistency", "consistently"],
+        "answerIndex": 1,
+        "explanation": "空格位於所有格 your 與名詞片語 track record（過往實績）之間，應填入形容詞修飾名詞，故選 (B) consistent（一貫的、始終如一的）。",
+        "optionBreakdown": [
+          { "pos": "v.", "meaning": "組成、在於" },
+          { "pos": "adj.", "meaning": "一致的、始終如一的" },
+          { "pos": "n.", "meaning": "一致性、連貫性" },
+          { "pos": "adv.", "meaning": "一貫地、始終如一地" }
+        ]
+      },
+      {
+        "slot": 2,
+        "id": "p6-s3-p3-q2",
+        "category": "vocab",
+        "categoryLabel": "商務字彙",
+        "options": ["eligible", "reluctant", "adjacent", "vulnerable"],
+        "answerIndex": 0,
+        "explanation": "be eligible for 為多益高頻搭配，意為「有資格獲得……」，符合領取年度績效獎金的語境。reluctant（不情願的）、adjacent（鄰近的）、vulnerable（脆弱的）皆不符。"
+      },
+      {
+        "slot": 3,
+        "id": "p6-s3-p3-q3",
+        "category": "sentence",
+        "categoryLabel": "整句插入",
+        "options": [
+          "Please note that the office cafeteria is closed for renovations on weekends.",
+          "Our manufacturing facility recently received an international quality award.",
+          "Full details regarding our retirement savings plan are enclosed in the attached handbook.",
+          "Travel expenses for the regional conference should be approved by your supervisor."
+        ],
+        "answerIndex": 2,
+        "explanation": "本段主題為員工福利（醫療牙科保險、20 天帶薪年假以及福利投保入口網站），(C) 補充說明退休儲蓄計畫的完整細節附於手冊中，與前後文主題完全一致。"
+      },
+      {
+        "slot": 4,
+        "id": "p6-s3-p3-q4",
+        "category": "prep",
+        "categoryLabel": "上下文轉折",
+        "options": ["despite", "because of", "in addition to", "so that"],
+        "answerIndex": 3,
+        "explanation": "空格後接完整子句 we can finalize your onboarding schedule in advance，需填入連接詞而非介系詞，且句意表目的「以便、為了」，故選 (D) so that。"
+      }
+    ],
+    "vocabItems": [
+      { "word": "strategic", "partOfSpeech": "adj.", "meaning": "策略性的" },
+      { "word": "biweekly", "partOfSpeech": "adv.", "meaning": "每兩週一次地" },
+      { "word": "comprehensive", "partOfSpeech": "adj.", "meaning": "全面的、詳盡的" },
+      { "word": "onboarding", "partOfSpeech": "n.", "meaning": "新人報到入職" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-p6-s3-track-record",
+        "phrase": "track record",
+        "meaning": "過往實績、工作紀錄",
+        "example": "The hiring committee was thoroughly impressed by your consistent track record in healthcare product launches.",
+        "exampleZh": "招募委員會對您在醫療產品上市方面一貫的優良實績印象極為深刻。"
+      },
+      {
+        "id": "phr-p6-s3-eligible-for",
+        "phrase": "be eligible for",
+        "meaning": "有資格獲得、符合……條件",
+        "example": "You will be eligible for an annual performance bonus of up to 15 percent.",
+        "exampleZh": "您將有資格獲得最高達 15% 的年度績效獎金。"
+      }
+    ]
+  },
+  {
+    "id": "p6-s3-p4",
+    "passageNumber": 4,
+    "docType": "退換貨政策",
+    "title": "NordicHome Online Store — Returns and Exchanges Policy",
+    "paragraphs": [
+      "At NordicHome, we want you to be completely satisfied with every purchase. If an item arrives damaged or does not meet your expectations, you may return it within 30 calendar days of delivery for a full refund or an exchange. Please ensure that all returned merchandise remains unused, unwashed, and in its [1] packaging with tags attached.",
+      "To initiate a return, log into your customer account and select the order you wish to send back. [2] Once your request is submitted, our system will automatically generate a prepaid shipping label that you can print at home.",
+      "After our warehouse team receives and inspects the returned package, your refund [3] to the original payment method within five to seven business days. Please note that initial express delivery fees are nonrefundable unless the item received was defective or incorrect.",
+      "Certain items, including custom-made furniture and final-sale clearance goods, cannot be returned or exchanged. Furthermore, claims regarding missing parts must be reported within 72 hours of package arrival to ensure [4] resolution by our support team."
+    ],
+    "translation": "NordicHome 線上商店 — 退換貨政策\n\n在 NordicHome，我們希望您對每一筆購物都感到完全滿意。若商品送達時有損壞或不符合您的期望，您可在收貨後 30 個日曆天內退回商品，辦理全額退款或換貨。請確保所有退回商品保持未使用、未清洗的狀態，並保留原有包裝及吊牌。\n\n若要申請退貨，請登入您的會員帳號並選取欲退回的訂單。接著，選擇您的退貨原因並指定您偏好退款或換貨。送出申請後，我們的系統將自動產生一張已付郵資的寄件標籤，您可在家中列印。\n\n在我們的倉儲團隊收到並檢查退貨包裹後，您的退款將於五至七個工作天內退回至原付款方式。請注意，除非收到的商品有瑕疵或品項錯誤，否則原訂單的快速配送費用恕不退還。\n\n特定商品（包括客製化家具與最終出清特價商品）恕不接受退換貨。此外，有關缺件的申訴必須在包裹送達後 72 小時內回報，以確保我們的客服團隊能提供高效率的解決方案。",
+    "questions": [
+      {
+        "slot": 1,
+        "id": "p6-s3-p4-q1",
+        "category": "vocab",
+        "categoryLabel": "商務字彙",
+        "options": ["temporary", "original", "confidential", "crowded"],
+        "answerIndex": 1,
+        "explanation": "退換貨政策常要求商品必須保留在「原廠的、原有的」包裝內，故選 (B) original（原本的、原始的）。temporary（暫時的）、confidential（機密的）、crowded（擁擠的）皆不符語意。"
+      },
+      {
+        "slot": 2,
+        "id": "p6-s3-p4-q2",
+        "category": "sentence",
+        "categoryLabel": "整句插入",
+        "options": [
+          "Then, choose the reason for your return and specify whether you prefer a refund or replacement.",
+          "Customer service representatives are available by phone from Monday to Friday.",
+          "Gift cards purchased during promotional events cannot be redeemed for cash.",
+          "International shipping rates vary depending on package weight and destination."
+        ],
+        "answerIndex": 0,
+        "explanation": "前句說明申請退貨的第一步（登入帳號並選取訂單），後句說明送出申請後系統會產生寄件標籤，(A) 接續說明「接著選擇退貨原因並指定退款或換貨」，使步驟流程完整連貫。"
+      },
+      {
+        "slot": 3,
+        "id": "p6-s3-p4-q3",
+        "category": "tense",
+        "categoryLabel": "時態語態",
+        "options": ["processes", "is processing", "will be processed", "had been processed"],
+        "answerIndex": 2,
+        "explanation": "主詞 your refund（您的退款）為「被處理」的對象，且前方的 After 時間副詞子句以現在簡單式 receives and inspects 表未來條件，主要子句應使用未來簡單式被動語態 (C) will be processed。"
+      },
+      {
+        "slot": 4,
+        "id": "p6-s3-p4-q4",
+        "category": "pos",
+        "categoryLabel": "詞性判斷",
+        "options": ["efficiency", "efficiently", "efficiencies", "efficient"],
+        "answerIndex": 3,
+        "explanation": "空格位於及物動詞 ensure 與名詞 resolution（解決方案）之間，應填入形容詞修飾名詞，故選 (D) efficient（有效率的）。",
+        "optionBreakdown": [
+          { "pos": "n.", "meaning": "效率、效能" },
+          { "pos": "adv.", "meaning": "有效率地" },
+          { "pos": "n. (複數)", "meaning": "各項效率" },
+          { "pos": "adj.", "meaning": "有效率的" }
+        ]
+      }
+    ],
+    "vocabItems": [
+      { "word": "merchandise", "partOfSpeech": "n.", "meaning": "商品、貨物" },
+      { "word": "initiate", "partOfSpeech": "v.", "meaning": "啟動、開始辦理" },
+      { "word": "defective", "partOfSpeech": "adj.", "meaning": "有瑕疵的、有缺陷的" },
+      { "word": "clearance", "partOfSpeech": "n.", "meaning": "清倉、出清" }
+    ],
+    "phrases": [
+      {
+        "id": "phr-p6-s3-calendar-days",
+        "phrase": "calendar days",
+        "meaning": "日曆天（包含週末及假日）",
+        "example": "You may return it within 30 calendar days of delivery for a full refund or an exchange.",
+        "exampleZh": "您可在收貨後 30 個日曆天內退回商品，辦理全額退款或換貨。"
+      },
+      {
+        "id": "phr-p6-s3-payment-method",
+        "phrase": "payment method",
+        "meaning": "付款方式",
+        "example": "Your refund will be processed to the original payment method within five to seven business days.",
+        "exampleZh": "您的退款將於五至七個工作天內退回至原付款方式。"
+      }
+    ]
+  }
+]

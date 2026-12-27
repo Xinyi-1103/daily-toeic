@@ -8,8 +8,10 @@ import {
   Cookie,
   Package,
   Sparkles,
+  Wand2,
 } from 'lucide-react'
 import { PART5_SETS } from '../data/part5Questions'
+import { PART6_SETS } from '../data/part6Questions'
 import { speakEnglish } from '../utils/speech'
 
 function formatDateHeading(dateKey) {
@@ -64,22 +66,46 @@ export function DayLogModal({
     return groups
   }, [log])
 
+  const part6Summary = useMemo(() => {
+    const ids = new Set(log?.part6Ids || [])
+    if (ids.size === 0) return []
+    const groups = []
+    for (const set of PART6_SETS) {
+      const matched = set.passages.filter((p) => ids.has(p.id))
+      if (matched.length > 0) {
+        groups.push({
+          setId: set.id,
+          label: set.label,
+          subtitle: set.subtitle,
+          count: matched.length,
+        })
+      }
+    }
+    return groups
+  }, [log])
+
   const wordGoal = log?.wordGoal || 10
   const phraseGoal = log?.phraseGoal || 5
   const part5Goal = log?.part5Goal || 1
+  const part6Goal = log?.part6Goal || 0.5
   const wordCount = (log?.wordIds || []).length
   const phraseCount = (log?.phraseIds || []).length
   const part5QCount = (log?.part5Ids || []).length
   const part5SetsDone = Math.floor((part5QCount / 30) * 10) / 10
   const part5TargetQ = Math.round(part5Goal * 30)
+  const part6PCount = (log?.part6Ids || []).length
+  const part6SetsDone = Math.floor((part6PCount / 4) * 100) / 100
+  const part6TargetP = Math.round(part6Goal * 4)
 
   const hasDetail =
     Boolean(log) &&
     (wordCount > 0 ||
       phraseCount > 0 ||
       part5QCount > 0 ||
+      part6PCount > 0 ||
       log.catWatered ||
-      (log.catFedTier || 0) > 0)
+      (log.catFedTier || 0) > 0 ||
+      log.catPlayedWand)
 
   return (
     <div
@@ -196,15 +222,41 @@ export function DayLogModal({
                     />
                   </div>
                 </div>
+
+                <div className="goal-bar-item">
+                  <div className="goal-bar-row">
+                    <span className="goal-bar-name">Part 6</span>
+                    <span
+                      className={`daily-goal-count ${
+                        part6PCount >= part6TargetP ? 'is-done' : ''
+                      }`}
+                    >
+                      {part6SetsDone}/{part6Goal} 回
+                    </span>
+                  </div>
+                  <div className="progress-track">
+                    <div
+                      className={`progress-fill ${
+                        part6PCount >= part6TargetP ? 'is-done' : ''
+                      }`}
+                      style={{
+                        transform: `scaleX(${Math.min(
+                          1,
+                          part6PCount / part6TargetP
+                        )})`,
+                      }}
+                    />
+                  </div>
+                </div>
               </div>
             </div>
 
             {/* 2. Cat Feeding Record */}
             <div className="day-log-section">
               <span className="sync-section-label">
-                {catName || '小貓'} 當日餵食紀錄
+                {catName || '小貓'} 當日互動紀錄
               </span>
-              <div className="day-cat-strip">
+              <div className="day-cat-strip is-five">
                 <span
                   className={`day-cat-chip ${log.catWatered ? 'is-done' : ''}`}
                 >
@@ -235,8 +287,38 @@ export function DayLogModal({
                   <Sparkles size={14} />
                   {(log.catFedTier || 0) >= 3 ? '已吃肉泥' : '未餵肉泥'}
                 </span>
+                <span
+                  className={`day-cat-chip ${
+                    log.catPlayedWand ? 'is-done' : ''
+                  }`}
+                >
+                  <Wand2 size={14} />
+                  {log.catPlayedWand ? '已玩逗貓棒' : '未玩逗貓棒'}
+                </span>
               </div>
             </div>
+
+            {/* 3b. Part 6 Passages Done */}
+            {part6Summary.length > 0 && (
+              <div className="day-log-section">
+                <span className="sync-section-label">
+                  Part 6 短文練習（共 {part6PCount} 篇）
+                </span>
+                <div className="day-part5-list">
+                  {part6Summary.map((grp) => (
+                    <div key={grp.setId} className="day-part5-row">
+                      <div>
+                        <span className="day-item-word">{grp.label}</span>
+                        <span className="day-item-sub"> {grp.subtitle}</span>
+                      </div>
+                      <span className="tag-badge is-bsl">
+                        已完成 {grp.count} / 4 篇
+                      </span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
 
             {/* 3. Part 5 Sets Done */}
             {part5Summary.length > 0 && (
