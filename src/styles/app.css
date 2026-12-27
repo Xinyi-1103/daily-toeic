@@ -417,6 +417,319 @@
   color: var(--color-accent);
 }
 
+/* Monthly Calendar inside Daily Strip */
+.calendar-block {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border-left: var(--rule-hair) solid var(--color-rule);
+  padding-left: 22px;
+}
+
+.calendar-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.calendar-nav {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.cal-nav-btn {
+  width: 24px;
+  height: 24px;
+  border-radius: var(--radius-chip);
+  background-color: var(--color-paper-3);
+  border: var(--rule-hair) solid var(--color-rule);
+  color: var(--color-muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: color var(--dur-short) var(--ease-out),
+    border-color var(--dur-short) var(--ease-out);
+}
+
+.cal-nav-btn:hover {
+  color: var(--color-ink);
+  border-color: var(--color-rule-2);
+}
+
+.calendar-month-label {
+  font-family: var(--font-outlier);
+  font-size: 0.84rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums slashed-zero;
+  color: var(--color-ink);
+  min-width: 64px;
+  text-align: center;
+}
+
+.calendar-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-outlier);
+  font-size: 0.78rem;
+  font-variant-numeric: tabular-nums slashed-zero;
+}
+
+.calendar-month-count {
+  color: var(--color-muted);
+}
+
+.calendar-weekdays,
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 4px;
+}
+
+.calendar-weekdays span {
+  text-align: center;
+  font-size: 0.7rem;
+  color: var(--color-muted);
+}
+
+.cal-cell {
+  height: 24px;
+  border-radius: var(--radius-chip);
+  background-color: var(--color-paper-3);
+  border: var(--rule-hair) solid transparent;
+  font-family: var(--font-outlier);
+  font-size: 0.72rem;
+  font-variant-numeric: tabular-nums slashed-zero;
+  color: var(--color-muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cal-cell.is-empty {
+  background-color: transparent;
+}
+
+.cal-cell.is-done {
+  background-color: var(--color-ok-soft);
+  border-color: var(--color-ok);
+  color: var(--color-ok);
+  font-weight: 500;
+}
+
+.cal-cell.is-perfect {
+  background-color: var(--color-ok);
+  border-color: var(--color-ok);
+  color: var(--color-accent-ink);
+  font-weight: 600;
+}
+
+.cal-cell.is-today {
+  border-color: var(--color-accent);
+  color: var(--color-ink);
+}
+
+.cal-cell.is-today.is-done {
+  box-shadow: inset 0 0 0 1px var(--color-accent);
+}
+
+/* Companion Cat Card */
+.cat-card {
+  background-color: var(--color-paper-2);
+  border: var(--rule-hair) solid var(--color-rule);
+  border-radius: var(--radius-card);
+  padding: 18px 22px;
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr);
+  gap: 20px;
+  align-items: center;
+}
+
+.cat-card.is-memorial {
+  border-color: var(--color-bad);
+}
+
+.cat-visual {
+  width: 112px;
+  height: 96px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-paper-3);
+  border: var(--rule-hair) solid var(--color-rule);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cat-svg {
+  width: 100%;
+  height: 100%;
+}
+
+.cat-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.cat-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.cat-name-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cat-name {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: var(--display-weight);
+  color: var(--color-ink);
+}
+
+.cat-edit-icon {
+  width: 26px;
+  height: 26px;
+  border-radius: var(--radius-chip);
+  color: var(--color-muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: color var(--dur-short) var(--ease-out),
+    background-color var(--dur-short) var(--ease-out);
+}
+
+.cat-edit-icon:hover {
+  color: var(--color-accent);
+  background-color: var(--color-paper-3);
+}
+
+.cat-rename-form {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.cat-inline-input {
+  width: 120px;
+  padding: 4px 8px;
+  border-radius: var(--radius-chip);
+  background-color: var(--color-paper-3);
+  border: var(--rule-hair) solid var(--color-accent);
+  color: var(--color-ink);
+  font-size: 0.9rem;
+}
+
+.cat-badges {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.tag-badge.is-danger-badge,
+.tag-badge.is-wrong-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--color-bad);
+  background-color: var(--color-bad-soft);
+  border-color: var(--color-bad);
+}
+
+.cat-message {
+  font-size: 0.875rem;
+  color: var(--color-ink-2);
+  line-height: 1.5;
+}
+
+.cat-actions {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.cat-action-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  padding: 8px 10px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-paper-3);
+  border: var(--rule-hair) solid var(--color-rule);
+  color: var(--color-muted);
+  font-size: 0.82rem;
+  font-weight: 500;
+  transition: background-color var(--dur-short) var(--ease-out),
+    border-color var(--dur-short) var(--ease-out),
+    color var(--dur-short) var(--ease-out);
+}
+
+.cat-action-btn small {
+  font-family: var(--font-outlier);
+  font-size: 0.7rem;
+  opacity: 0.75;
+}
+
+.cat-action-btn:disabled {
+  opacity: 0.48;
+  cursor: default;
+}
+
+.cat-action-btn.is-ready-cool {
+  opacity: 1;
+  cursor: pointer;
+  color: var(--color-cool);
+  background-color: var(--color-cool-soft);
+  border-color: var(--color-cool);
+}
+
+.cat-action-btn.is-ready-cool:hover {
+  background-color: var(--color-paper-hover);
+}
+
+.cat-action-btn.is-ready {
+  opacity: 1;
+  cursor: pointer;
+  color: var(--color-accent);
+  background-color: var(--color-accent-soft);
+  border-color: var(--color-accent);
+}
+
+.cat-action-btn.is-ready:hover {
+  background-color: var(--color-paper-hover);
+}
+
+.cat-action-btn.is-done {
+  opacity: 1;
+  color: var(--color-ok);
+  background-color: var(--color-ok-soft);
+  border-color: var(--color-ok);
+}
+
+.cat-adopt-form {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.cat-name-input {
+  max-width: 240px;
+}
+
 /* Deck Switcher (joined 2x2 hairline panel) */
 .deck-switcher {
   display: grid;
@@ -1787,11 +2100,26 @@
     gap: 18px;
   }
 
-  .stamp-block {
+  .stamp-block,
+  .calendar-block {
     border-left: none;
     border-top: var(--rule-hair) solid var(--color-rule);
     padding-left: 0;
     padding-top: 16px;
+  }
+
+  .cat-card {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    text-align: center;
+  }
+
+  .cat-title-row {
+    justify-content: center;
+  }
+
+  .cat-actions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .dual-goals-grid {

@@ -4,8 +4,6 @@ import {
   Layers,
   Zap,
   List,
-  Check,
-  Flame,
   Bookmark,
   CheckCircle2,
   SlidersHorizontal,
@@ -26,6 +24,8 @@ import { QuizStage } from './components/QuizStage'
 import { WordbookList } from './components/WordbookList'
 import { Part5Stage } from './components/Part5Stage'
 import { SyncModal } from './components/SyncModal'
+import { MonthlyCalendar } from './components/MonthlyCalendar'
+import { CatCompanion } from './components/CatCompanion'
 import {
   loadGithubSyncConfig,
   checkRemoteNewerAndPull,
@@ -72,7 +72,12 @@ export default function App() {
     todayPart5QuestionsCount,
     todayPart5SetsCount,
     part5GoalReached,
-    recentSevenDays,
+    hasPracticedToday,
+    goalsCompletedCount,
+    catState,
+    daysSinceWater,
+    daysLeftBeforeCrisis,
+    companionDays,
     recordPractice,
     recordPart5SetCompleted,
     updateBestCombo,
@@ -81,6 +86,10 @@ export default function App() {
     setDailyPart5Goal,
     toggleWordReview,
     togglePhraseReview,
+    waterCat,
+    feedCat,
+    renameCat,
+    adoptNewCat,
     resetProgress,
   } = useStudyProgress()
 
@@ -472,30 +481,25 @@ export default function App() {
           </div>
         </div>
 
-        <div className="stamp-block">
-          <div className="stamp-head">
-            <span>近七日學習打卡</span>
-            <span className="streak-badge">
-              <Flame size={15} />
-              連續 {progress.streakDays} 天
-            </span>
-          </div>
-          <div className="stamp-row">
-            {recentSevenDays.map((day) => (
-              <div
-                key={day.key}
-                className={`stamp-day ${day.isToday ? 'is-today' : ''}`}
-              >
-                <div className={`stamp-circle ${day.done ? 'is-done' : ''}`}>
-                  {day.done ? <Check size={14} /> : null}
-                </div>
-                <span className="stamp-weekday">{day.label}</span>
-                <span className="stamp-date">{day.dateLabel}</span>
-              </div>
-            ))}
-          </div>
-        </div>
+        <MonthlyCalendar
+          activeDates={progress.activeDates}
+          perfectDates={progress.perfectDates}
+          streakDays={progress.streakDays}
+        />
       </section>
+
+      <CatCompanion
+        catState={catState}
+        hasPracticedToday={hasPracticedToday}
+        goalsCompletedCount={goalsCompletedCount}
+        daysSinceWater={daysSinceWater}
+        daysLeftBeforeCrisis={daysLeftBeforeCrisis}
+        companionDays={companionDays}
+        onWater={waterCat}
+        onFeed={feedCat}
+        onRename={renameCat}
+        onAdoptNew={adoptNewCat}
+      />
 
       {mode !== 'part5' && (
         <>

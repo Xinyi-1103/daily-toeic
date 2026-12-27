@@ -31,6 +31,28 @@ function getPreviousDateKey(date = new Date()) {
   return getLocalDateKey(prev)
 }
 
+function diffDaysBetweenKeys(laterKey, earlierKey) {
+  if (!laterKey || !earlierKey) return 0
+  const [y1, m1, d1] = laterKey.split('-').map(Number)
+  const [y2, m2, d2] = earlierKey.split('-').map(Number)
+  const t1 = Date.UTC(y1, m1 - 1, d1)
+  const t2 = Date.UTC(y2, m2 - 1, d2)
+  return Math.max(0, Math.round((t1 - t2) / 86400000))
+}
+
+function createDefaultCat(today) {
+  return {
+    name: '麻糬',
+    adoptedDate: today,
+    lastWateredDate: today,
+    todayWatered: false,
+    todayFedTier: 0,
+    alive: true,
+    diedOnDate: null,
+    generation: 1,
+  }
+}
+
 function loadInitialState() {
   const today = getLocalDateKey()
   const fallback = {
@@ -48,17 +70,49 @@ function loadInitialState() {
     streakDays: 0,
     lastActiveDate: null,
     activeDates: [],
+    perfectDates: [],
     bestCombo: 0,
+    cat: createDefaultCat(today),
   }
 
   try {
     const raw = window.localStorage.getItem(STORAGE_KEY)
     if (!raw) return fallback
     const parsed = JSON.parse(raw)
-    if (parsed.todayDate !== today) {
+    const rawCat = { ...createDefaultCat(today), ...(parsed.cat || {}) }
+    const isNewDay = parsed.todayDate !== today
+
+    // Check 7-day dehydration rule
+    const daysWithoutWater = diffDaysBetweenKeys(
+      today,
+      rawCat.lastWateredDate || today
+    )
+    const diedFromThirst = rawCat.alive && daysWithoutWater >= 7
+
+    const nextCat = diedFromThirst
+      ? {
+          ...rawCat,
+          alive: false,
+          diedOnDate: today,
+          todayWatered: false,
+          todayFedTier: 0,
+        }
+      : isNewDay
+        ? {
+            ...rawCat,
+            todayWatered: false,
+            todayFedTier: 0,
+          }
+        : rawCat
+
+    const baseActiveDates = diedFromThirst ? [] : parsed.activeDates || []
+    const basePerfectDates = diedFromThirst ? [] : parsed.perfectDates || []
+
+    if (isNewDay) {
       const yesterday = getPreviousDateKey()
       const streakStillValid =
-        parsed.lastActiveDate === yesterday || parsed.lastActiveDate === today
+        !diedFromThirst &&
+        (parsed.lastActiveDate === yesterday || parsed.lastActiveDate === today)
       return {
         ...fallback,
         ...parsed,
@@ -67,8 +121,11 @@ function loadInitialState() {
         todayPracticedPhraseIds: [],
         todayPart5QuestionIds: [],
         todayCompletedPart5Sets: [],
+        activeDates: baseActiveDates,
+        perfectDates: basePerfectDates,
         part5Backfilled: true,
         streakDays: streakStillValid ? parsed.streakDays || 0 : 0,
+        cat: nextCat,
       }
     }
 
@@ -95,11 +152,21 @@ function loadInitialState() {
         ...parsed,
         todayPracticedIds: cleanedWords,
         todayPart5QuestionIds: mergedPart5,
+        activeDates: baseActiveDates,
+        perfectDates: basePerfectDates,
         part5Backfilled: true,
+        cat: nextCat,
       }
     }
 
-    return { ...fallback, ...parsed }
+    return {
+      ...fallback,
+      ...parsed,
+      activeDates: baseActiveDates,
+      perfectDates: basePerfectDates,
+      streakDays: diedFromThirst ? 0 : parsed.streakDays || 0,
+      cat: nextCat,
+    }
   } catch {
     return fallback
   }
@@ -149,9 +216,9 @@ export function useStudyProgress() {
         nextStreak = prev.lastActiveDate === yesterday ? prev.streakDays + 1 : 1
       }
 
-      const nextActiveDates = prev.activeDates.includes(today)
-        ? prev.activeDates
-        : [...prev.activeDates.slice(-13), today]
+      const nextActiveDates = (prev.activeDates || []).includes(today)
+        ? prev.activeDates || []
+        : [...(prev.activeDates || []), today]
 
       const nextWordStatus = status
         ? { ...prev.wordStatus, [wordId]: status }
@@ -226,9 +293,9 @@ export function useStudyProgress() {
         nextStreak = prev.lastActiveDate === yesterday ? prev.streakDays + 1 : 1
       }
 
-      const nextActiveDates = prev.activeDates.includes(today)
-        ? prev.activeDates
-        : [...prev.activeDates.slice(-13), today]
+      const nextActiveDates = (prev.activeDates || []).includes(today)
+        ? prev.activeDates || []
+        : [...(prev.activeDates || []), today]
 
       return {
         ...prev,
@@ -319,6 +386,77 @@ export function useStudyProgress() {
     })
   }, [])
 
+  const waterCat = useCallback(() => {
+    const today = getLocalDateKey()
+    setProgress((prev) => {
+      const cat = prev.cat || createDefaultCat(today)
+      if (!cat.alive) return prev
+      return {
+        ...prev,
+        cat: {
+          ...cat,
+          todayWatered: true,
+          lastWateredDate: today,
+        },
+      }
+    })
+  }, [])
+
+  const feedCat = useCallback((tier) => {
+    const today = getLocalDateKey()
+    setProgress((prev) => {
+      const cat = prev.cat || createDefaultCat(today)
+      if (!cat.alive) return prev
+      const nextPerfectDates =
+        tier >= 3 && !(prev.perfectDates || []).includes(today)
+          ? [...(prev.perfectDates || []), today]
+          : prev.perfectDates || []
+      return {
+        ...prev,
+        perfectDates: nextPerfectDates,
+        cat: {
+          ...cat,
+          todayFedTier: Math.max(cat.todayFedTier || 0, tier),
+        },
+      }
+    })
+  }, [])
+
+  const renameCat = useCallback((nextName) => {
+    const cleaned = (nextName || '').trim().slice(0, 12)
+    if (!cleaned) return
+    const today = getLocalDateKey()
+    setProgress((prev) => ({
+      ...prev,
+      cat: {
+        ...(prev.cat || createDefaultCat(today)),
+        name: cleaned,
+      },
+    }))
+  }, [])
+
+  const adoptNewCat = useCallback((newName) => {
+    const today = getLocalDateKey()
+    const cleaned = (newName || '').trim().slice(0, 12) || '麻糬'
+    setProgress((prev) => ({
+      ...prev,
+      streakDays: 0,
+      lastActiveDate: null,
+      activeDates: [],
+      perfectDates: [],
+      cat: {
+        name: cleaned,
+        adoptedDate: today,
+        lastWateredDate: today,
+        todayWatered: false,
+        todayFedTier: 0,
+        alive: true,
+        diedOnDate: null,
+        generation: (prev.cat?.generation || 1) + 1,
+      },
+    }))
+  }, [])
+
   const resetProgress = useCallback(() => {
     const today = getLocalDateKey()
     setProgress((prev) => ({
@@ -336,7 +474,9 @@ export function useStudyProgress() {
       streakDays: 0,
       lastActiveDate: null,
       activeDates: [],
+      perfectDates: [],
       bestCombo: 0,
+      cat: createDefaultCat(today),
     }))
   }, [])
 
@@ -376,6 +516,21 @@ export function useStudyProgress() {
     }
   })
 
+  const todayKey = getLocalDateKey()
+  const catState = progress.cat || createDefaultCat(todayKey)
+  const hasPracticedToday =
+    todayCount > 0 || todayPhraseCount > 0 || todayPart5QuestionsCount > 0
+  const goalsCompletedCount =
+    (goalReached ? 1 : 0) +
+    (phraseGoalReached ? 1 : 0) +
+    (part5GoalReached ? 1 : 0)
+  const daysSinceWater = catState.todayWatered
+    ? 0
+    : diffDaysBetweenKeys(todayKey, catState.lastWateredDate || todayKey)
+  const daysLeftBeforeCrisis = Math.max(0, 7 - daysSinceWater)
+  const companionDays =
+    diffDaysBetweenKeys(todayKey, catState.adoptedDate || todayKey) + 1
+
   return {
     progress,
     todayCount,
@@ -385,6 +540,12 @@ export function useStudyProgress() {
     todayPart5QuestionsCount,
     todayPart5SetsCount,
     part5GoalReached,
+    hasPracticedToday,
+    goalsCompletedCount,
+    catState,
+    daysSinceWater,
+    daysLeftBeforeCrisis,
+    companionDays,
     masteredCount,
     reviewCount,
     recentSevenDays,
@@ -396,6 +557,10 @@ export function useStudyProgress() {
     setDailyPart5Goal,
     toggleWordReview,
     togglePhraseReview,
+    waterCat,
+    feedCat,
+    renameCat,
+    adoptNewCat,
     resetProgress,
   }
 }
