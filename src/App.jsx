@@ -286,6 +286,14 @@ export default function App() {
           </button>
           <button
             type="button"
+            className={`mode-tab ${mode === 'wordbook' ? 'is-active' : ''}`}
+            onClick={() => setMode('wordbook')}
+          >
+            <List size={16} />
+            單字/片語表
+          </button>
+          <button
+            type="button"
             className={`mode-tab ${mode === 'quiz' ? 'is-active' : ''}`}
             onClick={() => setMode('quiz')}
           >
@@ -294,11 +302,11 @@ export default function App() {
           </button>
           <button
             type="button"
-            className={`mode-tab ${mode === 'wordbook' ? 'is-active' : ''}`}
-            onClick={() => setMode('wordbook')}
+            className={`mode-tab ${mode === 'similar' ? 'is-active' : ''}`}
+            onClick={() => setMode('similar')}
           >
-            <List size={16} />
-            單字/片語表
+            <Shuffle size={16} />
+            相似詞配對
           </button>
           <button
             type="button"
@@ -315,14 +323,6 @@ export default function App() {
           >
             <BookText size={16} />
             Part 6 短文
-          </button>
-          <button
-            type="button"
-            className={`mode-tab ${mode === 'similar' ? 'is-active' : ''}`}
-            onClick={() => setMode('similar')}
-          >
-            <Shuffle size={16} />
-            相似詞配對
           </button>
         </nav>
       </header>
@@ -765,6 +765,9 @@ export default function App() {
                 : [...(progress.customWords || []), ...activeDeck.words]
             }
             filterKey={`${deckId}-${category}-${unit}-${reviewOnly}-${reviewTab}`}
+            wordStatus={progress.wordStatus}
+            todayPracticedIds={progress.todayPracticedIds}
+            todayPracticedPhraseIds={progress.todayPracticedPhraseIds}
             bestCombo={progress.bestCombo}
             onRecordPractice={recordPractice}
             onComboUpdate={updateBestCombo}

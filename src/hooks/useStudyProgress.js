@@ -301,7 +301,8 @@ export function useStudyProgress() {
     }
   }, [progress])
 
-  const recordPractice = useCallback((wordId, status) => {
+  const recordPractice = useCallback((wordId, status, options = {}) => {
+    const { countTowardGoal = true } = options
     const today = getLocalDateKey()
     const yesterday = getPreviousDateKey()
 
@@ -312,6 +313,17 @@ export function useStudyProgress() {
       const currentPart5Qs = isNewDay ? [] : prev.todayPart5QuestionIds || []
       const currentPart6Ps = isNewDay ? [] : prev.todayPart6PassageIds || []
       const currentSets = isNewDay ? [] : prev.todayCompletedPart5Sets || []
+
+      const nextWordStatus = status
+        ? { ...prev.wordStatus, [wordId]: status }
+        : prev.wordStatus
+
+      if (!countTowardGoal) {
+        return {
+          ...prev,
+          wordStatus: nextWordStatus,
+        }
+      }
 
       let nextWords = currentWords
       let nextPhrases = currentPhrases
@@ -343,10 +355,6 @@ export function useStudyProgress() {
       const nextActiveDates = (prev.activeDates || []).includes(today)
         ? prev.activeDates || []
         : [...(prev.activeDates || []), today]
-
-      const nextWordStatus = status
-        ? { ...prev.wordStatus, [wordId]: status }
-        : prev.wordStatus
 
       const nextBestStreak = Math.max(prev.bestStreakDays || 0, nextStreak)
       const nextDailyLogs = {
