@@ -481,10 +481,10 @@
   },
   {
     "id": "prepedu-phr-33",
-    "word": "clock in klɑk ɪnklɑk aʊt/",
+    "word": "clock in / clock out",
     "order": 33,
     "unit": 1,
-    "phonetic": "/ clock out/",
+    "phonetic": "/klɑk ɪn/ /klɑk aʊt/",
     "partOfSpeech": "phr.",
     "meaning": "打卡上班／下班",
     "category": "business",
@@ -586,10 +586,10 @@
   },
   {
     "id": "prepedu-phr-40",
-    "word": "catch up (onkætʃ ʌp/",
+    "word": "catch up (on/with)",
     "order": 40,
     "unit": 1,
-    "phonetic": "/with)/",
+    "phonetic": "/kætʃ ʌp/",
     "partOfSpeech": "phr.",
     "meaning": "趕上",
     "category": "business",
@@ -900,24 +900,9 @@
     "source": "prepedu"
   },
   {
-    "id": "prepedu-phr-61",
-    "word": "慣用語 & 發音",
-    "order": 61,
-    "unit": 2,
-    "phonetic": "",
-    "partOfSpeech": "phr.",
-    "meaning": "字面意思 → 實際意思",
-    "category": "finance",
-    "example": "例句",
-    "exampleZh": "",
-    "tip": "使用時機",
-    "isPhrase": true,
-    "source": "prepedu"
-  },
-  {
     "id": "prepedu-phr-62",
     "word": "on the fence",
-    "order": 62,
+    "order": 61,
     "unit": 2,
     "phonetic": "/ɑn ðə fɛns/",
     "partOfSpeech": "phr.",
@@ -932,7 +917,7 @@
   {
     "id": "prepedu-phr-63",
     "word": "call the shots",
-    "order": 63,
+    "order": 62,
     "unit": 2,
     "phonetic": "/kɔl ðə ʃɑts/",
     "partOfSpeech": "phr.",
@@ -947,7 +932,7 @@
   {
     "id": "prepedu-phr-64",
     "word": "back to the drawing board",
-    "order": 64,
+    "order": 63,
     "unit": 2,
     "phonetic": "/bæk tu ðə ˈdrɔɪŋ bɔrd/",
     "partOfSpeech": "phr.",
@@ -962,7 +947,7 @@
   {
     "id": "prepedu-phr-65",
     "word": "cut to the chase",
-    "order": 65,
+    "order": 64,
     "unit": 2,
     "phonetic": "/kʌt tu ðə tʃeɪs/",
     "partOfSpeech": "phr.",
@@ -977,7 +962,7 @@
   {
     "id": "prepedu-phr-66",
     "word": "ahead of the curve",
-    "order": 66,
+    "order": 65,
     "unit": 2,
     "phonetic": "/əˈhɛd əv ðə kɝv/",
     "partOfSpeech": "phr.",
@@ -992,7 +977,7 @@
   {
     "id": "prepedu-phr-67",
     "word": "a level playing field",
-    "order": 67,
+    "order": 66,
     "unit": 2,
     "phonetic": "/ə ˈlɛvəl ˈpleɪɪŋ fild/",
     "partOfSpeech": "phr.",
@@ -1007,7 +992,7 @@
   {
     "id": "prepedu-phr-68",
     "word": "corner the market",
-    "order": 68,
+    "order": 67,
     "unit": 2,
     "phonetic": "/ˈkɔrnɚ ðə ˈmɑrkɪt/",
     "partOfSpeech": "phr.",
@@ -1022,7 +1007,7 @@
   {
     "id": "prepedu-phr-69",
     "word": "move the needle",
-    "order": 69,
+    "order": 68,
     "unit": 2,
     "phonetic": "/muv ðə ˈnidəl/",
     "partOfSpeech": "phr.",
@@ -1037,7 +1022,7 @@
   {
     "id": "prepedu-phr-70",
     "word": "the bottom line",
-    "order": 70,
+    "order": 69,
     "unit": 2,
     "phonetic": "/ðə ˈbɑtəm laɪn/",
     "partOfSpeech": "phr.",
@@ -1052,7 +1037,7 @@
   {
     "id": "prepedu-phr-71",
     "word": "break even",
-    "order": 71,
+    "order": 70,
     "unit": 2,
     "phonetic": "/breɪk ˈivən/",
     "partOfSpeech": "phr.",
@@ -1067,7 +1052,7 @@
   {
     "id": "prepedu-phr-72",
     "word": "in the red",
-    "order": 72,
+    "order": 71,
     "unit": 2,
     "phonetic": "/ɪn ðə rɛd/",
     "partOfSpeech": "phr.",
@@ -1082,7 +1067,7 @@
   {
     "id": "prepedu-phr-73",
     "word": "cash cow",
-    "order": 73,
+    "order": 72,
     "unit": 2,
     "phonetic": "/kæʃ kaʊ/",
     "partOfSpeech": "phr.",
