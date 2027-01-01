@@ -1,6 +1,7 @@
 import { useState, useEffect, useCallback } from 'react'
 import {
   Volume2,
+  Turtle,
   Flame,
   CheckCircle2,
   XCircle,
@@ -336,14 +337,26 @@ export function QuizStage({
             <span className="pos-label">{target.partOfSpeech}</span>
             {target.phonetic && <span>{target.phonetic}</span>}
           </div>
-          <button
-            type="button"
-            className="audio-btn"
-            onClick={() => speakEnglish(target.word)}
-          >
-            <Volume2 size={17} />
-            聽發音作答
-          </button>
+          <div className="audio-btn-group">
+            <button
+              type="button"
+              className="audio-btn"
+              onClick={() => speakEnglish(target.word)}
+            >
+              <Volume2 size={17} />
+              聽發音作答
+            </button>
+            <button
+              type="button"
+              className="audio-btn is-slow"
+              aria-label="慢速發音"
+              title="慢速發音 (0.65x)"
+              onClick={() => speakEnglish(target.word, 0.65)}
+            >
+              <Turtle size={17} />
+              慢速
+            </button>
+          </div>
         </div>
 
         <div className="quiz-options">

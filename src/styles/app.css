@@ -1112,6 +1112,14 @@
   font-weight: 500;
 }
 
+.audio-btn-group {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
 .audio-btn {
   display: inline-flex;
   align-items: center;
@@ -1132,6 +1140,16 @@
   background-color: var(--color-paper-hover);
   border-color: var(--color-accent);
   color: var(--color-accent);
+}
+
+.audio-btn.is-slow {
+  padding: 8px 13px;
+  color: var(--color-ink-2);
+}
+
+.audio-btn.is-slow:hover {
+  border-color: var(--color-ok);
+  color: var(--color-ok);
 }
 
 .front-example-box {

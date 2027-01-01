@@ -1,6 +1,7 @@
 import { useState, useEffect, useCallback } from 'react'
 import {
   Volume2,
+  Turtle,
   RotateCw,
   ChevronLeft,
   ChevronRight,
@@ -169,17 +170,32 @@ export function FlashcardStage({
                 <span className="pos-label">{current.partOfSpeech}</span>
                 {current.phonetic && <span>{current.phonetic}</span>}
               </div>
-              <button
-                type="button"
-                className="audio-btn"
-                onClick={(e) => {
-                  e.stopPropagation()
-                  speakEnglish(current.word)
-                }}
-              >
-                <Volume2 size={17} />
-                聆聽發音
-              </button>
+              <div className="audio-btn-group">
+                <button
+                  type="button"
+                  className="audio-btn"
+                  onClick={(e) => {
+                    e.stopPropagation()
+                    speakEnglish(current.word)
+                  }}
+                >
+                  <Volume2 size={17} />
+                  聆聽發音
+                </button>
+                <button
+                  type="button"
+                  className="audio-btn is-slow"
+                  aria-label="慢速發音"
+                  title="慢速發音 (0.65x)"
+                  onClick={(e) => {
+                    e.stopPropagation()
+                    speakEnglish(current.word, 0.65)
+                  }}
+                >
+                  <Turtle size={17} />
+                  慢速
+                </button>
+              </div>
 
               {current.example && (
                 <div className="front-example-box">
@@ -208,17 +224,32 @@ export function FlashcardStage({
                   </div>
                   <div className="back-meaning-main">{current.meaning}</div>
                 </div>
-                <button
-                  type="button"
-                  className="audio-btn"
-                  onClick={(e) => {
-                    e.stopPropagation()
-                    speakEnglish(current.word)
-                  }}
-                >
-                  <Volume2 size={16} />
-                  單字發音
-                </button>
+                <div className="audio-btn-group">
+                  <button
+                    type="button"
+                    className="audio-btn"
+                    onClick={(e) => {
+                      e.stopPropagation()
+                      speakEnglish(current.word)
+                    }}
+                  >
+                    <Volume2 size={16} />
+                    單字發音
+                  </button>
+                  <button
+                    type="button"
+                    className="audio-btn is-slow"
+                    aria-label="慢速發音"
+                    title="慢速發音 (0.65x)"
+                    onClick={(e) => {
+                      e.stopPropagation()
+                      speakEnglish(current.word, 0.65)
+                    }}
+                  >
+                    <Turtle size={16} />
+                    慢速
+                  </button>
+                </div>
               </div>
 
               <div className="example-section">
