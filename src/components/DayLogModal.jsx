@@ -86,10 +86,11 @@ export function DayLogModal({
 
   const wordGoal = log?.wordGoal || 10
   const phraseGoal = log?.phraseGoal || 5
-  const rawP5 = log?.part5Goal || 15
-  const part5Goal = rawP5 <= 10 ? Math.round(rawP5 * 30) : rawP5
-  const rawP6 = log?.part6Goal || 2
-  const part6Goal = rawP6 <= 1.5 && rawP6 % 1 !== 0 ? Math.round(rawP6 * 4) : rawP6
+  const rawP5 = log?.part5Goal ?? 15
+  const part5Goal = rawP5 > 0 && rawP5 <= 10 ? Math.round(rawP5 * 30) : rawP5
+  const rawP6 = log?.part6Goal ?? 2
+  const part6Goal =
+    rawP6 > 0 && rawP6 <= 1.5 && rawP6 % 1 !== 0 ? Math.round(rawP6 * 4) : rawP6
   const wordCount = (log?.wordIds || []).length
   const phraseCount = (log?.phraseIds || []).length
   const part5QCount = (log?.part5Ids || []).length
@@ -200,22 +201,33 @@ export function DayLogModal({
                     <span className="goal-bar-name">Part 5</span>
                     <span
                       className={`daily-goal-count ${
-                        part5QCount >= part5Goal ? 'is-done' : ''
+                        part5Goal === 0
+                          ? 'is-rest'
+                          : part5QCount >= part5Goal
+                            ? 'is-done'
+                            : ''
                       }`}
                     >
-                      {part5QCount}/{part5Goal} 題
+                      {part5Goal === 0
+                        ? part5QCount > 0
+                          ? `額外練習 ${part5QCount} 題`
+                          : '當日休息'
+                        : `${part5QCount}/${part5Goal} 題`}
                     </span>
                   </div>
                   <div className="progress-track">
                     <div
                       className={`progress-fill ${
-                        part5QCount >= part5Goal ? 'is-done' : ''
+                        part5Goal > 0 && part5QCount >= part5Goal
+                          ? 'is-done'
+                          : ''
                       }`}
                       style={{
-                        transform: `scaleX(${Math.min(
-                          1,
-                          part5QCount / part5Goal
-                        )})`,
+                        transform: `scaleX(${
+                          part5Goal > 0
+                            ? Math.min(1, part5QCount / part5Goal)
+                            : 0
+                        })`,
                       }}
                     />
                   </div>
@@ -226,22 +238,33 @@ export function DayLogModal({
                     <span className="goal-bar-name">Part 6</span>
                     <span
                       className={`daily-goal-count ${
-                        part6PCount >= part6Goal ? 'is-done' : ''
+                        part6Goal === 0
+                          ? 'is-rest'
+                          : part6PCount >= part6Goal
+                            ? 'is-done'
+                            : ''
                       }`}
                     >
-                      {part6PCount}/{part6Goal} 篇
+                      {part6Goal === 0
+                        ? part6PCount > 0
+                          ? `額外練習 ${part6PCount} 篇`
+                          : '當日休息'
+                        : `${part6PCount}/${part6Goal} 篇`}
                     </span>
                   </div>
                   <div className="progress-track">
                     <div
                       className={`progress-fill ${
-                        part6PCount >= part6Goal ? 'is-done' : ''
+                        part6Goal > 0 && part6PCount >= part6Goal
+                          ? 'is-done'
+                          : ''
                       }`}
                       style={{
-                        transform: `scaleX(${Math.min(
-                          1,
-                          part6PCount / part6Goal
-                        )})`,
+                        transform: `scaleX(${
+                          part6Goal > 0
+                            ? Math.min(1, part6PCount / part6Goal)
+                            : 0
+                        })`,
                       }}
                     />
                   </div>

@@ -415,7 +415,7 @@ export function useStudyProgress() {
   const setDailyPart5Goal = useCallback((nextGoal) => {
     const parsed = Math.round(Number(nextGoal))
     if (!Number.isFinite(parsed)) return
-    const clamped = Math.min(120, Math.max(1, parsed))
+    const clamped = Math.min(120, Math.max(0, parsed))
     const today = getLocalDateKey()
     setProgress((prev) => ({
       ...prev,
@@ -431,7 +431,7 @@ export function useStudyProgress() {
   const setDailyPart6Goal = useCallback((nextGoal) => {
     const parsed = Math.round(Number(nextGoal))
     if (!Number.isFinite(parsed)) return
-    const clamped = Math.min(12, Math.max(1, parsed))
+    const clamped = Math.min(12, Math.max(0, parsed))
     const today = getLocalDateKey()
     setProgress((prev) => ({
       ...prev,
@@ -693,12 +693,21 @@ export function useStudyProgress() {
     (progress.todayPart5QuestionIds || []).length,
     (progress.todayCompletedPart5Sets || []).length * 30
   )
-  const dailyPart5GoalValue = progress.dailyPart5Goal || DEFAULT_DAILY_PART5_GOAL
-  const part5GoalReached = todayPart5QuestionsCount >= dailyPart5GoalValue
+  const dailyPart5GoalValue =
+    progress.dailyPart5Goal ?? DEFAULT_DAILY_PART5_GOAL
+  const part5GoalReached =
+    dailyPart5GoalValue > 0 && todayPart5QuestionsCount >= dailyPart5GoalValue
 
   const todayPart6PassagesCount = (progress.todayPart6PassageIds || []).length
-  const dailyPart6GoalValue = progress.dailyPart6Goal || DEFAULT_DAILY_PART6_GOAL
-  const part6GoalReached = todayPart6PassagesCount >= dailyPart6GoalValue
+  const dailyPart6GoalValue =
+    progress.dailyPart6Goal ?? DEFAULT_DAILY_PART6_GOAL
+  const part6GoalReached =
+    dailyPart6GoalValue > 0 && todayPart6PassagesCount >= dailyPart6GoalValue
+
+  const activeGoalsTotal =
+    2 +
+    (dailyPart5GoalValue > 0 ? 1 : 0) +
+    (dailyPart6GoalValue > 0 ? 1 : 0)
 
   const masteredCount = Object.values(progress.wordStatus).filter(
     (s) => s === 'mastered'
@@ -753,6 +762,7 @@ export function useStudyProgress() {
     part6GoalReached,
     hasPracticedToday,
     goalsCompletedCount,
+    activeGoalsTotal,
     catState,
     daysSinceWater,
     daysLeftBeforeCrisis,

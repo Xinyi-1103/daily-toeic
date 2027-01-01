@@ -140,6 +140,11 @@
   color: var(--color-ok);
 }
 
+.daily-goal-count.is-rest {
+  color: var(--color-muted);
+  font-size: 0.85rem;
+}
+
 .goal-edit-btn {
   display: inline-flex;
   align-items: center;

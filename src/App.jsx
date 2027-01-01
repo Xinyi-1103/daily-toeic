@@ -83,6 +83,7 @@ export default function App() {
     part6GoalReached,
     hasPracticedToday,
     goalsCompletedCount,
+    activeGoalsTotal,
     catState,
     daysSinceWater,
     daysLeftBeforeCrisis,
@@ -153,8 +154,8 @@ export default function App() {
   const openGoalEditor = () => {
     setGoalDraft(String(progress.dailyGoal))
     setPhraseGoalDraft(String(progress.dailyPhraseGoal || 5))
-    setPart5GoalDraft(String(progress.dailyPart5Goal || 15))
-    setPart6GoalDraft(String(progress.dailyPart6Goal || 2))
+    setPart5GoalDraft(String(progress.dailyPart5Goal ?? 15))
+    setPart6GoalDraft(String(progress.dailyPart6Goal ?? 2))
     setEditingGoal((prev) => !prev)
   }
 
@@ -253,12 +254,14 @@ export default function App() {
   const progressRatio = Math.min(1, todayCount / progress.dailyGoal)
   const phraseGoal = progress.dailyPhraseGoal || 5
   const phraseProgressRatio = Math.min(1, todayPhraseCount / phraseGoal)
-  const part5Goal = progress.dailyPart5Goal || 15
-  const part5ProgressRatio = Math.min(1, todayPart5QuestionsCount / part5Goal)
-  const part6Goal = progress.dailyPart6Goal || 2
-  const part6ProgressRatio = Math.min(1, todayPart6PassagesCount / part6Goal)
+  const part5Goal = progress.dailyPart5Goal ?? 15
+  const part5ProgressRatio =
+    part5Goal > 0 ? Math.min(1, todayPart5QuestionsCount / part5Goal) : 0
+  const part6Goal = progress.dailyPart6Goal ?? 2
+  const part6ProgressRatio =
+    part6Goal > 0 ? Math.min(1, todayPart6PassagesCount / part6Goal) : 0
   const allGoalsReached =
-    goalReached && phraseGoalReached && part5GoalReached && part6GoalReached
+    activeGoalsTotal > 0 && goalsCompletedCount >= activeGoalsTotal
 
   return (
     <div className="app-shell">
@@ -331,7 +334,11 @@ export default function App() {
         <div className="daily-goal-block">
           <div className="daily-goal-head">
             <span className="daily-goal-label">
-              {allGoalsReached ? '今日四項目標已全部達成' : '今日學習目標'}
+              {allGoalsReached
+                ? activeGoalsTotal === 4
+                  ? '今日四項目標已全部達成'
+                  : `今日 ${activeGoalsTotal} 項目標已全部達成`
+                : '今日學習目標'}
             </span>
             <div className="daily-goal-right">
               <button
@@ -409,9 +416,19 @@ export default function App() {
               <div className="goal-bar-row">
                 <span className="goal-bar-name">Part 5</span>
                 <span
-                  className={`daily-goal-count ${part5GoalReached ? 'is-done' : ''}`}
+                  className={`daily-goal-count ${
+                    part5Goal === 0
+                      ? 'is-rest'
+                      : part5GoalReached
+                        ? 'is-done'
+                        : ''
+                  }`}
                 >
-                  {todayPart5QuestionsCount}/{part5Goal} 題
+                  {part5Goal === 0
+                    ? todayPart5QuestionsCount > 0
+                      ? `額外練習 ${todayPart5QuestionsCount} 題`
+                      : '今日休息'
+                    : `${todayPart5QuestionsCount}/${part5Goal} 題`}
                 </span>
               </div>
               <div
@@ -433,9 +450,19 @@ export default function App() {
               <div className="goal-bar-row">
                 <span className="goal-bar-name">Part 6</span>
                 <span
-                  className={`daily-goal-count ${part6GoalReached ? 'is-done' : ''}`}
+                  className={`daily-goal-count ${
+                    part6Goal === 0
+                      ? 'is-rest'
+                      : part6GoalReached
+                        ? 'is-done'
+                        : ''
+                  }`}
                 >
-                  {todayPart6PassagesCount}/{part6Goal} 篇
+                  {part6Goal === 0
+                    ? todayPart6PassagesCount > 0
+                      ? `額外練習 ${todayPart6PassagesCount} 篇`
+                      : '今日休息'
+                    : `${todayPart6PassagesCount}/${part6Goal} 篇`}
                 </span>
               </div>
               <div
@@ -532,7 +559,7 @@ export default function App() {
               <div className="goal-editor-row">
                 <span className="goal-editor-label">每日 Part 5</span>
                 <div className="goal-presets">
-                  {[15, 30, 45, 60].map((num) => (
+                  {[0, 15, 30, 45, 60].map((num) => (
                     <button
                       key={num}
                       type="button"
@@ -554,7 +581,7 @@ export default function App() {
                 >
                   <input
                     type="number"
-                    min={1}
+                    min={0}
                     max={120}
                     className="goal-input"
                     value={part5GoalDraft}
@@ -570,7 +597,7 @@ export default function App() {
               <div className="goal-editor-row">
                 <span className="goal-editor-label">每日 Part 6</span>
                 <div className="goal-presets">
-                  {[2, 4, 6, 8].map((num) => (
+                  {[0, 2, 4, 6, 8].map((num) => (
                     <button
                       key={num}
                       type="button"
@@ -592,7 +619,7 @@ export default function App() {
                 >
                   <input
                     type="number"
-                    min={1}
+                    min={0}
                     max={12}
                     className="goal-input"
                     value={part6GoalDraft}
@@ -629,6 +656,7 @@ export default function App() {
         catState={catState}
         hasPracticedToday={hasPracticedToday}
         goalsCompletedCount={goalsCompletedCount}
+        activeGoalsTotal={activeGoalsTotal}
         daysSinceWater={daysSinceWater}
         daysLeftBeforeCrisis={daysLeftBeforeCrisis}
         companionDays={companionDays}

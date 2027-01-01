@@ -225,6 +225,7 @@ export function CatCompanion({
   catState,
   hasPracticedToday,
   goalsCompletedCount,
+  activeGoalsTotal = 4,
   daysSinceWater,
   daysLeftBeforeCrisis,
   companionDays,
@@ -307,6 +308,11 @@ export function CatCompanion({
 
   const fedTier = catState.todayFedTier || 0
   const isPlayingWand = wandSeconds > 0
+  const allGoalsDone =
+    activeGoalsTotal > 0 && goalsCompletedCount >= activeGoalsTotal
+  const cannedReq = Math.min(2, activeGoalsTotal)
+  const pureeReq = Math.min(3, activeGoalsTotal)
+
   let mood = 'waiting'
   let message = '今天還沒喝水喔！完成任一題練習即可幫我倒水。'
 
@@ -315,19 +321,20 @@ export function CatCompanion({
     message = `正在開心地追著逗貓棒玩耍！（剩餘 ${formatWandTime(wandSeconds)}）`
   } else if (catState.todayPlayedWand) {
     mood = 'puree'
-    message = '今日四項目標全破關，還玩了 3 分鐘逗貓棒超開心！'
+    message = `今日 ${activeGoalsTotal} 項目標全破關，還玩了 3 分鐘逗貓棒超開心！`
   } else if (fedTier >= 3) {
     mood = 'puree'
-    message =
-      goalsCompletedCount >= 4
-        ? '四項目標全達標！可以點「玩逗貓棒」陪我玩 3 分鐘喔！'
-        : '吃到最愛的肉泥超幸福！達成全部 4 項目標還能解鎖 3 分鐘逗貓棒。'
+    message = allGoalsDone
+      ? `${activeGoalsTotal} 項目標全達標！可以點「玩逗貓棒」陪我玩 3 分鐘喔！`
+      : `吃到最愛的肉泥超幸福！達成全部 ${activeGoalsTotal} 項目標還能解鎖 3 分鐘逗貓棒。`
   } else if (fedTier === 2) {
     mood = 'canned'
-    message = '罐頭好好吃！再完成第 3 項目標就能解鎖肉泥。'
+    message = allGoalsDone
+      ? '罐頭好好吃！今天已全數達標，可以接著餵肉泥跟玩逗貓棒囉！'
+      : `罐頭好好吃！再完成第 ${pureeReq} 項目標就能解鎖肉泥。`
   } else if (fedTier === 1) {
     mood = 'kibble'
-    message = '嚼乾糧補充體力中！完成 2 項目標可以升級罐頭。'
+    message = `嚼乾糧補充體力中！完成 ${cannedReq} 項目標可以升級罐頭。`
   } else if (catState.todayWatered) {
     mood = 'watered'
     message = '喝飽水了！完成每日目標就能解鎖乾糧、罐頭、肉泥與逗貓棒。'
@@ -341,9 +348,9 @@ export function CatCompanion({
 
   const canWater = hasPracticedToday && !catState.todayWatered
   const canKibble = goalsCompletedCount >= 1 && fedTier < 1
-  const canCanned = goalsCompletedCount >= 2 && fedTier < 2
-  const canPuree = goalsCompletedCount >= 3 && fedTier < 3
-  const canWand = goalsCompletedCount >= 4 && !isPlayingWand
+  const canCanned = (goalsCompletedCount >= 2 || allGoalsDone) && fedTier < 2
+  const canPuree = (goalsCompletedCount >= 3 || allGoalsDone) && fedTier < 3
+  const canWand = allGoalsDone && !isPlayingWand
 
   return (
     <section className="cat-card" aria-label="伴讀小貓任務">
@@ -446,11 +453,11 @@ export function CatCompanion({
               fedTier >= 2 ? 'is-done' : canCanned ? 'is-ready' : ''
             }`}
             onClick={() => onFeed(2)}
-            title="完成 2 項每日目標即可餵罐頭"
+            title={`完成 ${cannedReq} 項每日目標即可餵罐頭`}
           >
             <Package size={15} />
             <span>{fedTier >= 2 ? '已吃罐頭' : '餵罐頭'}</span>
-            <small>2 項目標</small>
+            <small>{cannedReq} 項目標</small>
           </button>
 
           <button
@@ -460,11 +467,15 @@ export function CatCompanion({
               fedTier >= 3 ? 'is-done' : canPuree ? 'is-ready' : ''
             }`}
             onClick={() => onFeed(3)}
-            title="完成 3 項每日目標即可餵肉泥"
+            title={`完成 ${pureeReq} 項每日目標即可餵肉泥`}
           >
             <Sparkles size={15} />
             <span>{fedTier >= 3 ? '已吃肉泥' : '餵肉泥'}</span>
-            <small>3 項目標</small>
+            <small>
+              {pureeReq === activeGoalsTotal && activeGoalsTotal < 4
+                ? `${activeGoalsTotal} 項全滿`
+                : `${pureeReq} 項目標`}
+            </small>
           </button>
 
           <button
@@ -480,7 +491,7 @@ export function CatCompanion({
                     : ''
             }`}
             onClick={handleStartWand}
-            title="4 項每日目標全達成即可玩 3 分鐘逗貓棒"
+            title={`${activeGoalsTotal} 項每日目標全達成即可玩 3 分鐘逗貓棒`}
           >
             <Wand2 size={15} />
             <span>
@@ -490,7 +501,7 @@ export function CatCompanion({
                   ? '再玩逗貓棒'
                   : '逗貓棒'}
             </span>
-            <small>4 項全滿</small>
+            <small>{activeGoalsTotal} 項全滿</small>
           </button>
         </div>
       </div>
