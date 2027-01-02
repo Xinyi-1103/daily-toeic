@@ -55,11 +55,12 @@ export function WordbookList({ words, wordStatus }) {
                     <div className="word-row-title">
                       <span className="word-row-en">{item.word}</span>
                       <span className="pos-label">{item.partOfSpeech}</span>
-                      {item.isPhrase && (
-                        <span className="tag-badge is-bsl">重點片語</span>
-                      )}
-                      {item.isCustom && (
-                        <span className="tag-badge is-bsl">Part 5 新創</span>
+                      {item.isCustom ? (
+                        <span className="tag-badge is-bsl">錯題新增</span>
+                      ) : (
+                        item.isPhrase && (
+                          <span className="tag-badge is-bsl">重點片語</span>
+                        )
                       )}
                       {item.order && (
                         <span className="tag-badge is-bsl">#{item.order}</span>

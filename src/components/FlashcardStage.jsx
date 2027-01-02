@@ -12,6 +12,7 @@ import {
 import { speakEnglish } from '../utils/speech'
 
 const CATEGORY_LABELS = {
+  custom: '錯題新增',
   business: '商務經營',
   finance: '財務金融',
   workplace: '職場管理',
@@ -134,10 +135,10 @@ export function FlashcardStage({
         >
           <div className="card-meta-row">
             <div className="meta-badges">
-              {current.isPhrase ? (
+              {current.isCustom ? (
+                <span className="tag-badge is-bsl">錯題新增</span>
+              ) : current.isPhrase ? (
                 <span className="tag-badge is-bsl">重點片語</span>
-              ) : current.isCustom ? (
-                <span className="tag-badge is-bsl">Part 5 新創</span>
               ) : current.order ? (
                 <span className="tag-badge is-bsl">#{current.order}</span>
               ) : (

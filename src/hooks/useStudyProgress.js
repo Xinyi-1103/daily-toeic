@@ -503,7 +503,9 @@ export function useStudyProgress() {
               meaning: wordEntry.meaning,
               example: wordEntry.example || '',
               exampleZh: wordEntry.exampleZh || '',
-              tip: wordEntry.tip || '由 Part 5 單句填空新增的自訂單字卡',
+              tip: wordEntry.tip || '由錯題練習新增的自訂單字卡',
+              category: 'custom',
+              unit: 0,
               isCustom: true,
             },
             ...nextCustomWords,
@@ -522,9 +524,10 @@ export function useStudyProgress() {
   const togglePhraseReview = useCallback((phraseEntry) => {
     setProgress((prev) => {
       const list = prev.reviewPhrases || []
+      const currentlyReview = prev.wordStatus[phraseEntry.id] === 'review'
       const exists = list.some((p) => p.id === phraseEntry.id)
       const nextList = exists
-        ? list.filter((p) => p.id !== phraseEntry.id)
+        ? list
         : [
             {
               id: phraseEntry.id,
@@ -533,14 +536,17 @@ export function useStudyProgress() {
               meaning: phraseEntry.meaning,
               example: phraseEntry.example || '',
               exampleZh: phraseEntry.exampleZh || '',
-              tip: 'Part 5 高頻多益片語',
+              tip: phraseEntry.tip || '由錯題練習新增的多益高頻片語',
+              category: 'custom',
+              unit: 0,
               isPhrase: true,
+              isCustom: true,
             },
             ...list,
           ]
 
       const nextStatus = { ...prev.wordStatus }
-      if (exists) {
+      if (currentlyReview) {
         delete nextStatus[phraseEntry.id]
       } else {
         nextStatus[phraseEntry.id] = 'review'

@@ -55,22 +55,6 @@ export default function App() {
   const [syncState, setSyncState] = useState('idle') // 'idle' | 'syncing' | 'synced'
   const firstRenderRef = useRef(true)
 
-  const activeDeck = useMemo(
-    () => VOCAB_DECKS.find((d) => d.id === deckId) || VOCAB_DECKS[0],
-    [deckId]
-  )
-
-  const deckUnits = useMemo(
-    () => getDeckUnits(activeDeck.words),
-    [activeDeck]
-  )
-
-  const handleDeckChange = (nextDeckId) => {
-    setDeckId(nextDeckId)
-    setCategory('all')
-    setUnit('all')
-  }
-
   const {
     progress,
     todayCount,
@@ -110,6 +94,61 @@ export default function App() {
       VOCAB_DECKS.filter((d) => !d.isPhraseDeck).flatMap((d) => d.words),
     []
   )
+
+  const extraCustomWords = useMemo(() => {
+    const baseSet = new Set(allLibraryWords.map((w) => w.word.toLowerCase()))
+    return (progress.customWords || [])
+      .filter((w) => w?.word && !baseSet.has(w.word.toLowerCase()))
+      .map((w) => ({
+        ...w,
+        category: 'custom',
+        unit: 0,
+        isCustom: true,
+      }))
+  }, [allLibraryWords, progress.customWords])
+
+  const extraCustomPhrases = useMemo(() => {
+    const baseSet = new Set(ALL_PHRASE_ITEMS.map((p) => p.word.toLowerCase()))
+    return (progress.reviewPhrases || [])
+      .filter((p) => p?.word && !baseSet.has(p.word.toLowerCase()))
+      .map((p) => ({
+        ...p,
+        category: 'custom',
+        unit: 0,
+        isPhrase: true,
+        isCustom: true,
+      }))
+  }, [progress.reviewPhrases])
+
+  const decks = useMemo(
+    () =>
+      VOCAB_DECKS.map((deck) => {
+        if (deck.id === 'bsl-tsl' && extraCustomWords.length > 0) {
+          return { ...deck, words: [...extraCustomWords, ...deck.words] }
+        }
+        if (deck.id === 'phrases-extra' && extraCustomPhrases.length > 0) {
+          return { ...deck, words: [...extraCustomPhrases, ...deck.words] }
+        }
+        return deck
+      }),
+    [extraCustomWords, extraCustomPhrases]
+  )
+
+  const activeDeck = useMemo(
+    () => decks.find((d) => d.id === deckId) || decks[0],
+    [decks, deckId]
+  )
+
+  const deckUnits = useMemo(
+    () => getDeckUnits(activeDeck.words),
+    [activeDeck]
+  )
+
+  const handleDeckChange = (nextDeckId) => {
+    setDeckId(nextDeckId)
+    setCategory('all')
+    setUnit('all')
+  }
 
   const allItemsMap = useMemo(() => {
     const map = new Map()
@@ -238,7 +277,7 @@ export default function App() {
     }
     return activeDeck.words.filter((item) => {
       const matchFilter = matchesDeckFilter(activeDeck, item, category)
-      const matchUnit = unit === 'all' || item.unit === Number(unit)
+      const matchUnit = unit === 'all' || (item.unit ?? 1) === Number(unit)
       return matchFilter && matchUnit
     })
   }, [
@@ -273,7 +312,8 @@ export default function App() {
           <div>
             <h1 className="brand-title">Daily TOEIC</h1>
             <p className="brand-sub">
-              {TOTAL_UNIQUE_WORDS.toLocaleString()} 單字 · {ALL_PHRASE_ITEMS.length} 片語 · Part 5 / 6
+              {(TOTAL_UNIQUE_WORDS + extraCustomWords.length).toLocaleString()} 單字 ·{' '}
+              {ALL_PHRASE_ITEMS.length + extraCustomPhrases.length} 片語 · Part 5 / 6
             </p>
           </div>
         </div>
@@ -670,7 +710,7 @@ export default function App() {
       {mode !== 'part5' && mode !== 'part6' && mode !== 'similar' && (
         <>
           <div className="deck-switcher" role="tablist" aria-label="單字與片語庫選擇">
-            {VOCAB_DECKS.map((deck) => {
+            {decks.map((deck) => {
               const masteredInDeck = deck.words.filter(
                 (w) => progress.wordStatus[w.id] === 'mastered'
               ).length

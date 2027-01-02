@@ -53,6 +53,7 @@ export const VOCAB_DECKS = [
     filterType: 'category',
     filters: [
       { id: 'all', label: '全部主題' },
+      { id: 'custom', label: '錯題新增' },
       { id: 'business', label: '商務經營' },
       { id: 'finance', label: '財務金融' },
       { id: 'workplace', label: '職場管理' },
@@ -62,7 +63,7 @@ export const VOCAB_DECKS = [
   {
     id: 'phrases-prepedu',
     label: '必考片語',
-    shortLabel: '必考片語 73',
+    shortLabel: '必考片語 72',
     unitNoun: '組',
     isPhraseDeck: true,
     words: prepeduPhrases,
@@ -85,6 +86,7 @@ export const VOCAB_DECKS = [
     filterType: 'category',
     filters: [
       { id: 'all', label: '全部主題' },
+      { id: 'custom', label: '錯題新增' },
       { id: 'business', label: '商務經營' },
       { id: 'finance', label: '財務金融' },
       { id: 'workplace', label: '職場管理' },
@@ -105,19 +107,28 @@ export function matchesDeckFilter(deck, item, filterId) {
 }
 
 export function getDeckUnits(words) {
-  const maxUnit = words.reduce((max, w) => Math.max(max, w.unit || 1), 1)
-  return Array.from({ length: maxUnit }, (_, idx) => {
-    const unitNum = idx + 1
+  const units = []
+  const customWords = words.filter((w) => w.unit === 0)
+  if (customWords.length > 0) {
+    units.push({
+      id: 0,
+      label: `錯題新增（${customWords.length} 筆）`,
+    })
+  }
+  const maxUnit = words.reduce((max, w) => Math.max(max, w.unit || 0), 0)
+  for (let unitNum = 1; unitNum <= maxUnit; unitNum += 1) {
     const unitWords = words.filter((w) => w.unit === unitNum)
+    if (unitWords.length === 0) continue
     const first = unitWords[0]
     const last = unitWords[unitWords.length - 1]
     const rangeHint =
       first?.order && last?.order
         ? `#${first.order}–${last.order}`
         : `${unitWords.length} 筆`
-    return {
+    units.push({
       id: unitNum,
       label: `Unit ${unitNum}（${rangeHint}）`,
-    }
-  })
+    })
+  }
+  return units
 }

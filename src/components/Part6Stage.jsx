@@ -110,8 +110,13 @@ export function Part6Stage({
   }, [allLibraryWords])
 
   const savedPhraseIds = useMemo(
-    () => new Set((reviewPhrases || []).map((p) => p.id)),
-    [reviewPhrases]
+    () =>
+      new Set(
+        (reviewPhrases || [])
+          .filter((p) => wordStatus[p.id] === 'review')
+          .map((p) => p.id)
+      ),
+    [reviewPhrases, wordStatus]
   )
 
   const setPassageIndex = useCallback(

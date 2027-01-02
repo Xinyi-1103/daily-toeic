@@ -108,8 +108,13 @@ export function Part5Stage({
   }, [allLibraryWords])
 
   const savedPhraseIds = useMemo(
-    () => new Set((reviewPhrases || []).map((p) => p.id)),
-    [reviewPhrases]
+    () =>
+      new Set(
+        (reviewPhrases || [])
+          .filter((p) => wordStatus[p.id] === 'review')
+          .map((p) => p.id)
+      ),
+    [reviewPhrases, wordStatus]
   )
 
   const questions = useMemo(() => {
