@@ -10,6 +10,7 @@ import {
   Sparkles,
   Wand2,
 } from 'lucide-react'
+import { PART2_SETS } from '../data/part2Questions'
 import { PART5_SETS } from '../data/part5Questions'
 import { PART6_SETS } from '../data/part6Questions'
 import { speakEnglish } from '../utils/speech'
@@ -44,6 +45,25 @@ export function DayLogModal({
       .map((id) => allItemsMap.get(id))
       .filter(Boolean)
   }, [log, allItemsMap])
+
+  const part2Summary = useMemo(() => {
+    const ids = new Set(log?.part2Ids || [])
+    if (ids.size === 0) return []
+    const groups = []
+    for (const set of PART2_SETS) {
+      const matched = set.questions.filter((q) => ids.has(q.id))
+      if (matched.length > 0) {
+        groups.push({
+          setId: set.id,
+          label: set.label,
+          subtitle: set.subtitle,
+          count: matched.length,
+          total: set.questions.length,
+        })
+      }
+    }
+    return groups
+  }, [log])
 
   const part5Summary = useMemo(() => {
     const ids = new Set(log?.part5Ids || [])
@@ -86,6 +106,7 @@ export function DayLogModal({
 
   const wordGoal = log?.wordGoal || 10
   const phraseGoal = log?.phraseGoal || 5
+  const part2Goal = log?.part2Goal ?? 10
   const rawP5 = log?.part5Goal ?? 15
   const part5Goal = rawP5 > 0 && rawP5 <= 10 ? Math.round(rawP5 * 30) : rawP5
   const rawP6 = log?.part6Goal ?? 2
@@ -93,6 +114,7 @@ export function DayLogModal({
     rawP6 > 0 && rawP6 <= 1.5 && rawP6 % 1 !== 0 ? Math.round(rawP6 * 4) : rawP6
   const wordCount = (log?.wordIds || []).length
   const phraseCount = (log?.phraseIds || []).length
+  const part2QCount = (log?.part2Ids || []).length
   const part5QCount = (log?.part5Ids || []).length
   const part6PCount = (log?.part6Ids || []).length
 
@@ -100,6 +122,7 @@ export function DayLogModal({
     Boolean(log) &&
     (wordCount > 0 ||
       phraseCount > 0 ||
+      part2QCount > 0 ||
       part5QCount > 0 ||
       part6PCount > 0 ||
       log.catWatered ||
@@ -191,6 +214,43 @@ export function DayLogModal({
                           1,
                           phraseCount / phraseGoal
                         )})`,
+                      }}
+                    />
+                  </div>
+                </div>
+
+                <div className="goal-bar-item">
+                  <div className="goal-bar-row">
+                    <span className="goal-bar-name">Part 2</span>
+                    <span
+                      className={`daily-goal-count ${
+                        part2Goal === 0
+                          ? 'is-rest'
+                          : part2QCount >= part2Goal
+                            ? 'is-done'
+                            : ''
+                      }`}
+                    >
+                      {part2Goal === 0
+                        ? part2QCount > 0
+                          ? `額外練習 ${part2QCount} 題`
+                          : '當日休息'
+                        : `${part2QCount}/${part2Goal} 題`}
+                    </span>
+                  </div>
+                  <div className="progress-track">
+                    <div
+                      className={`progress-fill ${
+                        part2Goal > 0 && part2QCount >= part2Goal
+                          ? 'is-done'
+                          : ''
+                      }`}
+                      style={{
+                        transform: `scaleX(${
+                          part2Goal > 0
+                            ? Math.min(1, part2QCount / part2Goal)
+                            : 0
+                        })`,
                       }}
                     />
                   </div>
@@ -318,6 +378,28 @@ export function DayLogModal({
                 </span>
               </div>
             </div>
+
+            {/* 3a. Part 2 Sets Done */}
+            {part2Summary.length > 0 && (
+              <div className="day-log-section">
+                <span className="sync-section-label">
+                  Part 2 聽力練習（共 {part2QCount} 題）
+                </span>
+                <div className="day-part5-list">
+                  {part2Summary.map((grp) => (
+                    <div key={grp.setId} className="day-part5-row">
+                      <div>
+                        <span className="day-item-word">{grp.label}</span>
+                        <span className="day-item-sub"> {grp.subtitle}</span>
+                      </div>
+                      <span className="tag-badge is-bsl">
+                        已完成 {grp.count} / {grp.total} 題
+                      </span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
 
             {/* 3b. Part 6 Passages Done */}
             {part6Summary.length > 0 && (

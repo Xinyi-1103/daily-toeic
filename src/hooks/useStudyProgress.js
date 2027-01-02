@@ -3,6 +3,7 @@ import { useState, useEffect, useCallback } from 'react'
 const STORAGE_KEY = 'kototoeic_progress_v1'
 const DEFAULT_DAILY_GOAL = 10
 const DEFAULT_DAILY_PHRASE_GOAL = 5
+const DEFAULT_DAILY_PART2_GOAL = 10 // questions
 const DEFAULT_DAILY_PART5_GOAL = 15 // questions
 const DEFAULT_DAILY_PART6_GOAL = 2 // passages
 
@@ -13,6 +14,10 @@ function isPhraseId(id) {
       id.startsWith('phrase-') ||
       id.startsWith('phr-'))
   )
+}
+
+function isPart2Id(id) {
+  return typeof id === 'string' && id.startsWith('p2-')
 }
 
 function isPart5Id(id) {
@@ -72,6 +77,11 @@ function buildDayLogSnapshot(prev, today, overrides = {}) {
       prev.todayPracticedPhraseIds ??
       existing.phraseIds ??
       [],
+    part2Ids:
+      overrides.part2Ids ??
+      prev.todayPart2QuestionIds ??
+      existing.part2Ids ??
+      [],
     part5Ids:
       overrides.part5Ids ??
       prev.todayPart5QuestionIds ??
@@ -92,6 +102,11 @@ function buildDayLogSnapshot(prev, today, overrides = {}) {
       prev.dailyPhraseGoal ??
       existing.phraseGoal ??
       DEFAULT_DAILY_PHRASE_GOAL,
+    part2Goal:
+      overrides.part2Goal ??
+      prev.dailyPart2Goal ??
+      existing.part2Goal ??
+      DEFAULT_DAILY_PART2_GOAL,
     part5Goal:
       overrides.part5Goal ??
       prev.dailyPart5Goal ??
@@ -128,12 +143,14 @@ function loadInitialState() {
     reviewPhrases: [],
     dailyGoal: DEFAULT_DAILY_GOAL,
     dailyPhraseGoal: DEFAULT_DAILY_PHRASE_GOAL,
+    dailyPart2Goal: DEFAULT_DAILY_PART2_GOAL,
     dailyPart5Goal: DEFAULT_DAILY_PART5_GOAL,
     dailyPart6Goal: DEFAULT_DAILY_PART6_GOAL,
     goalUnitVersion: 2,
     todayDate: today,
     todayPracticedIds: [],
     todayPracticedPhraseIds: [],
+    todayPart2QuestionIds: [],
     todayPart5QuestionIds: [],
     todayPart6PassageIds: [],
     todayCompletedPart5Sets: [],
@@ -221,6 +238,7 @@ function loadInitialState() {
         todayDate: today,
         todayPracticedIds: [],
         todayPracticedPhraseIds: [],
+        todayPart2QuestionIds: [],
         todayPart5QuestionIds: [],
         todayPart6PassageIds: [],
         todayCompletedPart5Sets: [],
@@ -310,6 +328,7 @@ export function useStudyProgress() {
       const isNewDay = prev.todayDate !== today
       const currentWords = isNewDay ? [] : prev.todayPracticedIds || []
       const currentPhrases = isNewDay ? [] : prev.todayPracticedPhraseIds || []
+      const currentPart2Qs = isNewDay ? [] : prev.todayPart2QuestionIds || []
       const currentPart5Qs = isNewDay ? [] : prev.todayPart5QuestionIds || []
       const currentPart6Ps = isNewDay ? [] : prev.todayPart6PassageIds || []
       const currentSets = isNewDay ? [] : prev.todayCompletedPart5Sets || []
@@ -327,12 +346,17 @@ export function useStudyProgress() {
 
       let nextWords = currentWords
       let nextPhrases = currentPhrases
+      let nextPart2Qs = currentPart2Qs
       let nextPart5Qs = currentPart5Qs
       let nextPart6Ps = currentPart6Ps
       if (isPhraseId(wordId)) {
         nextPhrases = currentPhrases.includes(wordId)
           ? currentPhrases
           : [...currentPhrases, wordId]
+      } else if (isPart2Id(wordId)) {
+        nextPart2Qs = currentPart2Qs.includes(wordId)
+          ? currentPart2Qs
+          : [...currentPart2Qs, wordId]
       } else if (isPart5Id(wordId)) {
         nextPart5Qs = currentPart5Qs.includes(wordId)
           ? currentPart5Qs
@@ -362,6 +386,7 @@ export function useStudyProgress() {
         [today]: buildDayLogSnapshot(prev, today, {
           wordIds: nextWords,
           phraseIds: nextPhrases,
+          part2Ids: nextPart2Qs,
           part5Ids: nextPart5Qs,
           part6Ids: nextPart6Ps,
         }),
@@ -373,6 +398,7 @@ export function useStudyProgress() {
         todayDate: today,
         todayPracticedIds: nextWords,
         todayPracticedPhraseIds: nextPhrases,
+        todayPart2QuestionIds: nextPart2Qs,
         todayPart5QuestionIds: nextPart5Qs,
         todayPart6PassageIds: nextPart6Ps,
         todayCompletedPart5Sets: currentSets,
@@ -409,6 +435,22 @@ export function useStudyProgress() {
     setProgress((prev) => ({
       ...prev,
       dailyPhraseGoal: clamped,
+    }))
+  }, [])
+
+  const setDailyPart2Goal = useCallback((nextGoal) => {
+    const parsed = Math.round(Number(nextGoal))
+    if (!Number.isFinite(parsed)) return
+    const clamped = Math.min(100, Math.max(0, parsed))
+    const today = getLocalDateKey()
+    setProgress((prev) => ({
+      ...prev,
+      dailyPart2Goal: clamped,
+      goalUnitVersion: 2,
+      dailyLogs: {
+        ...(prev.dailyLogs || {}),
+        [today]: buildDayLogSnapshot(prev, today, { part2Goal: clamped }),
+      },
     }))
   }, [])
 
@@ -747,11 +789,15 @@ export function useStudyProgress() {
       reviewPhrases: [],
       dailyGoal: prev.dailyGoal || DEFAULT_DAILY_GOAL,
       dailyPhraseGoal: prev.dailyPhraseGoal || DEFAULT_DAILY_PHRASE_GOAL,
-      dailyPart5Goal: prev.dailyPart5Goal || DEFAULT_DAILY_PART5_GOAL,
+      dailyPart2Goal: prev.dailyPart2Goal ?? DEFAULT_DAILY_PART2_GOAL,
+      dailyPart5Goal: prev.dailyPart5Goal ?? DEFAULT_DAILY_PART5_GOAL,
+      dailyPart6Goal: prev.dailyPart6Goal ?? DEFAULT_DAILY_PART6_GOAL,
       todayDate: today,
       todayPracticedIds: [],
       todayPracticedPhraseIds: [],
+      todayPart2QuestionIds: [],
       todayPart5QuestionIds: [],
+      todayPart6PassageIds: [],
       todayCompletedPart5Sets: [],
       streakDays: 0,
       bestStreakDays: 0,
@@ -769,6 +815,13 @@ export function useStudyProgress() {
   const todayPhraseCount = (progress.todayPracticedPhraseIds || []).length
   const phraseGoalReached =
     todayPhraseCount >= (progress.dailyPhraseGoal || DEFAULT_DAILY_PHRASE_GOAL)
+
+  const todayPart2QuestionsCount = (progress.todayPart2QuestionIds || []).length
+  const dailyPart2GoalValue =
+    progress.dailyPart2Goal ?? DEFAULT_DAILY_PART2_GOAL
+  const part2GoalReached =
+    dailyPart2GoalValue > 0 && todayPart2QuestionsCount >= dailyPart2GoalValue
+
   const todayPart5QuestionsCount = Math.max(
     (progress.todayPart5QuestionIds || []).length,
     (progress.todayCompletedPart5Sets || []).length * 30
@@ -786,6 +839,7 @@ export function useStudyProgress() {
 
   const activeGoalsTotal =
     2 +
+    (dailyPart2GoalValue > 0 ? 1 : 0) +
     (dailyPart5GoalValue > 0 ? 1 : 0) +
     (dailyPart6GoalValue > 0 ? 1 : 0)
 
@@ -816,11 +870,13 @@ export function useStudyProgress() {
   const hasPracticedToday =
     todayCount > 0 ||
     todayPhraseCount > 0 ||
+    todayPart2QuestionsCount > 0 ||
     todayPart5QuestionsCount > 0 ||
     todayPart6PassagesCount > 0
   const goalsCompletedCount =
     (goalReached ? 1 : 0) +
     (phraseGoalReached ? 1 : 0) +
+    (part2GoalReached ? 1 : 0) +
     (part5GoalReached ? 1 : 0) +
     (part6GoalReached ? 1 : 0)
   const daysSinceWater = catState.todayWatered
@@ -836,6 +892,8 @@ export function useStudyProgress() {
     goalReached,
     todayPhraseCount,
     phraseGoalReached,
+    todayPart2QuestionsCount,
+    part2GoalReached,
     todayPart5QuestionsCount,
     part5GoalReached,
     todayPart6PassagesCount,
@@ -855,6 +913,7 @@ export function useStudyProgress() {
     updateBestCombo,
     setDailyGoal,
     setDailyPhraseGoal,
+    setDailyPart2Goal,
     setDailyPart5Goal,
     setDailyPart6Goal,
     toggleWordReview,

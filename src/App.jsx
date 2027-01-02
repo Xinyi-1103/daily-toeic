@@ -52,6 +52,7 @@ export default function App() {
   const [editingGoal, setEditingGoal] = useState(false)
   const [goalDraft, setGoalDraft] = useState('')
   const [phraseGoalDraft, setPhraseGoalDraft] = useState('')
+  const [part2GoalDraft, setPart2GoalDraft] = useState('')
   const [part5GoalDraft, setPart5GoalDraft] = useState('')
   const [part6GoalDraft, setPart6GoalDraft] = useState('')
   const [syncOpen, setSyncOpen] = useState(false)
@@ -66,6 +67,8 @@ export default function App() {
     goalReached,
     todayPhraseCount,
     phraseGoalReached,
+    todayPart2QuestionsCount,
+    part2GoalReached,
     todayPart5QuestionsCount,
     part5GoalReached,
     todayPart6PassagesCount,
@@ -82,6 +85,7 @@ export default function App() {
     updateBestCombo,
     setDailyGoal,
     setDailyPhraseGoal,
+    setDailyPart2Goal,
     setDailyPart5Goal,
     setDailyPart6Goal,
     toggleWordReview,
@@ -203,6 +207,7 @@ export default function App() {
   const openGoalEditor = () => {
     setGoalDraft(String(progress.dailyGoal))
     setPhraseGoalDraft(String(progress.dailyPhraseGoal || 5))
+    setPart2GoalDraft(String(progress.dailyPart2Goal ?? 10))
     setPart5GoalDraft(String(progress.dailyPart5Goal ?? 15))
     setPart6GoalDraft(String(progress.dailyPart6Goal ?? 2))
     setEditingGoal((prev) => !prev)
@@ -216,6 +221,11 @@ export default function App() {
   const applyCustomPhraseGoal = (e) => {
     e.preventDefault()
     setDailyPhraseGoal(phraseGoalDraft)
+  }
+
+  const applyCustomPart2Goal = (e) => {
+    e.preventDefault()
+    setDailyPart2Goal(part2GoalDraft)
   }
 
   const applyCustomPart5Goal = (e) => {
@@ -303,6 +313,9 @@ export default function App() {
   const progressRatio = Math.min(1, todayCount / progress.dailyGoal)
   const phraseGoal = progress.dailyPhraseGoal || 5
   const phraseProgressRatio = Math.min(1, todayPhraseCount / phraseGoal)
+  const part2Goal = progress.dailyPart2Goal ?? 10
+  const part2ProgressRatio =
+    part2Goal > 0 ? Math.min(1, todayPart2QuestionsCount / part2Goal) : 0
   const part5Goal = progress.dailyPart5Goal ?? 15
   const part5ProgressRatio =
     part5Goal > 0 ? Math.min(1, todayPart5QuestionsCount / part5Goal) : 0
@@ -323,7 +336,7 @@ export default function App() {
             <h1 className="brand-title">Daily TOEIC</h1>
             <p className="brand-sub">
               {(TOTAL_UNIQUE_WORDS + extraCustomWords.length).toLocaleString()} 單字 ·{' '}
-              {ALL_PHRASE_ITEMS.length + extraCustomPhrases.length} 片語 · Part 5 / 6
+              {ALL_PHRASE_ITEMS.length + extraCustomPhrases.length} 片語 · Part 2 / 5 / 6
             </p>
           </div>
         </div>
@@ -401,8 +414,8 @@ export default function App() {
           <div className="daily-goal-head">
             <span className="daily-goal-label">
               {allGoalsReached
-                ? activeGoalsTotal === 4
-                  ? '今日四項目標已全部達成'
+                ? activeGoalsTotal === 5
+                  ? '今日五項目標已全部達成'
                   : `今日 ${activeGoalsTotal} 項目標已全部達成`
                 : '今日學習目標'}
             </span>
@@ -474,6 +487,40 @@ export default function App() {
                 <div
                   className={`progress-fill ${phraseGoalReached ? 'is-done' : ''}`}
                   style={{ transform: `scaleX(${phraseProgressRatio})` }}
+                />
+              </div>
+            </div>
+
+            <div className="goal-bar-item">
+              <div className="goal-bar-row">
+                <span className="goal-bar-name">Part 2</span>
+                <span
+                  className={`daily-goal-count ${
+                    part2Goal === 0
+                      ? 'is-rest'
+                      : part2GoalReached
+                        ? 'is-done'
+                        : ''
+                  }`}
+                >
+                  {part2Goal === 0
+                    ? todayPart2QuestionsCount > 0
+                      ? `額外練習 ${todayPart2QuestionsCount} 題`
+                      : '今日休息'
+                    : `${todayPart2QuestionsCount}/${part2Goal} 題`}
+                </span>
+              </div>
+              <div
+                className="progress-track"
+                role="progressbar"
+                aria-label="今日 Part 2 目標進度"
+                aria-valuenow={todayPart2QuestionsCount}
+                aria-valuemin={0}
+                aria-valuemax={part2Goal}
+              >
+                <div
+                  className={`progress-fill ${part2GoalReached ? 'is-done' : ''}`}
+                  style={{ transform: `scaleX(${part2ProgressRatio})` }}
                 />
               </div>
             </div>
@@ -615,6 +662,44 @@ export default function App() {
                     value={phraseGoalDraft}
                     onChange={(e) => setPhraseGoalDraft(e.target.value)}
                     aria-label="自訂每日片語目標"
+                  />
+                  <button type="submit" className="goal-save-btn">
+                    套用
+                  </button>
+                </form>
+              </div>
+
+              <div className="goal-editor-row">
+                <span className="goal-editor-label">每日 Part 2</span>
+                <div className="goal-presets">
+                  {[0, 5, 10, 15, 25].map((num) => (
+                    <button
+                      key={num}
+                      type="button"
+                      className={`goal-preset-btn ${
+                        part2Goal === num ? 'is-active' : ''
+                      }`}
+                      onClick={() => {
+                        setDailyPart2Goal(num)
+                        setPart2GoalDraft(String(num))
+                      }}
+                    >
+                      {num} 題
+                    </button>
+                  ))}
+                </div>
+                <form
+                  className="goal-custom-form"
+                  onSubmit={applyCustomPart2Goal}
+                >
+                  <input
+                    type="number"
+                    min={0}
+                    max={100}
+                    className="goal-input"
+                    value={part2GoalDraft}
+                    onChange={(e) => setPart2GoalDraft(e.target.value)}
+                    aria-label="自訂每日 Part 2 題數"
                   />
                   <button type="submit" className="goal-save-btn">
                     套用
@@ -883,6 +968,7 @@ export default function App() {
           <Part2Stage
             allLibraryWords={allLibraryWords}
             wordStatus={progress.wordStatus}
+            onRecordPractice={recordPractice}
             onToggleWordReview={toggleWordReview}
           />
         )}

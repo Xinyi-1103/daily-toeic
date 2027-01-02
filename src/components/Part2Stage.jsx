@@ -62,6 +62,7 @@ function loadPart2State() {
 export function Part2Stage({
   allLibraryWords,
   wordStatus,
+  onRecordPractice,
   onToggleWordReview,
 }) {
   const [savedState, setSavedState] = useState(loadPart2State)
@@ -276,8 +277,9 @@ export function Part2Stage({
           wrongIds: nextWrong,
         }
       })
+      onRecordPractice?.(currentQ.id, right ? 'mastered' : 'review')
     },
-    [currentQ, isAnswered, stopAudio]
+    [currentQ, isAnswered, stopAudio, onRecordPractice]
   )
 
   const handleToggleWrong = () => {
