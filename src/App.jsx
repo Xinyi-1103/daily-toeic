@@ -11,6 +11,7 @@ import {
   BookText,
   Shuffle,
   RefreshCw,
+  ClipboardCheck,
 } from 'lucide-react'
 import {
   VOCAB_DECKS,
@@ -27,6 +28,8 @@ import { WordbookList } from './components/WordbookList'
 import { Part5Stage } from './components/Part5Stage'
 import { Part6Stage } from './components/Part6Stage'
 import { SimilarWordsStage } from './components/SimilarWordsStage'
+import { AssessmentStage } from './components/AssessmentStage'
+import { ASSESSMENT_SEED_REVIEWS } from './data/assessmentTests'
 import { SyncModal } from './components/SyncModal'
 import { MonthlyCalendar } from './components/MonthlyCalendar'
 import { CatCompanion } from './components/CatCompanion'
@@ -81,6 +84,7 @@ export default function App() {
     setDailyPart6Goal,
     toggleWordReview,
     togglePhraseReview,
+    seedAssessmentReviews,
     waterCat,
     feedCat,
     playWandCat,
@@ -94,6 +98,10 @@ export default function App() {
       VOCAB_DECKS.filter((d) => !d.isPhraseDeck).flatMap((d) => d.words),
     []
   )
+
+  useEffect(() => {
+    seedAssessmentReviews(ASSESSMENT_SEED_REVIEWS, allLibraryWords)
+  }, [seedAssessmentReviews, allLibraryWords])
 
   const extraCustomWords = useMemo(() => {
     const baseSet = new Set(allLibraryWords.map((w) => w.word.toLowerCase()))
@@ -366,6 +374,14 @@ export default function App() {
           >
             <BookText size={16} />
             Part 6 短文
+          </button>
+          <button
+            type="button"
+            className={`mode-tab ${mode === 'assessment' ? 'is-active' : ''}`}
+            onClick={() => setMode('assessment')}
+          >
+            <ClipboardCheck size={16} />
+            能力測驗
           </button>
         </nav>
       </header>
@@ -707,7 +723,10 @@ export default function App() {
         onAdoptNew={adoptNewCat}
       />
 
-      {mode !== 'part5' && mode !== 'part6' && mode !== 'similar' && (
+      {mode !== 'part5' &&
+        mode !== 'part6' &&
+        mode !== 'similar' &&
+        mode !== 'assessment' && (
         <>
           <div className="deck-switcher" role="tablist" aria-label="單字與片語庫選擇">
             {decks.map((deck) => {
@@ -877,6 +896,16 @@ export default function App() {
             allLibraryWords={allLibraryWords}
             wordStatus={progress.wordStatus}
             onToggleWordReview={toggleWordReview}
+          />
+        )}
+
+        {mode === 'assessment' && (
+          <AssessmentStage
+            allLibraryWords={allLibraryWords}
+            wordStatus={progress.wordStatus}
+            reviewPhrases={progress.reviewPhrases}
+            onToggleWordReview={toggleWordReview}
+            onTogglePhraseReview={togglePhraseReview}
           />
         )}
       </main>

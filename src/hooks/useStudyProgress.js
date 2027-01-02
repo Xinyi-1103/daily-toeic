@@ -560,6 +560,80 @@ export function useStudyProgress() {
     })
   }, [])
 
+  const seedAssessmentReviews = useCallback((seedConfig, allLibraryWords) => {
+    if (!seedConfig?.seedId) return
+    setProgress((prev) => {
+      const seeded = prev.seededAssessments || []
+      if (seeded.includes(seedConfig.seedId)) return prev
+
+      const libraryMap = new Map()
+      for (const w of allLibraryWords || []) {
+        const key = w.word?.toLowerCase()
+        if (key && !libraryMap.has(key)) libraryMap.set(key, w)
+      }
+
+      const nextStatus = { ...prev.wordStatus }
+      let nextCustomWords = [...(prev.customWords || [])]
+      let nextReviewPhrases = [...(prev.reviewPhrases || [])]
+
+      for (const entry of seedConfig.words || []) {
+        const existing = libraryMap.get(entry.word.toLowerCase())
+        const targetId =
+          existing?.id ||
+          `custom-${entry.word.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`
+        nextStatus[targetId] = 'review'
+
+        if (!existing && !nextCustomWords.some((w) => w.id === targetId)) {
+          nextCustomWords = [
+            {
+              id: targetId,
+              word: entry.word,
+              partOfSpeech: entry.partOfSpeech || 'n.',
+              meaning: entry.meaning,
+              example: entry.example || '',
+              exampleZh: entry.exampleZh || '',
+              tip: entry.tip || '由能力測驗錯題自動加入的自訂單字卡',
+              category: 'custom',
+              unit: 0,
+              isCustom: true,
+            },
+            ...nextCustomWords,
+          ]
+        }
+      }
+
+      for (const phrase of seedConfig.phrases || []) {
+        nextStatus[phrase.id] = 'review'
+        if (!nextReviewPhrases.some((p) => p.id === phrase.id)) {
+          nextReviewPhrases = [
+            {
+              id: phrase.id,
+              word: phrase.phrase,
+              partOfSpeech: 'phr.',
+              meaning: phrase.meaning,
+              example: phrase.example || '',
+              exampleZh: phrase.exampleZh || '',
+              tip: phrase.tip || '由能力測驗錯題自動加入的高頻片語',
+              category: 'custom',
+              unit: 0,
+              isPhrase: true,
+              isCustom: true,
+            },
+            ...nextReviewPhrases,
+          ]
+        }
+      }
+
+      return {
+        ...prev,
+        wordStatus: nextStatus,
+        customWords: nextCustomWords,
+        reviewPhrases: nextReviewPhrases,
+        seededAssessments: [...seeded, seedConfig.seedId],
+      }
+    })
+  }, [])
+
   const waterCat = useCallback(() => {
     const today = getLocalDateKey()
     setProgress((prev) => {
@@ -785,6 +859,7 @@ export function useStudyProgress() {
     setDailyPart6Goal,
     toggleWordReview,
     togglePhraseReview,
+    seedAssessmentReviews,
     waterCat,
     feedCat,
     playWandCat,
