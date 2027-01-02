@@ -12,6 +12,7 @@ import {
   Shuffle,
   RefreshCw,
   ClipboardCheck,
+  Headphones,
 } from 'lucide-react'
 import {
   VOCAB_DECKS,
@@ -27,6 +28,7 @@ import { QuizStage } from './components/QuizStage'
 import { WordbookList } from './components/WordbookList'
 import { Part5Stage } from './components/Part5Stage'
 import { Part6Stage } from './components/Part6Stage'
+import { Part2Stage } from './components/Part2Stage'
 import { SimilarWordsStage } from './components/SimilarWordsStage'
 import { AssessmentStage } from './components/AssessmentStage'
 import { ASSESSMENT_SEED_REVIEWS } from './data/assessmentTests'
@@ -358,6 +360,14 @@ export default function App() {
           >
             <Shuffle size={16} />
             相似詞配對
+          </button>
+          <button
+            type="button"
+            className={`mode-tab ${mode === 'part2' ? 'is-active' : ''}`}
+            onClick={() => setMode('part2')}
+          >
+            <Headphones size={16} />
+            Part 2 聽力
           </button>
           <button
             type="button"
@@ -723,7 +733,8 @@ export default function App() {
         onAdoptNew={adoptNewCat}
       />
 
-      {mode !== 'part5' &&
+      {mode !== 'part2' &&
+        mode !== 'part5' &&
         mode !== 'part6' &&
         mode !== 'similar' &&
         mode !== 'assessment' && (
@@ -865,6 +876,14 @@ export default function App() {
           <WordbookList
             words={filteredWords}
             wordStatus={progress.wordStatus}
+          />
+        )}
+
+        {mode === 'part2' && (
+          <Part2Stage
+            allLibraryWords={allLibraryWords}
+            wordStatus={progress.wordStatus}
+            onToggleWordReview={toggleWordReview}
           />
         )}
 

@@ -1,5 +1,6 @@
 const SYNC_KEYS = [
   'kototoeic_progress_v1',
+  'kototoeic_part2_progress_v1',
   'kototoeic_part5_progress_v1',
   'kototoeic_part5_wrong_v1',
   'kototoeic_part6_progress_v1',
