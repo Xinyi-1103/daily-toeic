@@ -1,0 +1,752 @@
+[
+  {
+    "id": "p2-s3-07",
+    "number": 7,
+    "accent": "AU",
+    "accentLabel": "澳式男聲",
+    "voice": "en-AU-WilliamNeural",
+    "questionType": "wh",
+    "questionTypeLabel": "Where 疑問句",
+    "prompt": "Where is the baggage claim area for international arrivals?",
+    "promptZh": "國際線入境的行李提領區在哪裡？",
+    "options": [
+      "Yes, the flight arrived on time.",
+      "My suitcase weighs twenty kilos.",
+      "Down the escalator on your left."
+    ],
+    "optionsZh": [
+      "是的，班機準時抵達。",
+      "我的行李箱重二十公斤。",
+      "搭手扶梯下去就在你的左手邊。"
+    ],
+    "answerIndex": 2,
+    "explanation": "Where 問地點，(C) 明確指引方向「下扶梯左轉」。",
+    "vocabItems": [
+      {
+        "word": "baggage claim",
+        "partOfSpeech": "n.",
+        "meaning": "行李提領區"
+      }
+    ]
+  },
+  {
+    "id": "p2-s3-08",
+    "number": 8,
+    "accent": "CA",
+    "accentLabel": "加式女聲",
+    "voice": "en-CA-ClaraNeural",
+    "questionType": "wh",
+    "questionTypeLabel": "Who 疑問句",
+    "prompt": "Who booked the hotel rooms for the trade show exhibitors?",
+    "promptZh": "誰幫商展參展人員訂了飯店房間？",
+    "options": [
+      "Our travel coordinator handled that.",
+      "At the Grand Harbor Hotel.",
+      "For three nights starting Tuesday."
+    ],
+    "optionsZh": [
+      "我們的差旅協調員處理好了。",
+      "在格蘭哈伯飯店。",
+      "從週二開始住三晚。"
+    ],
+    "answerIndex": 0,
+    "explanation": "Who 問負責人，(A) 差旅協調員（travel coordinator）對應正確。",
+    "vocabItems": [
+      {
+        "word": "exhibitor",
+        "partOfSpeech": "n.",
+        "meaning": "參展商、參展人員"
+      }
+    ]
+  },
+  {
+    "id": "p2-s3-09",
+    "number": 9,
+    "accent": "US",
+    "accentLabel": "美式男聲",
+    "voice": "en-US-AndrewNeural",
+    "questionType": "wh",
+    "questionTypeLabel": "When 疑問句",
+    "prompt": "When does boarding begin for flight 412 to Chicago?",
+    "promptZh": "飛往芝加哥的 412 號班機幾點開始登機？",
+    "options": [
+      "A window seat, please.",
+      "In roughly twenty minutes.",
+      "At gate fourteen."
+    ],
+    "optionsZh": [
+      "請給我靠窗座位。",
+      "大約二十分鐘後。",
+      "在十四號登機門。"
+    ],
+    "answerIndex": 1,
+    "explanation": "When 問時間，(B) 大約二十分鐘後（roughly = approximately）。",
+    "vocabItems": [
+      {
+        "word": "boarding",
+        "partOfSpeech": "n.",
+        "meaning": "登機、上船"
+      }
+    ]
+  },
+  {
+    "id": "p2-s3-10",
+    "number": 10,
+    "accent": "UK",
+    "accentLabel": "英式女聲",
+    "voice": "en-GB-SoniaNeural",
+    "questionType": "yesno",
+    "questionTypeLabel": "Yes/No 疑問句",
+    "prompt": "Does this hotel room rate include complimentary breakfast?",
+    "promptZh": "這個房價有包含免費早餐嗎？",
+    "options": [
+      "The hotel is rated five stars.",
+      "Yes, served in the dining room from six-thirty.",
+      "I broke the coffee mug."
+    ],
+    "optionsZh": [
+      "這間飯店被評為五星級。",
+      "有的，六點半起在餐廳供應。",
+      "我打破了咖啡杯。"
+    ],
+    "answerIndex": 1,
+    "explanation": "(B) 正面回答並補充供餐地點與時間。(A) rate（房價 vs 評等）與 (C) broke / breakfast 皆為干擾。",
+    "vocabItems": [
+      {
+        "word": "room rate",
+        "partOfSpeech": "n.",
+        "meaning": "飯店房價"
+      }
+    ]
+  },
+  {
+    "id": "p2-s3-11",
+    "number": 11,
+    "accent": "AU",
+    "accentLabel": "澳式女聲",
+    "voice": "en-AU-NatashaNeural",
+    "questionType": "wh",
+    "questionTypeLabel": "How 疑問句",
+    "prompt": "How far is the convention center from the train station?",
+    "promptZh": "會議中心離火車站有多遠？",
+    "options": [
+      "About five hundred attendees.",
+      "Only a ten-minute walk down Elm Street.",
+      "The train departs every half hour."
+    ],
+    "optionsZh": [
+      "大約五百位與會者。",
+      "沿著榆樹街走只要十分鐘。",
+      "火車每半小時發車一次。"
+    ],
+    "answerIndex": 1,
+    "explanation": "How far 問距離，多益常以步行或車程時間回答，故選 (B) 走路十分鐘。",
+    "vocabItems": [
+      {
+        "word": "convention center",
+        "partOfSpeech": "n.",
+        "meaning": "會議中心、展覽中心"
+      }
+    ]
+  },
+  {
+    "id": "p2-s3-12",
+    "number": 12,
+    "accent": "CA",
+    "accentLabel": "加式男聲",
+    "voice": "en-CA-LiamNeural",
+    "questionType": "choice",
+    "questionTypeLabel": "選擇疑問句（or）",
+    "prompt": "Would you rather rent a compact car or a full-size sedan?",
+    "promptZh": "你比較想租小型車還是標準房車？",
+    "options": [
+      "A sedan, since we have a lot of equipment.",
+      "Yes, I paid the rent on Monday.",
+      "The parking garage is full."
+    ],
+    "optionsZh": [
+      "房車吧，因為我們有很多設備要載。",
+      "是的，我週一付了房租。",
+      "停車場客滿了。"
+    ],
+    "answerIndex": 0,
+    "explanation": "選擇疑問句直接選 (A) 並附理由。(B) 是 rent（租車 vs 房租）多義字干擾。",
+    "vocabItems": [
+      {
+        "word": "compact",
+        "partOfSpeech": "adj.",
+        "meaning": "小型的、緊湊的"
+      }
+    ]
+  },
+  {
+    "id": "p2-s3-13",
+    "number": 13,
+    "accent": "US",
+    "accentLabel": "美式女聲",
+    "voice": "en-US-JennyNeural",
+    "questionType": "wh",
+    "questionTypeLabel": "Why 疑問句",
+    "prompt": "Why was the outdoor charity concert canceled?",
+    "promptZh": "為什麼戶外慈善音樂會取消了？",
+    "options": [
+      "Tickets are twenty dollars each.",
+      "Severe thunderstorms are forecast for tonight.",
+      "At the riverside park."
+    ],
+    "optionsZh": [
+      "門票每張二十美元。",
+      "氣象預報今晚會有強烈雷雨。",
+      "在河濱公園。"
+    ],
+    "answerIndex": 1,
+    "explanation": "Why 問取消原因，(B) 雖沒講 because，但直接說明天氣原因「預報有強烈雷雨」。",
+    "vocabItems": [
+      {
+        "word": "forecast",
+        "partOfSpeech": "v./n.",
+        "meaning": "預報、預測"
+      }
+    ]
+  },
+  {
+    "id": "p2-s3-14",
+    "number": 14,
+    "accent": "UK",
+    "accentLabel": "英式男聲",
+    "voice": "en-GB-RyanNeural",
+    "questionType": "request",
+    "questionTypeLabel": "請求句",
+    "prompt": "Could you arrange airport pickup for our guests from Osaka?",
+    "promptZh": "你可以幫我們從大阪來的貴賓安排機場接送嗎？",
+    "options": [
+      "The flight takes three hours.",
+      "I picked up the groceries already.",
+      "Sure, just send me their flight itinerary."
+    ],
+    "optionsZh": [
+      "這趟飛行要三小時。",
+      "我已經買好雜貨了。",
+      "沒問題，把他們的航班行程表寄給我即可。"
+    ],
+    "answerIndex": 2,
+    "explanation": "答應安排接機並索取航班行程表 (C)。(B) 是 pick up（接機 vs 採買）多義字干擾。",
+    "vocabItems": [
+      {
+        "word": "itinerary",
+        "partOfSpeech": "n.",
+        "meaning": "行程表、旅行路線"
+      }
+    ]
+  },
+  {
+    "id": "p2-s3-15",
+    "number": 15,
+    "accent": "AU",
+    "accentLabel": "澳式男聲",
+    "voice": "en-AU-WilliamNeural",
+    "questionType": "wh",
+    "questionTypeLabel": "How much 疑問句",
+    "prompt": "How much does it cost to rent the banquet hall for an evening?",
+    "promptZh": "租用宴會廳一個晚上要多少錢？",
+    "options": [
+      "Up to two hundred guests.",
+      "It depends on whether you include catering.",
+      "It's on the top floor."
+    ],
+    "optionsZh": [
+      "最多容納兩百位賓客。",
+      "這取決於你們要不要包含外燴餐點。",
+      "在頂樓。"
+    ],
+    "answerIndex": 1,
+    "explanation": "多益萬用高頻答法：It depends on...（視……而定），完全合乎詢問報價的情境。",
+    "vocabItems": [
+      {
+        "word": "banquet",
+        "partOfSpeech": "n.",
+        "meaning": "宴會、正式晚宴"
+      }
+    ]
+  },
+  {
+    "id": "p2-s3-16",
+    "number": 16,
+    "accent": "CA",
+    "accentLabel": "加式女聲",
+    "voice": "en-CA-ClaraNeural",
+    "questionType": "yesno",
+    "questionTypeLabel": "附加問句",
+    "prompt": "The keynote session has been moved to Ballroom C, hasn't it?",
+    "promptZh": "主題演講場次改到 C 宴會廳了，不是嗎？",
+    "options": [
+      "It lasts for forty-five minutes.",
+      "I lost my tennis ball.",
+      "Yes, they posted a notice near the elevators."
+    ],
+    "optionsZh": [
+      "它持續四十五分鐘。",
+      "我弄丟了我的網球。",
+      "對，他們在電梯旁貼了公告。"
+    ],
+    "answerIndex": 2,
+    "explanation": "(C) 正面確認並補充佐證「電梯旁貼了公告」。(B) ball 與 ballroom 似音干擾。",
+    "vocabItems": [
+      {
+        "word": "ballroom",
+        "partOfSpeech": "n.",
+        "meaning": "宴會廳、大舞廳"
+      }
+    ]
+  },
+  {
+    "id": "p2-s3-17",
+    "number": 17,
+    "accent": "US",
+    "accentLabel": "美式男聲",
+    "voice": "en-US-AndrewNeural",
+    "questionType": "statement",
+    "questionTypeLabel": "直述句（750+）",
+    "prompt": "My train into the city was delayed because of signal trouble.",
+    "promptZh": "我進城的火車因為號誌異常延誤了。",
+    "options": [
+      "The city museum is closed on Mondays.",
+      "Please sign on the dotted line.",
+      "No problem, we can push the meeting back fifteen minutes."
+    ],
+    "optionsZh": [
+      "市立博物館週一休館。",
+      "請在虛線上簽名。",
+      "沒關係，我們可以把會議往後延十五分鐘。"
+    ],
+    "answerIndex": 2,
+    "explanation": "同事告知火車誤點會晚到，最體貼的回應是 (C) 把會議延後十五分鐘。(B) sign 與 signal 似音陷阱。",
+    "vocabItems": [
+      {
+        "word": "signal",
+        "partOfSpeech": "n.",
+        "meaning": "號誌、訊號"
+      }
+    ]
+  },
+  {
+    "id": "p2-s3-18",
+    "number": 18,
+    "accent": "UK",
+    "accentLabel": "英式女聲",
+    "voice": "en-GB-SoniaNeural",
+    "questionType": "suggestion",
+    "questionTypeLabel": "建議句",
+    "prompt": "Why don't we reserve a private dining room for the client dinner?",
+    "promptZh": "我們何不為客戶晚宴訂一間包廂呢？",
+    "options": [
+      "We dined there last summer.",
+      "Because the chef was sick.",
+      "Good call—it'll be much quieter for talking business."
+    ],
+    "optionsZh": [
+      "我們去年夏天在那裡吃過飯。",
+      "因為主廚生病了。",
+      "好提議——談生意會安靜得多。"
+    ],
+    "answerIndex": 2,
+    "explanation": "Why don't we... 表達提議，(C) Good call（好主意／好決定）表示贊同。(B) Because 是經典陷阱。",
+    "vocabItems": [
+      {
+        "word": "private dining room",
+        "partOfSpeech": "n.",
+        "meaning": "餐廳包廂"
+      }
+    ]
+  },
+  {
+    "id": "p2-s3-19",
+    "number": 19,
+    "accent": "AU",
+    "accentLabel": "澳式女聲",
+    "voice": "en-AU-NatashaNeural",
+    "questionType": "wh",
+    "questionTypeLabel": "What 疑問句",
+    "prompt": "What documents do I need to bring to pick up the rental car?",
+    "promptZh": "我去領租來的車需要帶什麼證件？",
+    "options": [
+      "Your driver's license and a major credit card.",
+      "The car is parked in row five.",
+      "For four days altogether."
+    ],
+    "optionsZh": [
+      "你的駕照和一張主要信用卡。",
+      "車子停在第五排。",
+      "總共四天。"
+    ],
+    "answerIndex": 0,
+    "explanation": "What documents 問所需文件，(A) 駕照與信用卡完全對應。",
+    "vocabItems": [
+      {
+        "word": "driver's license",
+        "partOfSpeech": "n.",
+        "meaning": "駕駛執照"
+      }
+    ]
+  },
+  {
+    "id": "p2-s3-20",
+    "number": 20,
+    "accent": "CA",
+    "accentLabel": "加式男聲",
+    "voice": "en-CA-LiamNeural",
+    "questionType": "yesno",
+    "questionTypeLabel": "否定疑問句",
+    "prompt": "Aren't you attending the annual design expo in Montreal this week?",
+    "promptZh": "你這週不去參加蒙特婁的年度設計博覽會嗎？",
+    "options": [
+      "I had to cancel to finish an urgent client project.",
+      "Yes, Montreal is beautiful in autumn.",
+      "The exhibition opens at nine."
+    ],
+    "optionsZh": [
+      "我為了趕一個緊急客戶專案只好取消了。",
+      "是的，蒙特婁秋天很美。",
+      "展覽九點開門。"
+    ],
+    "answerIndex": 0,
+    "explanation": "問怎麼沒去參加博覽會，(A) 說明因趕案子取消行程，語意最契合。",
+    "vocabItems": [
+      {
+        "word": "expo",
+        "partOfSpeech": "n.",
+        "meaning": "博覽會、大型展覽"
+      }
+    ]
+  },
+  {
+    "id": "p2-s3-21",
+    "number": 21,
+    "accent": "US",
+    "accentLabel": "美式女聲",
+    "voice": "en-US-JennyNeural",
+    "questionType": "wh",
+    "questionTypeLabel": "How long 疑問句",
+    "prompt": "How long is our layover in Frankfurt before the connecting flight?",
+    "promptZh": "我們在法蘭克福轉機的候機時間有多長？",
+    "options": [
+      "Terminal one is closer.",
+      "Just over two hours, which should be plenty.",
+      "I connected to the hotel Wi-Fi."
+    ],
+    "optionsZh": [
+      "第一航廈比較近。",
+      "剛過兩小時，應該非常充裕。",
+      "我連上飯店的 Wi-Fi 了。"
+    ],
+    "answerIndex": 1,
+    "explanation": "How long 問轉機停留時間，(B) 兩小時出頭。(C) connected 是原題 connecting 的重複字陷阱。",
+    "vocabItems": [
+      {
+        "word": "layover",
+        "partOfSpeech": "n.",
+        "meaning": "（轉機）中途停留時間"
+      }
+    ]
+  },
+  {
+    "id": "p2-s3-22",
+    "number": 22,
+    "accent": "UK",
+    "accentLabel": "英式男聲",
+    "voice": "en-GB-RyanNeural",
+    "questionType": "choice",
+    "questionTypeLabel": "選擇疑問句（間接回答）",
+    "prompt": "Should we hold the product launch at the gallery or the waterfront hotel?",
+    "promptZh": "我們應該在藝廊還是海濱飯店舉辦新品發表會？",
+    "options": [
+      "Yes, we launched it in April.",
+      "The hotel is already fully booked that weekend.",
+      "Let's have lunch at noon."
+    ],
+    "optionsZh": [
+      "是的，我們四月上市的。",
+      "那間飯店那個週末已經全部客滿了。",
+      "我們中午吃午飯吧。"
+    ],
+    "answerIndex": 1,
+    "explanation": "高頻間接選擇：排除其中一個選項 (B)「飯店已經客滿了」→ 暗示只能選藝廊！(C) lunch 與 launch 似音陷阱。",
+    "vocabItems": [
+      {
+        "word": "product launch",
+        "partOfSpeech": "n.",
+        "meaning": "新品發表會、產品上市"
+      }
+    ]
+  },
+  {
+    "id": "p2-s3-23",
+    "number": 23,
+    "accent": "AU",
+    "accentLabel": "澳式男聲",
+    "voice": "en-AU-WilliamNeural",
+    "questionType": "wh",
+    "questionTypeLabel": "Who 疑問句（間接回答）",
+    "prompt": "Who is giving the opening remarks at tomorrow's awards ceremony?",
+    "promptZh": "明天頒獎典禮的開場致詞是誰講？",
+    "options": [
+      "The store opens at ten.",
+      "She won the best design award.",
+      "Check the printed program—it was updated this morning."
+    ],
+    "optionsZh": [
+      "商店十點開門。",
+      "她贏得了最佳設計獎。",
+      "看一下紙本節目單——今天早上剛更新過。"
+    ],
+    "answerIndex": 2,
+    "explanation": "不確定名單時，指引去看更新後的節目單 (C) 是標準多益答法。",
+    "vocabItems": [
+      {
+        "word": "opening remarks",
+        "partOfSpeech": "n.",
+        "meaning": "開場致詞"
+      }
+    ]
+  },
+  {
+    "id": "p2-s3-24",
+    "number": 24,
+    "accent": "CA",
+    "accentLabel": "加式女聲",
+    "voice": "en-CA-ClaraNeural",
+    "questionType": "statement",
+    "questionTypeLabel": "直述句（800+）",
+    "prompt": "We ran out of name badges at the conference registration table.",
+    "promptZh": "研討會報到桌的名牌用完了。",
+    "options": [
+      "I forgot his last name.",
+      "The table seats eight people.",
+      "There's an extra box of blanks in the supply van."
+    ],
+    "optionsZh": [
+      "我忘了他的姓氏。",
+      "這張桌子可以坐八個人。",
+      "物資廂型車裡還有一箱備用的空白名牌。"
+    ],
+    "answerIndex": 2,
+    "explanation": "回報名牌用完，(C) 立刻提供備品位置「物資車裡有一箱空白的」。",
+    "vocabItems": [
+      {
+        "word": "name badge",
+        "partOfSpeech": "n.",
+        "meaning": "名牌、識別證"
+      }
+    ]
+  },
+  {
+    "id": "p2-s3-25",
+    "number": 25,
+    "accent": "US",
+    "accentLabel": "美式男聲",
+    "voice": "en-US-AndrewNeural",
+    "questionType": "yesno",
+    "questionTypeLabel": "間接疑問句",
+    "prompt": "Do you know if there's a direct bus from here to the ferry terminal?",
+    "promptZh": "你知道這裡有沒有直達渡輪碼頭的公車嗎？",
+    "options": [
+      "I bought a bus pass yesterday.",
+      "Route twelve stops right outside the pier.",
+      "The movie director is very famous."
+    ],
+    "optionsZh": [
+      "我昨天買了一張公車月票。",
+      "十二號公車就停在碼頭正外面。",
+      "那位電影導演非常有名。"
+    ],
+    "answerIndex": 1,
+    "explanation": "用 pier（碼頭）同義替換 ferry terminal，(B) 說明 12 號公車直達碼頭外。(C) director 與 direct 似音干擾。",
+    "vocabItems": [
+      {
+        "word": "ferry terminal",
+        "partOfSpeech": "n.",
+        "meaning": "渡輪碼頭、渡船站"
+      }
+    ]
+  },
+  {
+    "id": "p2-s3-26",
+    "number": 26,
+    "accent": "UK",
+    "accentLabel": "英式女聲",
+    "voice": "en-GB-SoniaNeural",
+    "questionType": "wh",
+    "questionTypeLabel": "Where 疑問句（間接回答）",
+    "prompt": "Where should the florist deliver the centerpieces for the gala?",
+    "promptZh": "花店應該把晚宴用的桌花送到哪裡？",
+    "options": [
+      "The flowers smell wonderful.",
+      "Have them drop everything off at the side entrance.",
+      "Around three o'clock sharp."
+    ],
+    "optionsZh": [
+      "這些花聞起來很香。",
+      "請他們把東西全部送到側門入口。",
+      "大約三點整。"
+    ],
+    "answerIndex": 1,
+    "explanation": "Where 問送貨地點，(B) 指示「送到側門入口（side entrance）」。",
+    "vocabItems": [
+      {
+        "word": "gala",
+        "partOfSpeech": "n.",
+        "meaning": "盛大晚宴、慶典"
+      }
+    ]
+  },
+  {
+    "id": "p2-s3-27",
+    "number": 27,
+    "accent": "AU",
+    "accentLabel": "澳式女聲",
+    "voice": "en-AU-NatashaNeural",
+    "questionType": "request",
+    "questionTypeLabel": "請求句（委婉拒絕）",
+    "prompt": "Would you mind giving me a ride to the airport tomorrow morning?",
+    "promptZh": "你介意明天早上順路載我去機場嗎？",
+    "options": [
+      "Yes, the airport is very crowded.",
+      "My car is still at the repair shop, unfortunately.",
+      "The amusement park ride was exciting."
+    ],
+    "optionsZh": [
+      "是的，機場非常擁擠。",
+      "真不巧，我的車還在修車廠。",
+      "遊樂園的遊樂設施很刺激。"
+    ],
+    "answerIndex": 1,
+    "explanation": "請求搭便車，(B) 說「車還在修車廠」委婉拒絕。(C) ride（搭便車 vs 遊樂設施）多義字陷阱。",
+    "vocabItems": [
+      {
+        "word": "repair shop",
+        "partOfSpeech": "n.",
+        "meaning": "修車廠、維修店"
+      }
+    ]
+  },
+  {
+    "id": "p2-s3-28",
+    "number": 28,
+    "accent": "CA",
+    "accentLabel": "加式男聲",
+    "voice": "en-CA-LiamNeural",
+    "questionType": "wh",
+    "questionTypeLabel": "Why 疑問句（反問語氣）",
+    "prompt": "Why is the main entrance to the exhibit hall roped off?",
+    "promptZh": "為什麼展覽廳的主入口拉起了封鎖線？",
+    "options": [
+      "Aren't they waxing the marble floors right now?",
+      "The hall holds five hundred people.",
+      "I bought some rope at the hardware store."
+    ],
+    "optionsZh": [
+      "他們現在不是正在給大理石地板打蠟嗎？",
+      "這個廳可以容納五百人。",
+      "我在五金行買了一些繩子。"
+    ],
+    "answerIndex": 0,
+    "explanation": "以反問句提供原因：(A)「他們現在不是在打蠟嗎？」。(C) rope 是 roped off 的字面干擾。",
+    "vocabItems": [
+      {
+        "word": "rope off",
+        "partOfSpeech": "phr.",
+        "meaning": "用繩索圍起、封鎖"
+      }
+    ]
+  },
+  {
+    "id": "p2-s3-29",
+    "number": 29,
+    "accent": "US",
+    "accentLabel": "美式女聲",
+    "voice": "en-US-JennyNeural",
+    "questionType": "statement",
+    "questionTypeLabel": "直述句（800+）",
+    "prompt": "I just noticed my name is misspelled on the conference schedule.",
+    "promptZh": "我剛發現研討會議程表上我的名字拼錯了。",
+    "options": [
+      "She missed the morning session.",
+      "We're right on schedule.",
+      "I'll have the event team fix it before the next print run."
+    ],
+    "optionsZh": [
+      "她錯過了早上的場次。",
+      "我們進度完全如期。",
+      "我會請活動團隊在下一批印刷前更正。"
+    ],
+    "answerIndex": 2,
+    "explanation": "反應名字拼錯，(C) 立刻承諾請活動團隊修正。(B) schedule 與 (A) missed / misspelled 皆為干擾。",
+    "vocabItems": [
+      {
+        "word": "misspelled",
+        "partOfSpeech": "adj.",
+        "meaning": "拼錯字的"
+      }
+    ]
+  },
+  {
+    "id": "p2-s3-30",
+    "number": 30,
+    "accent": "UK",
+    "accentLabel": "英式男聲",
+    "voice": "en-GB-RyanNeural",
+    "questionType": "yesno",
+    "questionTypeLabel": "Yes/No（條件式回答）",
+    "prompt": "Can I check out of the hotel at two o'clock instead of noon?",
+    "promptZh": "我可以下午兩點再退房，而不是中午十二點嗎？",
+    "options": [
+      "There's a small late-checkout fee for non-members.",
+      "Please check the weather forecast.",
+      "I checked my luggage at the counter."
+    ],
+    "optionsZh": [
+      "非會員需要酌收一小筆延遲退房費。",
+      "請查一下天氣預報。",
+      "我在櫃台托運了行李。"
+    ],
+    "answerIndex": 0,
+    "explanation": "詢問能否延後退房，(A) 說明條件「非會員需付小額延遲退房費」，為典型商務服務回答。",
+    "vocabItems": [
+      {
+        "word": "late checkout",
+        "partOfSpeech": "n.",
+        "meaning": "延遲退房"
+      }
+    ]
+  },
+  {
+    "id": "p2-s3-31",
+    "number": 31,
+    "accent": "AU",
+    "accentLabel": "澳式男聲",
+    "voice": "en-AU-WilliamNeural",
+    "questionType": "statement",
+    "questionTypeLabel": "直述句（850+）",
+    "prompt": "The shuttle bus to the expo center only runs once every hour.",
+    "promptZh": "去博覽會中心的接駁巴士每小時才一班。",
+    "options": [
+      "He runs a small bakery downtown.",
+      "Then let's split a cab so we don't miss the keynote.",
+      "The center closes at eight."
+    ],
+    "optionsZh": [
+      "他在市中心經營一家小麵包店。",
+      "那我們一起合搭計程車吧，免得錯過主題演講。",
+      "中心八點關門。"
+    ],
+    "answerIndex": 1,
+    "explanation": "對方指出接駁車班距太長，(B) 順勢提議「合搭計程車（split a cab）免得遲到」。(A) runs（行駛 vs 經營）多義字陷阱。",
+    "vocabItems": [
+      {
+        "word": "split a cab",
+        "partOfSpeech": "phr.",
+        "meaning": "合搭計程車、平分車資"
+      }
+    ]
+  }
+]

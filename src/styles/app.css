@@ -3920,3 +3920,49 @@
     display: none;
   }
 }
+
+
+.part2-set-switcher {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+
+.part2-set-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  border: var(--rule-hair) solid var(--color-rule);
+  background-color: var(--color-paper-3);
+  color: var(--color-ink-2);
+  font-size: 0.84rem;
+  transition: border-color var(--dur-short) var(--ease-out),
+    background-color var(--dur-short) var(--ease-out),
+    color var(--dur-short) var(--ease-out);
+}
+
+.part2-set-btn:hover {
+  border-color: var(--color-rule-2);
+  color: var(--color-ink);
+}
+
+.part2-set-btn.is-active {
+  background-color: var(--color-accent-soft);
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+.part2-set-count {
+  font-family: var(--font-outlier);
+  font-size: 0.76rem;
+  color: var(--color-muted);
+}
+
+.part2-set-btn.is-active .part2-set-count {
+  color: var(--color-accent);
+}

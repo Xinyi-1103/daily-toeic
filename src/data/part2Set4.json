@@ -1,0 +1,652 @@
+[
+  {
+    "id": "p2-s4-07",
+    "number": 7,
+    "accent": "CA",
+    "accentLabel": "加式女聲",
+    "voice": "en-CA-ClaraNeural",
+    "questionType": "wh",
+    "questionTypeLabel": "Where 疑問句",
+    "prompt": "Where do I return this defective wireless keyboard?",
+    "promptZh": "我該去哪裡退還這把有瑕疵的無線鍵盤？",
+    "options": [
+      "Yes, it connects wirelessly.",
+      "At the customer service counter on level one.",
+      "Within thirty days of purchase."
+    ],
+    "optionsZh": [
+      "是的，它是無線連接的。",
+      "在一樓的客戶服務櫃台。",
+      "購買後三十天內。"
+    ],
+    "answerIndex": 1,
+    "explanation": "Where 問退貨地點，(B) 一樓客服櫃台。(C) 回答時間期限，是常見干擾。",
+    "vocabItems": [
+      { "word": "defective", "partOfSpeech": "adj.", "meaning": "有瑕疵的、故障的" }
+    ]
+  },
+  {
+    "id": "p2-s4-08",
+    "number": 8,
+    "accent": "US",
+    "accentLabel": "美式男聲",
+    "voice": "en-US-AndrewNeural",
+    "questionType": "wh",
+    "questionTypeLabel": "Who 疑問句",
+    "prompt": "Who negotiates the bulk pricing contracts with our packaging vendors?",
+    "promptZh": "誰負責跟包裝供應商洽談大量採購合約價格？",
+    "options": [
+      "In cardboard boxes.",
+      "Around ten percent off.",
+      "The senior procurement manager."
+    ],
+    "optionsZh": [
+      "裝在紙箱裡。",
+      "大約打九折。",
+      "資深採購經理。"
+    ],
+    "answerIndex": 2,
+    "explanation": "Who 問負責人員，(C) 資深採購經理（procurement manager）。",
+    "vocabItems": [
+      { "word": "procurement", "partOfSpeech": "n.", "meaning": "採購、取得" }
+    ]
+  },
+  {
+    "id": "p2-s4-09",
+    "number": 9,
+    "accent": "UK",
+    "accentLabel": "英式女聲",
+    "voice": "en-GB-SoniaNeural",
+    "questionType": "wh",
+    "questionTypeLabel": "When 疑問句",
+    "prompt": "When will the refund appear on my credit card statement?",
+    "promptZh": "退款什麼時候會出現在我的信用卡帳單上？",
+    "options": [
+      "Within five to seven business days.",
+      "By credit card or debit card.",
+      "Please keep your original receipt."
+    ],
+    "optionsZh": [
+      "五到七個工作天內。",
+      "用信用卡或簽帳金融卡。",
+      "請保留您的原始收據。"
+    ],
+    "answerIndex": 0,
+    "explanation": "When 問時間，(A) 五到七個工作天內，為客服退款高頻句型。",
+    "vocabItems": [
+      { "word": "refund", "partOfSpeech": "n./v.", "meaning": "退款" }
+    ]
+  },
+  {
+    "id": "p2-s4-10",
+    "number": 10,
+    "accent": "AU",
+    "accentLabel": "澳式男聲",
+    "voice": "en-AU-WilliamNeural",
+    "questionType": "yesno",
+    "questionTypeLabel": "Yes/No 疑問句",
+    "prompt": "Did the accounting department finalize the third-quarter expense report?",
+    "promptZh": "會計部門定案第三季費用報告了嗎？",
+    "options": [
+      "The third floor is under renovation.",
+      "Not yet—they're waiting on a few travel receipts.",
+      "Yes, it was very expensive."
+    ],
+    "optionsZh": [
+      "三樓正在整修。",
+      "還沒——他們還在等幾張差旅收據。",
+      "是的，它非常昂貴。"
+    ],
+    "answerIndex": 1,
+    "explanation": "(B) 否定回答並說明進度「還在等幾張收據」。(C) expensive 與 expense 為衍生字陷阱。",
+    "vocabItems": [
+      { "word": "finalize", "partOfSpeech": "v.", "meaning": "定案、完成最後步驟" }
+    ]
+  },
+  {
+    "id": "p2-s4-11",
+    "number": 11,
+    "accent": "CA",
+    "accentLabel": "加式男聲",
+    "voice": "en-CA-LiamNeural",
+    "questionType": "wh",
+    "questionTypeLabel": "How 疑問句",
+    "prompt": "How would you like to pay for your catering deposit?",
+    "promptZh": "請問您想用什麼方式支付外燴訂金？",
+    "options": [
+      "I deposited the check at the bank.",
+      "For about sixty guests.",
+      "We can process a wire transfer today."
+    ],
+    "optionsZh": [
+      "我把支票存進銀行了。",
+      "大約六十位賓客。",
+      "我們今天可以辦理電匯。"
+    ],
+    "answerIndex": 2,
+    "explanation": "How would you like to pay 問付款方式，(C) 電匯（wire transfer）。(A) deposit（訂金 vs 存款）多義字干擾。",
+    "vocabItems": [
+      { "word": "wire transfer", "partOfSpeech": "n.", "meaning": "電匯、銀行轉帳" }
+    ]
+  },
+  {
+    "id": "p2-s4-12",
+    "number": 12,
+    "accent": "US",
+    "accentLabel": "美式女聲",
+    "voice": "en-US-JennyNeural",
+    "questionType": "choice",
+    "questionTypeLabel": "選擇疑問句（or）",
+    "prompt": "Do you want the replacement monitor delivered to your home or your office?",
+    "promptZh": "您希望把替換的螢幕送到住家還是辦公室？",
+    "options": [
+      "Yes, I monitored the shipment.",
+      "My office address is easier, since someone is always at reception.",
+      "It arrived yesterday morning."
+    ],
+    "optionsZh": [
+      "是的，我有監控貨運。",
+      "寄到辦公室比較方便，因為櫃台隨時有人。",
+      "它昨天早上到的。"
+    ],
+    "answerIndex": 1,
+    "explanation": "(B) 明確選擇辦公室並附理由。(A) monitored（動詞監控）是 monitor（名詞螢幕）的同字陷阱。",
+    "vocabItems": [
+      { "word": "replacement", "partOfSpeech": "n.", "meaning": "替換品、替代人員" }
+    ]
+  },
+  {
+    "id": "p2-s4-13",
+    "number": 13,
+    "accent": "UK",
+    "accentLabel": "英式男聲",
+    "voice": "en-GB-RyanNeural",
+    "questionType": "wh",
+    "questionTypeLabel": "Why 疑問句",
+    "prompt": "Why was there an extra charge on our monthly utility bill?",
+    "promptZh": "為什麼我們這個月的水電費帳單多了一筆費用？",
+    "options": [
+      "I need to charge my phone.",
+      "In the envelope on the table.",
+      "Our electricity rates went up at the start of summer."
+    ],
+    "optionsZh": [
+      "我需要幫手機充電。",
+      "在桌上的信封裡。",
+      "電費費率在夏天開始時調漲了。"
+    ],
+    "answerIndex": 2,
+    "explanation": "Why 問原因，(C) 說明夏初電費調漲。(A) charge（費用 vs 充電）多義字陷阱。",
+    "vocabItems": [
+      { "word": "utility bill", "partOfSpeech": "n.", "meaning": "水電瓦斯費帳單" }
+    ]
+  },
+  {
+    "id": "p2-s4-14",
+    "number": 14,
+    "accent": "AU",
+    "accentLabel": "澳式女聲",
+    "voice": "en-AU-NatashaNeural",
+    "questionType": "request",
+    "questionTypeLabel": "請求句",
+    "prompt": "Could you send me a revised quote that includes shipping and handling?",
+    "promptZh": "可以寄給我一份包含運費與處理費的修改版報價單嗎？",
+    "options": [
+      "I'll have an updated estimate in your inbox within an hour.",
+      "That's a famous quote from a novel.",
+      "The ship sailed at dawn."
+    ],
+    "optionsZh": [
+      "我一小時內會把更新後的估價單寄到您的信箱。",
+      "那是小說裡的一句名言。",
+      "船在黎明時啟航了。"
+    ],
+    "answerIndex": 0,
+    "explanation": "(A) 用 estimate 同義替換 quote（報價單）。(B) quote（報價 vs 名言）與 (C) ship 皆為干擾。",
+    "vocabItems": [
+      { "word": "quote", "partOfSpeech": "n.", "meaning": "報價單、估價" }
+    ]
+  },
+  {
+    "id": "p2-s4-15",
+    "number": 15,
+    "accent": "CA",
+    "accentLabel": "加式女聲",
+    "voice": "en-CA-ClaraNeural",
+    "questionType": "wh",
+    "questionTypeLabel": "How many 疑問句",
+    "prompt": "How many units of the new smart thermostat are currently in stock?",
+    "promptZh": "新款智慧恆溫器目前有多少庫存？",
+    "options": [
+      "The stock market closed higher today.",
+      "Let me check the inventory system for you.",
+      "They sell for eighty dollars each."
+    ],
+    "optionsZh": [
+      "股市今天收高。",
+      "讓我幫您查一下庫存系統。",
+      "它們每個售價八十美元。"
+    ],
+    "answerIndex": 1,
+    "explanation": "客服常見間接回答：(B)「讓我幫您查庫存系統」。(A) stock（庫存 vs 股票）多義字陷阱。",
+    "vocabItems": [
+      { "word": "inventory", "partOfSpeech": "n.", "meaning": "庫存、存貨清單" }
+    ]
+  },
+  {
+    "id": "p2-s4-16",
+    "number": 16,
+    "accent": "US",
+    "accentLabel": "美式男聲",
+    "voice": "en-US-AndrewNeural",
+    "questionType": "yesno",
+    "questionTypeLabel": "附加問句",
+    "prompt": "This extended warranty covers accidental screen damage, doesn't it?",
+    "promptZh": "這份延長保固有涵蓋螢幕意外損壞，對吧？",
+    "options": [
+      "I screened the applicants yesterday.",
+      "The cover is dark blue.",
+      "Yes, with a small service deductible."
+    ],
+    "optionsZh": [
+      "我昨天篩選過應徵者了。",
+      "封面是深藍色的。",
+      "有的，只需負擔一小筆維修自付額。"
+    ],
+    "answerIndex": 2,
+    "explanation": "(C) 正面確認並補充條件「需付小額自付額」。(A) screen 與 (B) cover 皆為多義字陷阱。",
+    "vocabItems": [
+      { "word": "deductible", "partOfSpeech": "n.", "meaning": "（保險／保固）自付額" }
+    ]
+  },
+  {
+    "id": "p2-s4-17",
+    "number": 17,
+    "accent": "UK",
+    "accentLabel": "英式女聲",
+    "voice": "en-GB-SoniaNeural",
+    "questionType": "statement",
+    "questionTypeLabel": "直述句（750+）",
+    "prompt": "The barcode scanner at register three keeps freezing.",
+    "promptZh": "三號收銀機的條碼掃描器一直當機。",
+    "options": [
+      "Let's swap it with the spare unit from the back office.",
+      "It's freezing outside today.",
+      "Please register online before Friday."
+    ],
+    "optionsZh": [
+      "我們拿後方辦公室的備用機來替換吧。",
+      "今天外面冷得要命。",
+      "請在週五前線上註冊。"
+    ],
+    "answerIndex": 0,
+    "explanation": "收銀設備當機，(A) 立刻提出換備用機的解決方案。(B) freezing（當機 vs 寒冷）與 (C) register（收銀機 vs 註冊）皆為多義字陷阱。",
+    "vocabItems": [
+      { "word": "register", "partOfSpeech": "n.", "meaning": "收銀機" }
+    ]
+  },
+  {
+    "id": "p2-s4-18",
+    "number": 18,
+    "accent": "AU",
+    "accentLabel": "澳式男聲",
+    "voice": "en-AU-WilliamNeural",
+    "questionType": "suggestion",
+    "questionTypeLabel": "建議句",
+    "prompt": "Why don't we offer free shipping on orders over fifty dollars?",
+    "promptZh": "我們何不推出滿五十美元免運費的優惠呢？",
+    "options": [
+      "Because the order was canceled.",
+      "That could definitely boost our average cart size.",
+      "The store is open until nine."
+    ],
+    "optionsZh": [
+      "因為訂單取消了。",
+      "那肯定能提升我們的平均客單價。",
+      "商店開到九點。"
+    ],
+    "answerIndex": 1,
+    "explanation": "針對行銷提議，(B) 評估正面效益「能提升平均購物車金額」。",
+    "vocabItems": [
+      { "word": "boost", "partOfSpeech": "v.", "meaning": "提升、促進" }
+    ]
+  },
+  {
+    "id": "p2-s4-19",
+    "number": 19,
+    "accent": "CA",
+    "accentLabel": "加式男聲",
+    "voice": "en-CA-LiamNeural",
+    "questionType": "wh",
+    "questionTypeLabel": "What 疑問句",
+    "prompt": "What is the minimum order quantity for custom-printed tote bags?",
+    "promptZh": "客製印刷托特包的最低訂購量是多少？",
+    "options": [
+      "The print quality is excellent.",
+      "In navy blue or canvas white.",
+      "Two hundred bags per design."
+    ],
+    "optionsZh": [
+      "印刷品質非常好。",
+      "有海軍藍或帆布白。",
+      "每款設計兩百個袋子。"
+    ],
+    "answerIndex": 2,
+    "explanation": "minimum order quantity（MOQ）問最低訂購數量，選 (C) 每款兩百個。(A) quality 與 quantity 經典似音陷阱！",
+    "vocabItems": [
+      { "word": "quantity", "partOfSpeech": "n.", "meaning": "數量" }
+    ]
+  },
+  {
+    "id": "p2-s4-20",
+    "number": 20,
+    "accent": "US",
+    "accentLabel": "美式女聲",
+    "voice": "en-US-JennyNeural",
+    "questionType": "yesno",
+    "questionTypeLabel": "否定疑問句",
+    "prompt": "Didn't the supplier include the packing slip inside the crate?",
+    "promptZh": "供應商沒有把裝箱單放進貨箱裡嗎？",
+    "options": [
+      "I checked everywhere, and it's missing.",
+      "Be careful not to slip on the wet floor.",
+      "We packed our bags last night."
+    ],
+    "optionsZh": [
+      "我到處都找過了，確實不見了。",
+      "小心別在濕地板上滑倒。",
+      "我們昨晚就打包好行李了。"
+    ],
+    "answerIndex": 0,
+    "explanation": "(A) 確認找遍了確實沒放進去。(B) slip（裝箱單 vs 滑倒）多義字陷阱。",
+    "vocabItems": [
+      { "word": "packing slip", "partOfSpeech": "n.", "meaning": "裝箱單、出貨明細單" }
+    ]
+  },
+  {
+    "id": "p2-s4-21",
+    "number": 21,
+    "accent": "UK",
+    "accentLabel": "英式男聲",
+    "voice": "en-GB-RyanNeural",
+    "questionType": "wh",
+    "questionTypeLabel": "Which 疑問句",
+    "prompt": "Which budget code should I use for client lunch receipts?",
+    "promptZh": "客戶午餐收據我應該填哪一個預算代碼？",
+    "options": [
+      "The lunch menu changes daily.",
+      "Use code 405 for business entertainment.",
+      "I forgot my zip code."
+    ],
+    "optionsZh": [
+      "午餐菜單每天更換。",
+      "請填商務交際費代碼 405。",
+      "我忘了我的郵遞區號。"
+    ],
+    "answerIndex": 1,
+    "explanation": "Which budget code 問會計科目代碼，(B) 直接給出代碼 405。",
+    "vocabItems": [
+      { "word": "budget code", "partOfSpeech": "n.", "meaning": "預算代碼、會計科目代號" }
+    ]
+  },
+  {
+    "id": "p2-s4-22",
+    "number": 22,
+    "accent": "AU",
+    "accentLabel": "澳式女聲",
+    "voice": "en-AU-NatashaNeural",
+    "questionType": "choice",
+    "questionTypeLabel": "選擇疑問句（間接回答）",
+    "prompt": "Would you like a full refund or store credit for the returned jacket?",
+    "promptZh": "退回這件外套，您想要全額退款還是商店抵用金？",
+    "options": [
+      "Yes, my credit score is high.",
+      "It's quite chilly tonight.",
+      "Since I don't have the receipt, store credit is fine."
+    ],
+    "optionsZh": [
+      "是的，我的信用分數很高。",
+      "今晚相當涼爽。",
+      "既然我沒帶收據，商店抵用金就可以了。"
+    ],
+    "answerIndex": 2,
+    "explanation": "(C) 考量沒帶收據而選擇商店抵用金（store credit）。",
+    "vocabItems": [
+      { "word": "store credit", "partOfSpeech": "n.", "meaning": "商店抵用金／購物金" }
+    ]
+  },
+  {
+    "id": "p2-s4-23",
+    "number": 23,
+    "accent": "CA",
+    "accentLabel": "加式女聲",
+    "voice": "en-CA-ClaraNeural",
+    "questionType": "wh",
+    "questionTypeLabel": "Who 疑問句（間接回答）",
+    "prompt": "Who authorized the overtime pay for last weekend's warehouse shift?",
+    "promptZh": "誰核准了上週末倉庫輪班的加班費？",
+    "options": [
+      "The operations director has to sign off on all overtime.",
+      "The author is signing books today.",
+      "Yes, we worked until midnight."
+    ],
+    "optionsZh": [
+      "所有加班費都必須由營運總監簽核。",
+      "作者今天在舉辦簽書會。",
+      "是的，我們工作到午夜。"
+    ],
+    "answerIndex": 0,
+    "explanation": "(A) 透過公司制度間接指出是營運總監核准的。(B) author 與 authorized 為似音陷阱。",
+    "vocabItems": [
+      { "word": "authorize", "partOfSpeech": "v.", "meaning": "授權、核准" }
+    ]
+  },
+  {
+    "id": "p2-s4-24",
+    "number": 24,
+    "accent": "US",
+    "accentLabel": "美式男聲",
+    "voice": "en-US-AndrewNeural",
+    "questionType": "statement",
+    "questionTypeLabel": "直述句（800+）",
+    "prompt": "A customer just called saying two items were missing from her delivery.",
+    "promptZh": "剛才有位客戶打來說她收到的包裹少了兩樣商品。",
+    "options": [
+      "I missed the eight o'clock bus.",
+      "Pull up her order number and I'll arrange an express reshipment.",
+      "The delivery truck is blue."
+    ],
+    "optionsZh": [
+      "我錯過了八點的公車。",
+      "調出她的訂單編號，我來安排急件補寄。",
+      "送貨卡車是藍色的。"
+    ],
+    "answerIndex": 1,
+    "explanation": "客訴漏寄商品，(B) 立刻指示「調訂單編號、安排急件補寄」。",
+    "vocabItems": [
+      { "word": "reshipment", "partOfSpeech": "n.", "meaning": "重新寄送、補寄" }
+    ]
+  },
+  {
+    "id": "p2-s4-25",
+    "number": 25,
+    "accent": "UK",
+    "accentLabel": "英式女聲",
+    "voice": "en-GB-SoniaNeural",
+    "questionType": "yesno",
+    "questionTypeLabel": "間接疑問句",
+    "prompt": "Do you know whether our corporate discount applies to online orders?",
+    "promptZh": "你知道我們的企業折扣是否適用於線上訂單嗎？",
+    "options": [
+      "He counted the boxes twice.",
+      "Wait in line by the door.",
+      "You just need to enter the promo code at checkout."
+    ],
+    "optionsZh": [
+      "他把箱子數了兩遍。",
+      "請在門邊排隊。",
+      "結帳時輸入優惠碼就可以了。"
+    ],
+    "answerIndex": 2,
+    "explanation": "(C) 直接說明使用方式「結帳輸優惠碼即可」，間接回答「適用」。",
+    "vocabItems": [
+      { "word": "promo code", "partOfSpeech": "n.", "meaning": "優惠代碼、折扣碼" }
+    ]
+  },
+  {
+    "id": "p2-s4-26",
+    "number": 26,
+    "accent": "AU",
+    "accentLabel": "澳式男聲",
+    "voice": "en-AU-WilliamNeural",
+    "questionType": "wh",
+    "questionTypeLabel": "Where 疑問句（間接回答）",
+    "prompt": "Where can I view last year's audited financial statements?",
+    "promptZh": "我在哪裡可以看到去年經稽核的財務報表？",
+    "options": [
+      "They're posted under the investor relations tab on our website.",
+      "The view from this window is amazing.",
+      "It was a very clear statement."
+    ],
+    "optionsZh": [
+      "它們公佈在我們網站的投資人關係分頁下。",
+      "這扇窗戶看出去的風景很棒。",
+      "那是一份非常清楚的聲明。"
+    ],
+    "answerIndex": 0,
+    "explanation": "Where 問財報位置，(A) 指出在官網的投資人關係分頁。(B) view（查閱 vs 風景）多義字陷阱。",
+    "vocabItems": [
+      { "word": "financial statement", "partOfSpeech": "n.", "meaning": "財務報表" }
+    ]
+  },
+  {
+    "id": "p2-s4-27",
+    "number": 27,
+    "accent": "CA",
+    "accentLabel": "加式男聲",
+    "voice": "en-CA-LiamNeural",
+    "questionType": "request",
+    "questionTypeLabel": "請求句（委婉調整）",
+    "prompt": "Could you process this vendor payment before noon today?",
+    "promptZh": "你今天中午前可以處理這筆供應商款項嗎？",
+    "options": [
+      "The bank transfer cutoff already passed, so it'll go out first thing tomorrow.",
+      "Let's have lunch at noon.",
+      "Yes, the vendor sells coffee beans."
+    ],
+    "optionsZh": [
+      "銀行轉帳截止時間已經過了，所以明天一早會匯出。",
+      "我們中午一起吃午飯吧。",
+      "是的，這家供應商賣咖啡豆。"
+    ],
+    "answerIndex": 0,
+    "explanation": "(A) 說明銀行轉帳已過截止時間，改於明早第一時間匯出，屬於高頻商務婉拒與替代方案。",
+    "vocabItems": [
+      { "word": "cutoff", "partOfSpeech": "n.", "meaning": "截止時間、期限" }
+    ]
+  },
+  {
+    "id": "p2-s4-28",
+    "number": 28,
+    "accent": "US",
+    "accentLabel": "美式女聲",
+    "voice": "en-US-JennyNeural",
+    "questionType": "wh",
+    "questionTypeLabel": "Why 疑問句（反問語氣）",
+    "prompt": "Why did the total on this invoice change from the original estimate?",
+    "promptZh": "為什麼這張發票的總金額跟原本的估價不同？",
+    "options": [
+      "I have some loose change in my pocket.",
+      "Didn't we add express installation after the quote was sent?",
+      "The voice mail is full."
+    ],
+    "optionsZh": [
+      "我口袋裡有一些零錢。",
+      "報價寄出後我們不是又加了急件安裝服務嗎？",
+      "語音信箱滿了。"
+    ],
+    "answerIndex": 1,
+    "explanation": "反問句解釋金額變動原因 (B)。(A) change（變動 vs 零錢）與 (C) voice / invoice 皆為陷阱。",
+    "vocabItems": [
+      { "word": "estimate", "partOfSpeech": "n.", "meaning": "估價單、預估金額" }
+    ]
+  },
+  {
+    "id": "p2-s4-29",
+    "number": 29,
+    "accent": "UK",
+    "accentLabel": "英式男聲",
+    "voice": "en-GB-RyanNeural",
+    "questionType": "statement",
+    "questionTypeLabel": "直述句（800+）",
+    "prompt": "This loyalty membership is about to expire at the end of the month.",
+    "promptZh": "這張會員卡月底就要到期了。",
+    "options": [
+      "It's inspiring to work with such a dedicated team.",
+      "You can renew it online and keep all your reward points.",
+      "The month of April has thirty days."
+    ],
+    "optionsZh": [
+      "跟這麼敬業的團隊合作很鼓舞人心。",
+      "您可以在線上續約並保留所有紅利點數。",
+      "四月有三十天。"
+    ],
+    "answerIndex": 1,
+    "explanation": "提醒會員即將到期，(B) 說明線上續約可保留點數。(A) inspiring 與 expire 似音陷阱。",
+    "vocabItems": [
+      { "word": "expire", "partOfSpeech": "v.", "meaning": "到期、失效" }
+    ]
+  },
+  {
+    "id": "p2-s4-30",
+    "number": 30,
+    "accent": "AU",
+    "accentLabel": "澳式女聲",
+    "voice": "en-AU-NatashaNeural",
+    "questionType": "yesno",
+    "questionTypeLabel": "Yes/No（條件式回答）",
+    "prompt": "Can I exchange these hiking boots for a larger size?",
+    "promptZh": "我可以將這雙登山靴換成大一號的尺寸嗎？",
+    "options": [
+      "The exchange rate went up yesterday.",
+      "I love hiking in the mountains.",
+      "Provided they haven't been worn outdoors."
+    ],
+    "optionsZh": [
+      "匯率昨天上漲了。",
+      "我喜歡去山裡健行。",
+      "只要還沒穿到戶外過就可以。"
+    ],
+    "answerIndex": 2,
+    "explanation": "還記得你能力測驗錯的 provided 嗎？(C) Provided...（只要……就可以）正是條件式換貨回答！(A) exchange rate（匯率）為同字干擾。",
+    "vocabItems": [
+      { "word": "exchange", "partOfSpeech": "v.", "meaning": "換貨、交換" }
+    ]
+  },
+  {
+    "id": "p2-s4-31",
+    "number": 31,
+    "accent": "CA",
+    "accentLabel": "加式女聲",
+    "voice": "en-CA-ClaraNeural",
+    "questionType": "statement",
+    "questionTypeLabel": "直述句（850+）",
+    "prompt": "We exceeded our department's printing budget for this quarter.",
+    "promptZh": "我們部門這一季的印刷預算超支了。",
+    "options": [
+      "Let's move all internal handouts to digital-only starting Monday.",
+      "She succeeded in winning the contract.",
+      "The quarter-final match is tonight."
+    ],
+    "optionsZh": [
+      "從週一開始，我們把所有內部講義全面改為純電子版吧。",
+      "她成功贏得了這份合約。",
+      "八強賽在今晚舉行。"
+    ],
+    "answerIndex": 0,
+    "explanation": "印刷預算超支 → (A) 提出節省成本對策「內部講義改純電子版」。(B) succeeded 與 exceeded 似音陷阱。",
+    "vocabItems": [
+      { "word": "exceed", "partOfSpeech": "v.", "meaning": "超過、超出（預算／限制）" }
+    ]
+  }
+]

@@ -295,6 +295,14 @@ export function Part2Stage({
     })
   }
 
+  const handleSwitchSet = (nextSetId) => {
+    stopAudio()
+    setSavedState((prev) => ({
+      ...prev,
+      activeSetId: nextSetId,
+    }))
+  }
+
   const handleResetSet = () => {
     stopAudio()
     setSavedState((prev) => {
@@ -407,6 +415,31 @@ export function Part2Stage({
               答對 <strong>{setStats.correct}</strong> 題
             </span>
           </div>
+        </div>
+
+        {/* Set Switcher */}
+        <div className="part2-set-switcher" role="tablist" aria-label="Part 2 回數選擇">
+          {PART2_SETS.map((set) => {
+            const doneCount = set.questions.filter(
+              (q) => savedState.answers[q.id] !== undefined
+            ).length
+            const isSelected = set.id === activeSet.id
+            return (
+              <button
+                key={set.id}
+                type="button"
+                role="tab"
+                aria-selected={isSelected}
+                className={`part2-set-btn ${isSelected ? 'is-active' : ''}`}
+                onClick={() => handleSwitchSet(set.id)}
+              >
+                <span className="part2-set-label">{set.label}</span>
+                <span className="part2-set-count">
+                  {doneCount}/{set.questions.length}
+                </span>
+              </button>
+            )
+          })}
         </div>
 
         <div className="part2-controls-row">

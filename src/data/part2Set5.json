@@ -1,0 +1,652 @@
+[
+  {
+    "id": "p2-s5-07",
+    "number": 7,
+    "accent": "US",
+    "accentLabel": "美式女聲",
+    "voice": "en-US-JennyNeural",
+    "questionType": "wh",
+    "questionTypeLabel": "Where 疑問句（間接回答）",
+    "prompt": "Where did the architect leave the updated floor plans?",
+    "promptZh": "建築師把更新後的平面圖放在哪裡了？",
+    "options": [
+      "We plan to start construction in May.",
+      "I think she e-mailed them to the project lead instead.",
+      "On the second floor of the annex."
+    ],
+    "optionsZh": [
+      "我們計畫五月開始施工。",
+      "我想她改成用電子郵件寄給專案負責人了。",
+      "在附樓的二樓。"
+    ],
+    "answerIndex": 1,
+    "explanation": "高分陷阱題：(C) 故意用 floor（二樓）呼應原題 floor plans（平面圖），但實際上建築師並沒有放紙本，而是 (B) 改用 Email 寄給專案負責人。",
+    "vocabItems": [
+      { "word": "floor plan", "partOfSpeech": "n.", "meaning": "（建築）平面圖" }
+    ]
+  },
+  {
+    "id": "p2-s5-08",
+    "number": 8,
+    "accent": "UK",
+    "accentLabel": "英式男聲",
+    "voice": "en-GB-RyanNeural",
+    "questionType": "wh",
+    "questionTypeLabel": "Who 疑問句（間接回答）",
+    "prompt": "Who is going to present the market research findings to the board?",
+    "promptZh": "誰要向董事會簡報市場調查結果？",
+    "options": [
+      "I bought a nice birthday present.",
+      "The grocery market closes at ten.",
+      "They haven't decided between Mark and Priya yet."
+    ],
+    "optionsZh": [
+      "我買了一份很棒的生日禮物。",
+      "生鮮市場十點關門。",
+      "他們還沒決定要由 Mark 還是 Priya 來報告。"
+    ],
+    "answerIndex": 2,
+    "explanation": "多益 800+ 常見「尚未決定」答法 (C)。(A) present（簡報 vs 禮物）與 (B) market 皆為多義字陷阱。",
+    "vocabItems": [
+      { "word": "findings", "partOfSpeech": "n.", "meaning": "（調查／研究）結果、發現" }
+    ]
+  },
+  {
+    "id": "p2-s5-09",
+    "number": 9,
+    "accent": "AU",
+    "accentLabel": "澳式女聲",
+    "voice": "en-AU-NatashaNeural",
+    "questionType": "wh",
+    "questionTypeLabel": "When 疑問句（條件回答）",
+    "prompt": "When will the new downtown branch officially open to the public?",
+    "promptZh": "市中心新分店什麼時候正式對外開幕？",
+    "options": [
+      "As soon as the city approves our safety inspection.",
+      "The store is open until nine on Fridays.",
+      "Right across from the library."
+    ],
+    "optionsZh": [
+      "市政府一核准我們的安全檢查就會開幕。",
+      "這家店週五營業到九點。",
+      "就在圖書館正對面。"
+    ],
+    "answerIndex": 0,
+    "explanation": "When 問時間，高分題常不給具體日期，而是給前提條件 (A) As soon as...（一……就……）。",
+    "vocabItems": [
+      { "word": "inspection", "partOfSpeech": "n.", "meaning": "檢查、檢驗" }
+    ]
+  },
+  {
+    "id": "p2-s5-10",
+    "number": 10,
+    "accent": "CA",
+    "accentLabel": "加式男聲",
+    "voice": "en-CA-LiamNeural",
+    "questionType": "yesno",
+    "questionTypeLabel": "Yes/No（反問回答）",
+    "prompt": "Did you get a chance to review the draft proposal I sent over?",
+    "promptZh": "你有機會看過我寄過去的提案草稿了嗎？",
+    "options": [
+      "There's a slight draft coming from that window.",
+      "Wasn't it only sent ten minutes ago?",
+      "Yes, we proposed a new schedule."
+    ],
+    "optionsZh": [
+      "那扇窗戶有一點穿堂風吹進來。",
+      "那不是十分鐘前才寄來的嗎？",
+      "是的，我們提議了新時程。"
+    ],
+    "answerIndex": 1,
+    "explanation": "(B) 用反問句委婉表達「你十分鐘前才剛寄，我當然還沒來得及看」。(A) draft（草稿 vs 穿堂風）多義字陷阱。",
+    "vocabItems": [
+      { "word": "draft", "partOfSpeech": "n.", "meaning": "草稿、草案" }
+    ]
+  },
+  {
+    "id": "p2-s5-11",
+    "number": 11,
+    "accent": "US",
+    "accentLabel": "美式男聲",
+    "voice": "en-US-AndrewNeural",
+    "questionType": "wh",
+    "questionTypeLabel": "How 疑問句（間接回答）",
+    "prompt": "How well did the new mobile app perform during beta testing?",
+    "promptZh": "新款手機 App 在測試期間表現得如何？",
+    "options": [
+      "The orchestra performed magnificently.",
+      "I tested negative for the flu.",
+      "Feedback was overwhelmingly positive, aside from a few minor bugs."
+    ],
+    "optionsZh": [
+      "交響樂團演出非常精彩。",
+      "我流感檢測呈陰性。",
+      "除了幾個小錯誤外，回饋壓倒性地正面。"
+    ],
+    "answerIndex": 2,
+    "explanation": "How well 問表現評價，(C) 給出具體評估「除了小 bug 外回饋極佳」。",
+    "vocabItems": [
+      { "word": "overwhelmingly", "partOfSpeech": "adv.", "meaning": "壓倒性地、極大地" }
+    ]
+  },
+  {
+    "id": "p2-s5-12",
+    "number": 12,
+    "accent": "UK",
+    "accentLabel": "英式女聲",
+    "voice": "en-GB-SoniaNeural",
+    "questionType": "choice",
+    "questionTypeLabel": "選擇疑問句（皆非）",
+    "prompt": "Are we launching the ad campaign on television or in print magazines?",
+    "promptZh": "我們要在電視還是平面雜誌上投放這波廣告？",
+    "options": [
+      "Neither—we're focusing our entire budget on social media.",
+      "Yes, I watched that program last night.",
+      "Please print two copies for me."
+    ],
+    "optionsZh": [
+      "兩者都不是——我們把全部預算集中在社群媒體上。",
+      "是的，我昨晚看了那個節目。",
+      "請幫我印兩份。"
+    ],
+    "answerIndex": 0,
+    "explanation": "高階選擇疑問句常考「Neither（兩者皆非）＋ 第三方案」：(A) 改投社群媒體。",
+    "vocabItems": [
+      { "word": "campaign", "partOfSpeech": "n.", "meaning": "（廣告／行銷）活動" }
+    ]
+  },
+  {
+    "id": "p2-s5-13",
+    "number": 13,
+    "accent": "AU",
+    "accentLabel": "澳式男聲",
+    "voice": "en-AU-WilliamNeural",
+    "questionType": "wh",
+    "questionTypeLabel": "Why 疑問句（間接回答）",
+    "prompt": "Why are all the lights still on in the design studio?",
+    "promptZh": "為什麼設計工作室的燈還全部亮著？",
+    "options": [
+      "The suitcase is surprisingly light.",
+      "The packaging team is working late to meet tomorrow's deadline.",
+      "Turn left at the traffic light."
+    ],
+    "optionsZh": [
+      "這個行李箱出奇地輕。",
+      "包裝團隊正在加班趕明天的截止期限。",
+      "在紅綠燈處左轉。"
+    ],
+    "answerIndex": 1,
+    "explanation": "(B) 說明包裝團隊在加班，自然解釋了燈還亮著的原因。(A)(C) 皆為 light 多義字陷阱。",
+    "vocabItems": [
+      { "word": "studio", "partOfSpeech": "n.", "meaning": "工作室、攝影棚" }
+    ]
+  },
+  {
+    "id": "p2-s5-14",
+    "number": 14,
+    "accent": "CA",
+    "accentLabel": "加式女聲",
+    "voice": "en-CA-ClaraNeural",
+    "questionType": "request",
+    "questionTypeLabel": "請求句（委婉拒絕）",
+    "prompt": "Could you possibly finish translating the user guide by four o'clock?",
+    "promptZh": "你有辦法在四點前把使用手冊翻譯完嗎？",
+    "options": [
+      "The tour guide spoke three languages.",
+      "I'll finish my coffee in a minute.",
+      "There are still twelve pages left, so tomorrow morning is more realistic."
+    ],
+    "optionsZh": [
+      "導遊會說三種語言。",
+      "我馬上就喝完咖啡。",
+      "還有十二頁沒翻，所以明天早上比較切合實際。"
+    ],
+    "answerIndex": 2,
+    "explanation": "委婉說明份量還剩 12 頁，提出較實際的新交期 (C)。(A) guide（手冊 vs 導遊）多義字陷阱。",
+    "vocabItems": [
+      { "word": "realistic", "partOfSpeech": "adj.", "meaning": "切合實際的、務實的" }
+    ]
+  },
+  {
+    "id": "p2-s5-15",
+    "number": 15,
+    "accent": "US",
+    "accentLabel": "美式女聲",
+    "voice": "en-US-JennyNeural",
+    "questionType": "wh",
+    "questionTypeLabel": "How 疑問句（間接回答）",
+    "prompt": "How can we cut down on wait times at the customer support hotline?",
+    "promptZh": "我們要如何縮短客服專線的等候時間？",
+    "options": [
+      "Adding an automated callback option might help.",
+      "The line at the cafeteria was very long.",
+      "We cut the ribbon at the opening."
+    ],
+    "optionsZh": [
+      "新增自動回撥功能或許有幫助。",
+      "餐廳排隊人龍很長。",
+      "我們在開幕式剪綵了。"
+    ],
+    "answerIndex": 0,
+    "explanation": "問改善方法，(A) 提出具體建議「增加自動回撥（callback）功能」。",
+    "vocabItems": [
+      { "word": "cut down on", "partOfSpeech": "phr.", "meaning": "減少、縮減" }
+    ]
+  },
+  {
+    "id": "p2-s5-16",
+    "number": 16,
+    "accent": "UK",
+    "accentLabel": "英式男聲",
+    "voice": "en-GB-RyanNeural",
+    "questionType": "yesno",
+    "questionTypeLabel": "附加問句（更正事實）",
+    "prompt": "You've already submitted the grant application to the foundation, haven't you?",
+    "promptZh": "你已經把補助申請表送交給基金會了，對吧？",
+    "options": [
+      "The building has a solid foundation.",
+      "I'm still waiting for one last letter of recommendation.",
+      "Yes, I applied some sunscreen."
+    ],
+    "optionsZh": [
+      "這棟大樓的地基很穩固。",
+      "我還在等最後一封推薦信。",
+      "是的，我擦了點防曬乳。"
+    ],
+    "answerIndex": 1,
+    "explanation": "(B) 說明還在等最後一封推薦信 → 間接回答「還沒送出」。(A) foundation（基金會 vs 地基）與 (C) applied（申請 vs 塗抹）皆為陷阱。",
+    "vocabItems": [
+      { "word": "grant", "partOfSpeech": "n.", "meaning": "補助金、撥款" }
+    ]
+  },
+  {
+    "id": "p2-s5-17",
+    "number": 17,
+    "accent": "AU",
+    "accentLabel": "澳式女聲",
+    "voice": "en-AU-NatashaNeural",
+    "questionType": "statement",
+    "questionTypeLabel": "直述句（800+）",
+    "prompt": "I wasn't able to get through to the warehouse manager this morning.",
+    "promptZh": "我今天早上一直打不通倉庫經理的電話。",
+    "options": [
+      "We drove through the tunnel.",
+      "The house has three bedrooms.",
+      "He's conducting a safety audit at the docks until two."
+    ],
+    "optionsZh": [
+      "我們開車穿過隧道。",
+      "這間房子有三間臥室。",
+      "他兩點前都在碼頭進行安全稽核。"
+    ],
+    "answerIndex": 2,
+    "explanation": "get through to 表示「電話接通」。對方打不通，(C) 解釋他兩點前在碼頭做安全稽核所以沒接。",
+    "vocabItems": [
+      { "word": "get through to", "partOfSpeech": "phr.", "meaning": "打通（電話）、聯繫上" }
+    ]
+  },
+  {
+    "id": "p2-s5-18",
+    "number": 18,
+    "accent": "CA",
+    "accentLabel": "加式男聲",
+    "voice": "en-CA-LiamNeural",
+    "questionType": "suggestion",
+    "questionTypeLabel": "建議句（婉拒替代）",
+    "prompt": "Should we move the product display closer to the front window?",
+    "promptZh": "我們要把產品展示架移得更靠近前門櫥窗嗎？",
+    "options": [
+      "Direct sunlight might fade the fabric colors.",
+      "The window seat is already taken.",
+      "We moved here three years ago."
+    ],
+    "optionsZh": [
+      "陽光直射可能會讓布料褪色。",
+      "靠窗座位已經有人坐了。",
+      "我們三年前搬來這裡的。"
+    ],
+    "answerIndex": 0,
+    "explanation": "高階婉拒提議：不直接說 No，而是點出潛在風險 (A)「陽光直射會讓布料褪色」。",
+    "vocabItems": [
+      { "word": "fade", "partOfSpeech": "v.", "meaning": "褪色、逐漸消失" }
+    ]
+  },
+  {
+    "id": "p2-s5-19",
+    "number": 19,
+    "accent": "US",
+    "accentLabel": "美式男聲",
+    "voice": "en-US-AndrewNeural",
+    "questionType": "wh",
+    "questionTypeLabel": "What 疑問句（間接回答）",
+    "prompt": "What happened to the catering order we placed for the seminar?",
+    "promptZh": "我們為研討會訂的外燴餐點怎麼了？",
+    "options": [
+      "The seminar was very informative.",
+      "It's been delayed by traffic, so we started with coffee and pastries.",
+      "Please place your bags under the seat."
+    ],
+    "optionsZh": [
+      "研討會內容非常豐富。",
+      "因塞車延誤了，所以我們先上了咖啡和點心。",
+      "請把包包放在座位下方。"
+    ],
+    "answerIndex": 1,
+    "explanation": "What happened to... 問發生什麼事，(B) 說明因塞車延誤與目前的應變方式。",
+    "vocabItems": [
+      { "word": "seminar", "partOfSpeech": "n.", "meaning": "研討會、講習班" }
+    ]
+  },
+  {
+    "id": "p2-s5-20",
+    "number": 20,
+    "accent": "UK",
+    "accentLabel": "英式女聲",
+    "voice": "en-GB-SoniaNeural",
+    "questionType": "yesno",
+    "questionTypeLabel": "否定疑問句（850+）",
+    "prompt": "Isn't the rooftop terrace supposed to be closed during heavy winds?",
+    "promptZh": "強風時頂樓露台不是應該關閉嗎？",
+    "options": [
+      "Don't forget to wind the clock.",
+      "The terrace overlooks the harbor.",
+      "Yes, I'll ask security to lock the doors right away."
+    ],
+    "optionsZh": [
+      "別忘了幫時鐘上發條。",
+      "露台俯瞰著港口。",
+      "對，我馬上請保全把門鎖起來。"
+    ],
+    "answerIndex": 2,
+    "explanation": "(C) 認同規定並立刻採取行動「請保全鎖門」。(A) wind（名詞強風 vs 動詞上發條）多義字陷阱。",
+    "vocabItems": [
+      { "word": "terrace", "partOfSpeech": "n.", "meaning": "露台、陽台" }
+    ]
+  },
+  {
+    "id": "p2-s5-21",
+    "number": 21,
+    "accent": "AU",
+    "accentLabel": "澳式男聲",
+    "voice": "en-AU-WilliamNeural",
+    "questionType": "wh",
+    "questionTypeLabel": "How 疑問句（意外語氣）",
+    "prompt": "How did you manage to finish the quarterly audit two days early?",
+    "promptZh": "你是怎麼辦到提前兩天完成季度稽核的？",
+    "options": [
+      "The new accounting software automated half the data entry.",
+      "The manager left early today.",
+      "Every three months."
+    ],
+    "optionsZh": [
+      "新版會計軟體把一半的資料輸入自動化了。",
+      "經理今天提早下班了。",
+      "每三個月一次。"
+    ],
+    "answerIndex": 0,
+    "explanation": "How did you manage to... 問如何達成，(A) 歸功於新軟體自動化。(B) manager 與 manage 衍生字干擾。",
+    "vocabItems": [
+      { "word": "automate", "partOfSpeech": "v.", "meaning": "使自動化" }
+    ]
+  },
+  {
+    "id": "p2-s5-22",
+    "number": 22,
+    "accent": "CA",
+    "accentLabel": "加式女聲",
+    "voice": "en-CA-ClaraNeural",
+    "questionType": "choice",
+    "questionTypeLabel": "選擇疑問句（交由對方決定）",
+    "prompt": "Should we schedule the client briefing before or after the factory tour?",
+    "promptZh": "我們應該把客戶簡報排在工廠參觀之前還是之後？",
+    "options": [
+      "I'll keep my speech very brief.",
+      "Let's see which sequence the visitors prefer.",
+      "Yes, the factory runs twenty-four hours."
+    ],
+    "optionsZh": [
+      "我會把演講保持得很簡短。",
+      "我們看看訪客比較偏好哪種順序吧。",
+      "是的，工廠二十四小時運作。"
+    ],
+    "answerIndex": 1,
+    "explanation": "(B) 高頻商務答法「看訪客偏好哪種順序」。(A) brief（簡短）與 briefing（簡報）為衍生字陷阱。",
+    "vocabItems": [
+      { "word": "briefing", "partOfSpeech": "n.", "meaning": "簡報、情況說明會" }
+    ]
+  },
+  {
+    "id": "p2-s5-23",
+    "number": 23,
+    "accent": "US",
+    "accentLabel": "美式女聲",
+    "voice": "en-US-JennyNeural",
+    "questionType": "wh",
+    "questionTypeLabel": "Who 疑問句（反問語氣）",
+    "prompt": "Who left the delivery van parked in the fire lane?",
+    "promptZh": "誰把送貨廂型車停在消防通道上的？",
+    "options": [
+      "The park is two blocks away.",
+      "The fireplace keeps the room warm.",
+      "Isn't it the courier who's unloading boxes at the back door?"
+    ],
+    "optionsZh": [
+      "公園在兩個街區外。",
+      "壁爐讓房間很暖和。",
+      "該不會是正在後門卸貨的那位快遞員吧？"
+    ],
+    "answerIndex": 2,
+    "explanation": "(C) 用推測反問指出可能是後門卸貨的快遞員（courier）。(A) park 與 (B) fireplace 皆為陷阱。",
+    "vocabItems": [
+      { "word": "courier", "partOfSpeech": "n.", "meaning": "快遞員、快遞公司" }
+    ]
+  },
+  {
+    "id": "p2-s5-24",
+    "number": 24,
+    "accent": "UK",
+    "accentLabel": "英式男聲",
+    "voice": "en-GB-RyanNeural",
+    "questionType": "statement",
+    "questionTypeLabel": "直述句（850+）",
+    "prompt": "Our competitor just lowered the subscription price for its cloud service.",
+    "promptZh": "我們的競爭對手剛調降了雲端服務的訂閱價格。",
+    "options": [
+      "We should highlight our 24-hour customer support to retain clients.",
+      "The clouds look like rain.",
+      "He won the swimming competition."
+    ],
+    "optionsZh": [
+      "我們應該強調 24 小時客服優勢來留住客戶。",
+      "雲層看起來快下雨了。",
+      "他贏得了游泳比賽。"
+    ],
+    "answerIndex": 0,
+    "explanation": "面對對手降價，(A) 提出差異化留客策略「強調 24 小時客服」。(B) clouds 與 (C) competition 皆為字面陷阱。",
+    "vocabItems": [
+      { "word": "retain", "partOfSpeech": "v.", "meaning": "留住、保留" }
+    ]
+  },
+  {
+    "id": "p2-s5-25",
+    "number": 25,
+    "accent": "AU",
+    "accentLabel": "澳式女聲",
+    "voice": "en-AU-NatashaNeural",
+    "questionType": "yesno",
+    "questionTypeLabel": "間接疑問句（850+）",
+    "prompt": "Do you have any idea why the lobby elevator is out of service?",
+    "promptZh": "你知道大廳電梯為什麼暫停使用嗎？",
+    "options": [
+      "The service at that café was slow.",
+      "A technician is replacing a worn cable right now.",
+      "That's a brilliant idea."
+    ],
+    "optionsZh": [
+      "那家咖啡廳的服務很慢。",
+      "技術人員現在正在更換磨損的鋼纜。",
+      "那是個絕妙的主意。"
+    ],
+    "answerIndex": 1,
+    "explanation": "(B) 直接說明維修原因「正在換磨損鋼纜」。(A) service 與 (C) idea 皆為重複字陷阱。",
+    "vocabItems": [
+      { "word": "technician", "partOfSpeech": "n.", "meaning": "技術人員、技師" }
+    ]
+  },
+  {
+    "id": "p2-s5-26",
+    "number": 26,
+    "accent": "CA",
+    "accentLabel": "加式男聲",
+    "voice": "en-CA-LiamNeural",
+    "questionType": "wh",
+    "questionTypeLabel": "Where 疑問句（反問語氣）",
+    "prompt": "Where did we file the warranty certificates for the lab equipment?",
+    "promptZh": "我們把實驗室設備的保固證明歸檔在哪裡了？",
+    "options": [
+      "I walked down the aisle.",
+      "The lab is on the third floor.",
+      "Weren't they all scanned into the compliance folder?"
+    ],
+    "optionsZh": [
+      "我沿著走道走下去。",
+      "實驗室在三樓。",
+      "它們不是全部都掃描存進法遵資料夾了嗎？"
+    ],
+    "answerIndex": 2,
+    "explanation": "(C) 用反問句指出已數位化存進資料夾。(B) 回答實驗室位置而非保固檔案位置，是高階陷阱。",
+    "vocabItems": [
+      { "word": "compliance", "partOfSpeech": "n.", "meaning": "合規、法規遵循" }
+    ]
+  },
+  {
+    "id": "p2-s5-27",
+    "number": 27,
+    "accent": "US",
+    "accentLabel": "美式男聲",
+    "voice": "en-US-AndrewNeural",
+    "questionType": "request",
+    "questionTypeLabel": "請求句（附條件答應）",
+    "prompt": "Would you be able to cover the afternoon workshop for me?",
+    "promptZh": "你可以幫我代下午的工作坊嗎？",
+    "options": [
+      "Sure, as long as you send over your slide deck by noon.",
+      "Put a cover over the monitor.",
+      "The shop closes at five."
+    ],
+    "optionsZh": [
+      "可以，只要你中午前把簡報檔寄過來就行。",
+      "把螢幕蓋上保護套。",
+      "這家店五點關門。"
+    ],
+    "answerIndex": 0,
+    "explanation": "(A) 爽快答應並附合理前提「中午前寄簡報」。(B) cover（代班 vs 覆蓋）與 (C) shop / workshop 皆為陷阱。",
+    "vocabItems": [
+      { "word": "slide deck", "partOfSpeech": "n.", "meaning": "簡報投影片組" }
+    ]
+  },
+  {
+    "id": "p2-s5-28",
+    "number": 28,
+    "accent": "UK",
+    "accentLabel": "英式女聲",
+    "voice": "en-GB-SoniaNeural",
+    "questionType": "wh",
+    "questionTypeLabel": "Why 疑問句（間接回答）",
+    "prompt": "Why wasn't the marketing lead copied on this client e-mail?",
+    "promptZh": "為什麼這封客戶信沒有副本抄送給行銷主管？",
+    "options": [
+      "I made ten copies of the handout.",
+      "Oh, that was my oversight—I'll forward it to her now.",
+      "She led the tour yesterday."
+    ],
+    "optionsZh": [
+      "我印了十份講義。",
+      "喔，是我的疏忽——我現在馬上轉寄給她。",
+      "她昨天帶團參觀。"
+    ],
+    "answerIndex": 1,
+    "explanation": "be copied on = cc 副本抄送。(B) 承認疏忽（oversight）並立刻補轉寄。(A) copies 與 (C) led 皆為陷阱。",
+    "vocabItems": [
+      { "word": "oversight", "partOfSpeech": "n.", "meaning": "疏忽、遺漏" }
+    ]
+  },
+  {
+    "id": "p2-s5-29",
+    "number": 29,
+    "accent": "AU",
+    "accentLabel": "澳式男聲",
+    "voice": "en-AU-WilliamNeural",
+    "questionType": "statement",
+    "questionTypeLabel": "直述句（850+）",
+    "prompt": "We barely have enough chairs in the seminar room for everyone.",
+    "promptZh": "研討室裡的椅子差點不夠每個人坐。",
+    "options": [
+      "She chaired the committee last year.",
+      "The room is painted beige.",
+      "I'll grab a stack of folding chairs from the auditorium."
+    ],
+    "optionsZh": [
+      "她去年擔任委員會主席。",
+      "這間房間漆成米色。",
+      "我去禮堂搬一疊折疊椅過來。"
+    ],
+    "answerIndex": 2,
+    "explanation": "椅子不夠 → (C) 主動去禮堂搬折疊椅。(A) chaired（擔任主席）是 chair 的多義字陷阱。",
+    "vocabItems": [
+      { "word": "folding chair", "partOfSpeech": "n.", "meaning": "折疊椅" }
+    ]
+  },
+  {
+    "id": "p2-s5-30",
+    "number": 30,
+    "accent": "CA",
+    "accentLabel": "加式女聲",
+    "voice": "en-CA-ClaraNeural",
+    "questionType": "yesno",
+    "questionTypeLabel": "Yes/No（婉轉否定）",
+    "prompt": "Is the new espresso machine in the break room working again?",
+    "promptZh": "茶水間的新義式咖啡機修好能用了嗎？",
+    "options": [
+      "They're still waiting on a replacement valve from Italy.",
+      "Take a fifteen-minute break.",
+      "Yes, I work in the east wing."
+    ],
+    "optionsZh": [
+      "他們還在等從義大利寄來的替換閥門。",
+      "休息十五分鐘吧。",
+      "是的，我在東翼上班。"
+    ],
+    "answerIndex": 0,
+    "explanation": "(A) 說明還在等零件，委婉回答「還沒修好」。(B) break 與 (C) work 皆為重複字陷阱。",
+    "vocabItems": [
+      { "word": "valve", "partOfSpeech": "n.", "meaning": "閥門、氣門" }
+    ]
+  },
+  {
+    "id": "p2-s5-31",
+    "number": 31,
+    "accent": "US",
+    "accentLabel": "美式女聲",
+    "voice": "en-US-JennyNeural",
+    "questionType": "statement",
+    "questionTypeLabel": "直述句（850+）",
+    "prompt": "I'm worried we won't have enough time to rehearse before the investor pitch.",
+    "promptZh": "我擔心我們在投資人簡報前沒有足夠時間彩排。",
+    "options": [
+      "The baseball pitch was fast.",
+      "Let's block off an hour on Tuesday morning just for a run-through.",
+      "We invested in renewable energy."
+    ],
+    "optionsZh": [
+      "那顆棒球投球速度很快。",
+      "我們週二早上空出一小時專門來彩排演練吧。",
+      "我們投資了再生能源。"
+    ],
+    "answerIndex": 1,
+    "explanation": "擔心沒時間彩排，(B) 立刻提議「週二早上保留一小時做 run-through（預演）」。(A) pitch（商業提案 vs 棒球投球）經典多義字陷阱。",
+    "vocabItems": [
+      { "word": "run-through", "partOfSpeech": "n.", "meaning": "彩排、預演" }
+    ]
+  }
+]
