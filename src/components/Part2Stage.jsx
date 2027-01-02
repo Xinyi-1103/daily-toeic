@@ -357,6 +357,11 @@ export function Part2Stage({
     handleSelectOption,
   ])
 
+  const setWrongCount = useMemo(
+    () => activeSet.questions.filter((q) => wrongSet.has(q.id)).length,
+    [activeSet.questions, wrongSet]
+  )
+
   const setStats = useMemo(() => {
     let answered = 0
     let correct = 0
@@ -459,7 +464,7 @@ export function Part2Stage({
               className={`pill-btn ${wrongOnly ? 'is-active' : ''}`}
               onClick={() => setWrongOnly((v) => !v)}
             >
-              只看錯題 ({savedState.wrongIds.length})
+              只看本回錯題 ({setWrongCount})
             </button>
           </div>
 

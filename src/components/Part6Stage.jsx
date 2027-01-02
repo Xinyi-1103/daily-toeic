@@ -10,12 +10,24 @@ import {
   Plus,
   Check,
   Send,
+  Bookmark,
 } from 'lucide-react'
 import { PART6_SETS } from '../data/part6Questions'
 
 const P6_STORAGE_KEY = 'kototoeic_part6_progress_v1'
+const P6_WRONG_STORAGE_KEY = 'kototoeic_part6_wrong_v1'
 const OPTION_LETTERS = ['A', 'B', 'C', 'D']
 const TIMER_SECONDS = 480 // 8 minutes (4 passages * 2 min)
+
+function loadPart6WrongIds() {
+  try {
+    const raw = window.localStorage.getItem(P6_WRONG_STORAGE_KEY)
+    const parsed = raw ? JSON.parse(raw) : []
+    return Array.isArray(parsed) ? parsed : []
+  } catch {
+    return []
+  }
+}
 
 function loadPart6State() {
   try {
@@ -60,6 +72,8 @@ export function Part6Stage({
   onTogglePhraseReview,
 }) {
   const [savedState, setSavedState] = useState(loadPart6State)
+  const [wrongIds, setWrongIds] = useState(loadPart6WrongIds)
+  const [wrongOnly, setWrongOnly] = useState(false)
   const [activeSlot, setActiveSlot] = useState(1)
   const [showTranslation, setShowTranslation] = useState(false)
   const [timerActive, setTimerActive] = useState(false)
@@ -72,6 +86,14 @@ export function Part6Stage({
       // Ignore storage errors
     }
   }, [savedState])
+
+  useEffect(() => {
+    try {
+      window.localStorage.setItem(P6_WRONG_STORAGE_KEY, JSON.stringify(wrongIds))
+    } catch {
+      // Ignore storage errors
+    }
+  }, [wrongIds])
 
   useEffect(() => {
     if (!timerActive) return undefined
@@ -93,12 +115,31 @@ export function Part6Stage({
     [savedState.activeSetId]
   )
 
+  const wrongSet = useMemo(() => new Set(wrongIds), [wrongIds])
+
+  const setWrongCount = useMemo(
+    () =>
+      activeSet.passages
+        .flatMap((p) => p.questions)
+        .filter((q) => wrongSet.has(q.id)).length,
+    [activeSet.passages, wrongSet]
+  )
+
+  const visiblePassages = useMemo(() => {
+    if (!wrongOnly) return activeSet.passages
+    return activeSet.passages.filter((p) =>
+      p.questions.some((q) => wrongSet.has(q.id))
+    )
+  }, [activeSet.passages, wrongOnly, wrongSet])
+
   const passageIdx = Math.min(
     savedState.passageIndexBySet[activeSet.id] ?? 0,
-    activeSet.passages.length - 1
+    Math.max(0, visiblePassages.length - 1)
   )
-  const passage = activeSet.passages[passageIdx]
-  const isSubmitted = Boolean(savedState.submittedPassages[passage.id])
+  const passage = visiblePassages[passageIdx] || null
+  const isSubmitted = passage
+    ? Boolean(savedState.submittedPassages[passage.id])
+    : false
 
   const libraryMap = useMemo(() => {
     const map = new Map()
@@ -137,12 +178,19 @@ export function Part6Stage({
   const switchSet = (setId) => {
     setActiveSlot(1)
     setShowTranslation(false)
+    setWrongOnly(false)
     setTimerActive(false)
     setSecondsLeft(TIMER_SECONDS)
     setSavedState((prev) => ({
       ...prev,
       activeSetId: setId,
     }))
+  }
+
+  const toggleManualWrong = (qId) => {
+    setWrongIds((prev) =>
+      prev.includes(qId) ? prev.filter((id) => id !== qId) : [...prev, qId]
+    )
   }
 
   const handlePickOption = (qId, optIdx) => {
@@ -156,12 +204,18 @@ export function Part6Stage({
     }))
   }
 
-  const allFourAnswered = passage.questions.every(
-    (q) => savedState.draftAnswers[q.id] !== undefined
-  )
+  const allFourAnswered = passage
+    ? passage.questions.every((q) => savedState.draftAnswers[q.id] !== undefined)
+    : false
 
   const handleSubmitPassage = () => {
-    if (!allFourAnswered || isSubmitted) return
+    if (!passage || !allFourAnswered || isSubmitted) return
+    const newlyWrong = passage.questions
+      .filter((q) => savedState.draftAnswers[q.id] !== q.answerIndex)
+      .map((q) => q.id)
+    if (newlyWrong.length > 0) {
+      setWrongIds((prev) => Array.from(new Set([...prev, ...newlyWrong])))
+    }
     setSavedState((prev) => ({
       ...prev,
       submittedPassages: {
@@ -205,14 +259,16 @@ export function Part6Stage({
     setTimerActive((v) => !v)
   }
 
-  const currentQuestion =
-    passage.questions.find((q) => q.slot === activeSlot) || passage.questions[0]
+  const currentQuestion = passage
+    ? passage.questions.find((q) => q.slot === activeSlot) || passage.questions[0]
+    : null
 
-  const passageScore = isSubmitted
-    ? passage.questions.filter(
-        (q) => savedState.draftAnswers[q.id] === q.answerIndex
-      ).length
-    : 0
+  const passageScore =
+    passage && isSubmitted
+      ? passage.questions.filter(
+          (q) => savedState.draftAnswers[q.id] === q.answerIndex
+        ).length
+      : 0
 
   const renderParagraph = (text, pIdx) => {
     const parts = text.split(/(\[[1-4]\])/g)
@@ -289,8 +345,11 @@ export function Part6Stage({
 
       <div className="filter-bar">
         <div className="category-pills" role="tablist" aria-label="本回短文切換">
-          {activeSet.passages.map((p, idx) => {
+          {visiblePassages.map((p, idx) => {
             const done = Boolean(savedState.submittedPassages[p.id])
+            const pWrongCount = p.questions.filter((q) =>
+              wrongSet.has(q.id)
+            ).length
             return (
               <button
                 key={p.id}
@@ -300,14 +359,24 @@ export function Part6Stage({
                 className={`pill-btn ${idx === passageIdx ? 'is-active' : ''}`}
                 onClick={() => setPassageIndex(idx)}
               >
-                第 {idx + 1} 篇 · {p.docType}
+                第 {activeSet.passages.indexOf(p) + 1} 篇 · {p.docType}
                 {done ? ' ✓' : ''}
+                {pWrongCount > 0 ? ` · 錯 ${pWrongCount}` : ''}
               </button>
             )
           })}
         </div>
 
         <div className="filter-actions">
+          <button
+            type="button"
+            className={`review-toggle ${wrongOnly ? 'is-active' : ''}`}
+            onClick={() => setWrongOnly((v) => !v)}
+          >
+            <Bookmark size={15} />
+            只看本回錯題 ({setWrongCount})
+          </button>
+
           <button
             type="button"
             className={`review-toggle ${timerActive ? 'is-active' : ''}`}
@@ -327,7 +396,13 @@ export function Part6Stage({
         </div>
       </div>
 
-      <div className="part6-workspace">
+      {!passage ? (
+        <div className="assess-empty-card">
+          本回目前沒有錯題！你可以關閉「只看本回錯題」繼續練習其他篇短文。
+        </div>
+      ) : (
+        <>
+          <div className="part6-workspace">
         {/* Left: Passage */}
         <article className="part6-passage-pane">
           <div className="part6-passage-head">
@@ -481,21 +556,35 @@ export function Part6Stage({
             </div>
           ) : (
             <div className="part6-explanation-panel">
-              <span
-                className={`feedback-status ${
-                  savedState.draftAnswers[currentQuestion.id] ===
+              <div className="assess-q-head">
+                <span
+                  className={`feedback-status ${
+                    savedState.draftAnswers[currentQuestion.id] ===
+                    currentQuestion.answerIndex
+                      ? 'is-correct'
+                      : 'is-wrong'
+                  }`}
+                >
+                  {savedState.draftAnswers[currentQuestion.id] ===
                   currentQuestion.answerIndex
-                    ? 'is-correct'
-                    : 'is-wrong'
-                }`}
-              >
-                {savedState.draftAnswers[currentQuestion.id] ===
-                currentQuestion.answerIndex
-                  ? `空格 [${currentQuestion.slot}] 答對了！`
-                  : `空格 [${currentQuestion.slot}] 正確答案為 (${
-                      OPTION_LETTERS[currentQuestion.answerIndex]
-                    })`}
-              </span>
+                    ? `空格 [${currentQuestion.slot}] 答對了！`
+                    : `空格 [${currentQuestion.slot}] 正確答案為 (${
+                        OPTION_LETTERS[currentQuestion.answerIndex]
+                      })`}
+                </span>
+                <button
+                  type="button"
+                  className={`assess-wrong-btn ${
+                    wrongSet.has(currentQuestion.id) ? 'is-active' : ''
+                  }`}
+                  onClick={() => toggleManualWrong(currentQuestion.id)}
+                >
+                  <Bookmark size={13} />
+                  {wrongSet.has(currentQuestion.id)
+                    ? '已收錄本回錯題'
+                    : '加入本回錯題'}
+                </button>
+              </div>
               <p className="part5-explanation">{currentQuestion.explanation}</p>
 
               {currentQuestion.category === 'sentence' &&
@@ -673,6 +762,8 @@ export function Part6Stage({
             )}
           </div>
         )}
+        </>
+      )}
     </section>
   )
 }

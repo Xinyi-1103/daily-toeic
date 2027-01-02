@@ -234,11 +234,9 @@ export function Part5Stage({
         },
       }))
 
-      if (isCorrect) {
-        setWrongIds((prev) => prev.filter((id) => id !== current.id))
-      } else if (current.category !== 'pos') {
-        // For non-POS questions, automatically add wrong answers to wrong list.
-        // For POS questions, let the user manually decide via button.
+      if (!isCorrect) {
+        // Automatically add any wrong answer (including POS) to wrong list;
+        // keep in wrong list on retry until manually removed by the user.
         setWrongIds((prev) =>
           prev.includes(current.id) ? prev : [...prev, current.id]
         )
